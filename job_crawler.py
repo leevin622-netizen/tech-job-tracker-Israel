@@ -363,7 +363,7 @@ def test_gemini_preflight():
 
 def try_ats_api_scrape(company_info, url):
     """
-    Detects Greenhouse, Lever, or Ashby URLs and queries their official public JSON APIs directly.
+    Detects Greenhouse, Lever, Ashby, Comeet, Workday or SmartRecruiters URLs and reads their public job data directly.
     Returns (handled: bool, candidates: list)
     """
     name = company_info["name"]
@@ -471,7 +471,138 @@ def try_ats_api_scrape(company_info, url):
         except Exception:
             pass
 
+    # 4. Comeet (very common in Israel): the public board page embeds all positions as JSON
+    if "comeet.co" in host and len(path_parts) >= 3 and path_parts[0] == "jobs":
+        board_url = f"https://www.comeet.com/jobs/{path_parts[1]}/{path_parts[2]}"
+        try:
+            r = requests.get(board_url, headers=HEADERS, timeout=10)
+            m = re.search(r"COMPANY_POSITIONS_DATA\s*=\s*(\[.*?\]);\s*\n", r.text, re.S) if r.status_code == 200 else None
+            if m:
+                candidates = []
+                for j in json.loads(m.group(1)):
+                    title = j.get("name", "")
+                    loc_obj = j.get("location") or {}
+                    loc = ", ".join(x for x in (loc_obj.get("city"), loc_obj.get("country")) if x) or "Unspecified"
+                    job_url = j.get("url_comeet_hosted_page") or j.get("url_active_page") or ""
+                    if not job_url or not is_title_candidate(title, job_url):
+                        continue
+                    if IS_ISRAEL_TARGET and loc_obj.get("country") and loc_obj.get("country") != "IL":
+                        continue
+                    details = (j.get("custom_fields") or {}).get("details") or []
+                    text = "\n".join(f"{d.get('name', '')}:\n" + BeautifulSoup(d.get("value") or "", "html.parser").get_text("\n", strip=True) for d in details)
+                    candidates.append(_ats_candidate(company_info, title, job_url, loc, text))
+                return True, candidates
+        except Exception:
+            pass
+
+    # 5. Workday: public JSON search API behind every *.myworkdayjobs.com career site
+    if "myworkdayjobs.com" in host and path_parts:
+        tenant = host.split(".")[0]
+        site_parts = [x for x in path_parts if not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", x)]
+        if site_parts:
+            api = f"https://{host}/wday/cxs/{tenant}/{site_parts[0]}"
+            try:
+                candidates, offset = [], 0
+                search = "Israel" if IS_ISRAEL_TARGET else TARGET_LOCATION
+                while offset < 200:  # shortcut: first 200 matches only, raise if a tenant has more Israeli jobs
+                    r = requests.post(f"{api}/jobs", json={"limit": 20, "offset": offset, "searchText": search, "appliedFacets": {}},
+                                      headers={"Accept": "application/json", "User-Agent": HEADERS["User-Agent"]}, timeout=12)
+                    if r.status_code != 200:
+                        break
+                    postings = r.json().get("jobPostings", [])
+                    for j in postings:
+                        title, path = j.get("title", ""), j.get("externalPath", "")
+                        job_url = f"https://{host}/{site_parts[0]}{path}"
+                        if not path or not is_title_candidate(title, job_url):
+                            continue
+                        text = ""
+                        try:
+                            d = requests.get(f"{api}{path}", headers={"Accept": "application/json"}, timeout=10).json().get("jobPostingInfo", {})
+                            text = BeautifulSoup(d.get("jobDescription", ""), "html.parser").get_text("\n", strip=True)
+                            job_url = d.get("externalUrl") or job_url
+                        except Exception:
+                            pass
+                        candidates.append(_ats_candidate(company_info, title, job_url, j.get("locationsText", "Unspecified"), text))
+                    if len(postings) < 20:
+                        break
+                    offset += 20
+                return True, candidates
+            except Exception:
+                pass
+
+    # 6. SmartRecruiters public postings API
+    if "smartrecruiters.com" in host and path_parts:
+        company_id = path_parts[0]
+        try:
+            params = {"limit": 100}
+            if IS_ISRAEL_TARGET:
+                params["country"] = "il"
+            r = requests.get(f"https://api.smartrecruiters.com/v1/companies/{company_id}/postings", params=params, timeout=10)
+            if r.status_code == 200:
+                candidates = []
+                for j in r.json().get("content", []):
+                    title = j.get("name", "")
+                    job_url = f"https://jobs.smartrecruiters.com/{company_id}/{j.get('id')}"
+                    if not is_title_candidate(title, job_url):
+                        continue
+                    loc = (j.get("location") or {}).get("city") or "Unspecified"
+                    text = ""
+                    try:
+                        d = requests.get(f"https://api.smartrecruiters.com/v1/companies/{company_id}/postings/{j.get('id')}", timeout=10).json()
+                        sections = (d.get("jobAd") or {}).get("sections") or {}
+                        text = "\n".join(BeautifulSoup((sec or {}).get("text", ""), "html.parser").get_text("\n", strip=True) for sec in sections.values())
+                    except Exception:
+                        pass
+                    candidates.append(_ats_candidate(company_info, title, job_url, loc, text))
+                return True, candidates
+        except Exception:
+            pass
+
     return False, []
+
+
+def _ats_candidate(company_info, title, url, loc, text):
+    return {
+        "company": company_info["name"],
+        "title": title,
+        "url": url,
+        "context_snippet": f"{title} - {loc}",
+        "requirements_text": (text or "").strip()[:6000],
+        "page_location": loc,
+        "referral_contact": company_info.get("referral_contact", "הגשה ישירה באתר (ללא רפרל)"),
+        "referral_type": company_info.get("referral_type", "הגשה ישירה"),
+    }
+
+
+# Company career pages often embed a hosted ATS board (iframe, script or "see all jobs" link).
+EMBEDDED_ATS_REGEX = re.compile(
+    r"https?://(?:"
+    r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?[\w-]+"
+    r"|jobs\.lever\.co/[\w.-]+"
+    r"|jobs\.ashbyhq\.com/[\w.-]+"
+    r"|www\.comeet\.com?/jobs/[\w.-]+/[\w.]+"
+    r"|[\w-]+\.wd\d+\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?[\w-]+"
+    r"|(?:jobs|careers)\.smartrecruiters\.com/[\w-]+"
+    r")",
+    re.IGNORECASE,
+)
+
+
+def find_embedded_ats_url(html):
+    m = EMBEDDED_ATS_REGEX.search(html or "")
+    if not m:
+        return None
+    found = m.group(0)
+    # Greenhouse embed script "…/embed/job_board/js?for=acme" -> board "…/acme"
+    found = re.sub(r"embed/job_board(?:/js)?\?for=", "", found)
+    return found
+
+
+def try_embedded_ats(company_info, html, page_url):
+    ats_url = find_embedded_ats_url(html)
+    if not ats_url or urlparse(ats_url).netloc == urlparse(page_url).netloc:
+        return False, []
+    return try_ats_api_scrape(company_info, ats_url)
 
 
 # --- HTML Scraping Logic ---
@@ -568,6 +699,10 @@ def scrape_single_company(company_info):
         if "challenge-running" in resp.text or "cf-browser-verification" in resp.text:
             return name, False, [], "Cloudflare bot challenge detected", company_info
 
+        emb_handled, emb_candidates = try_embedded_ats(company_info, resp.text, url)
+        if emb_handled:
+            return name, True, emb_candidates, "Embedded ATS board found", company_info
+
         soup = BeautifulSoup(resp.text, "html.parser")
         found_candidates = extract_candidates_from_soup(soup, url, company_info)
 
@@ -613,8 +748,10 @@ def scrape_spa_with_playwright(failed_list, companies_by_name):
                     page.goto(url, wait_until="domcontentloaded", timeout=15000)
                     page.wait_for_timeout(2500)
                     html = page.content()
-                    soup = BeautifulSoup(html, "html.parser")
-                    cands = extract_candidates_from_soup(soup, url, c_info)
+                    emb_handled, cands = try_embedded_ats(c_info, html, url)
+                    if not emb_handled:
+                        soup = BeautifulSoup(html, "html.parser")
+                        cands = extract_candidates_from_soup(soup, url, c_info)
                     if cands:
                         recovered_candidates.extend(cands)
                         print(f"  [+] Playwright recovered {len(cands)} candidates from {c_name}")

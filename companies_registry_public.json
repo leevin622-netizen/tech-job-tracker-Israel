@@ -51,7 +51,7 @@
   },
   {
     "name": "Altshuler Shaham",
-    "career_url": "https://careers.topmatch.co.il/AltshulerShaham/",
+    "career_url": "https://www.as-invest.co.il/about/career/",
     "category": "Core Tech / R&D"
   },
   {
@@ -67,12 +67,8 @@
   {
     "name": "Amazon",
     "career_url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-    "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Anodot",
-    "career_url": "https://www.anodot.com/careers/",
-    "category": "AI Analytics"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.amazon.jobs/en/search"
   },
   {
     "name": "Anzu",
@@ -92,7 +88,8 @@
   {
     "name": "AppsFlyer",
     "career_url": "https://careers.appsflyer.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/appsflyer"
   },
   {
     "name": "Aqua Security",
@@ -127,12 +124,14 @@
   {
     "name": "Atera",
     "career_url": "https://www.atera.com/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/63.00B/positions?token=36B11176D614826D66D611171482DAC17ED"
   },
   {
     "name": "Axonius",
     "career_url": "https://www.axonius.com/careers",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://boards.greenhouse.io/axonius"
   },
   {
     "name": "Bank Leumi",
@@ -172,12 +171,14 @@
   {
     "name": "biocatch",
     "career_url": "https://www.biocatch.com/cybersecurity-careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/03.00E/positions?token=30EF4630E92A1562156292A92A61C92A"
   },
   {
     "name": "Bluevoyant",
     "career_url": "https://www.bluevoyant.com/company/careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "render_js": true
   },
   {
     "name": "Boston Scientific",
@@ -216,7 +217,7 @@
   },
   {
     "name": "Cadence Israel",
-    "career_url": "https://cadence.wd1.myworkdayjobs.com/CADENCE",
+    "career_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
     "category": "Electronic Design Automation"
   },
   {
@@ -232,17 +233,19 @@
   {
     "name": "Capitolis",
     "career_url": "https://capitolis.com/careers/",
-    "category": "Capital Markets SaaS"
+    "category": "Capital Markets SaaS",
+    "official_scrape_url": "https://boards.greenhouse.io/capitolis"
   },
   {
     "name": "Capow",
-    "career_url": "https://employer.dueto.io/capow/career-website/positions",
+    "career_url": "https://capow.energy/careers/",
     "category": "Core Tech / R&D"
   },
   {
     "name": "Cato Networks",
     "career_url": "https://www.catonetworks.com/careers/",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://boards.greenhouse.io/catonetworks"
   },
   {
     "name": "CBC ISRAEL",
@@ -252,7 +255,8 @@
   {
     "name": "ChargeAfter",
     "career_url": "https://chargeafter.com/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/C5.004/positions?token=5C41CD433E422980B88285C2E20114C1CD4"
   },
   {
     "name": "Check Point",
@@ -267,12 +271,14 @@
   {
     "name": "Cisco",
     "career_url": "https://jobs.cisco.com/jobs/SearchJobs/Israel",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"
   },
   {
     "name": "Claroty",
     "career_url": "https://claroty.com/careers",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/F2.004/positions?token=2F4EC42F42F45E814AC1A945E814AC5E8"
   },
   {
     "name": "Classiq.io",
@@ -287,7 +293,9 @@
   {
     "name": "Comblack",
     "career_url": "https://comblack.co.il/career/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "render_js": true,
+    "official_scrape_url": "https://comblack.co.il/categories/mate/"
   },
   {
     "name": "commit",
@@ -392,16 +400,12 @@
   {
     "name": "Descope",
     "career_url": "https://www.descope.com/careers",
-    "category": "Cybersecurity / Auth"
+    "category": "Cybersecurity / Auth",
+    "official_scrape_url": "https://boards.greenhouse.io/descope"
   },
   {
     "name": "Dialog",
     "career_url": "https://www.dialog.co.il/high-tech/jobs/",
-    "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Dig",
-    "career_url": "https://employer.dueto.io/dig-ai/career-website/positions",
     "category": "Core Tech / R&D"
   },
   {
@@ -412,7 +416,8 @@
   {
     "name": "duda",
     "career_url": "https://www.duda.co/careers?countrycode=IL",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/duda"
   },
   {
     "name": "Earnix",
@@ -431,7 +436,7 @@
   },
   {
     "name": "Elbit Systems Ltd",
-    "career_url": "https://elbitsystemscareer.com/",
+    "career_url": "https://elbitsystemscareer.com/jobs/",
     "category": "Core Tech / R&D"
   },
   {
@@ -457,7 +462,9 @@
   {
     "name": "Experis (Manpower)",
     "career_url": "https://www.experis.co.il/careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "render_js": true,
+    "official_scrape_url": "https://experis.co.il/search"
   },
   {
     "name": "Extreme",
@@ -527,7 +534,8 @@
   {
     "name": "Gett",
     "career_url": "https://www.gett.com/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/A0.002/positions?token=A2288A232A014432A28814432A"
   },
   {
     "name": "Global-e",
@@ -537,12 +545,14 @@
   {
     "name": "Gong",
     "career_url": "https://www.gong.io/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/gongio"
   },
   {
     "name": "Gong.io",
     "career_url": "https://www.gong.io/careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/gongio"
   },
   {
     "name": "Google",
@@ -571,13 +581,8 @@
   },
   {
     "name": "Haat",
-    "career_url": "https://careers.haat.delivery/careers",
+    "career_url": "https://careers.haat.delivery/open-positions",
     "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Habana Labs (Intel)",
-    "career_url": "https://habana.ai/careers/",
-    "category": "AI Silicon / Hardware"
   },
   {
     "name": "haifa university",
@@ -627,7 +632,8 @@
   {
     "name": "HoneyBook",
     "career_url": "https://www.honeybook.com/careers",
-    "category": "Business Management SaaS"
+    "category": "Business Management SaaS",
+    "official_scrape_url": "https://jobs.ashbyhq.com/honeybook"
   },
   {
     "name": "Horizon Technologies (EMET group)",
@@ -647,7 +653,8 @@
   {
     "name": "IAI",
     "career_url": "https://jobs.iai.co.il/jobs/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "render_js": true
   },
   {
     "name": "IBM",
@@ -677,7 +684,8 @@
   {
     "name": "Intuition Robotics",
     "career_url": "https://www.intuitionrobotics.com/career",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/B3.00B/positions?token=3BB12A7B311A1D77612A7B3121932193EEC"
   },
   {
     "name": "Iron community",
@@ -712,7 +720,8 @@
   {
     "name": "JFrog",
     "career_url": "https://join.jfrog.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/jfrog"
   },
   {
     "name": "jifiti",
@@ -746,7 +755,7 @@
   },
   {
     "name": "KPMG",
-    "career_url": "https://kpmg.co.il/technologyconsulting/careers/jobs",
+    "career_url": "https://www.comeet.com/jobs/somekhchaikin/F3.007",
     "category": "Core Tech / R&D"
   },
   {
@@ -762,7 +771,8 @@
   {
     "name": "Lemonade",
     "career_url": "https://makers.lemonade.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://jobs.ashbyhq.com/lemonade"
   },
   {
     "name": "Lendbuzz",
@@ -791,7 +801,7 @@
   },
   {
     "name": "Log-On Software",
-    "career_url": "https://www.log-on.com/careers",
+    "career_url": "https://b.log-on.com/%D7%97%D7%99%D7%A4%D7%95%D7%A9-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%99%D7%99%D7%98%D7%A7/",
     "category": "Core Tech / R&D"
   },
   {
@@ -802,7 +812,8 @@
   {
     "name": "Lumenis",
     "career_url": "https://lumenis.com/about/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/A1.00C/positions?token=1AC6B0A08F0C6B085C85CD60F0C1AC"
   },
   {
     "name": "M:AD",
@@ -852,7 +863,8 @@
   {
     "name": "Mastercard",
     "career_url": "https://careers.mastercard.com/us/en/tel-aviv-israel",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
   },
   {
     "name": "MatchPointIT",
@@ -861,7 +873,7 @@
   },
   {
     "name": "matrix",
-    "career_url": "https://www.matrix.co.il/careers/",
+    "career_url": "https://www.matrix.co.il/jobs/",
     "category": "Core Tech / R&D"
   },
   {
@@ -872,7 +884,8 @@
   {
     "name": "Melio",
     "career_url": "https://www.meliopayments.com/careers",
-    "category": "Fintech / B2B"
+    "category": "Fintech / B2B",
+    "official_scrape_url": "https://jobs.ashbyhq.com/melio-payments"
   },
   {
     "name": "MEMO Global",
@@ -952,7 +965,8 @@
   {
     "name": "My Heritage",
     "career_url": "https://careers.myheritage.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/myheritage"
   },
   {
     "name": "Nanox.vision",
@@ -1057,7 +1071,8 @@
   {
     "name": "Optimove",
     "career_url": "https://www.optimove.com/careers#location=Israel",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/optimove"
   },
   {
     "name": "Oracle Israel",
@@ -1067,7 +1082,8 @@
   {
     "name": "Orca Security",
     "career_url": "https://orca.security/careers/",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://boards.greenhouse.io/orcasecurity"
   },
   {
     "name": "ORS",
@@ -1127,7 +1143,8 @@
   {
     "name": "Payoneer",
     "career_url": "https://www.payoneer.com/careers/",
-    "category": "Fintech / Payments"
+    "category": "Fintech / Payments",
+    "official_scrape_url": "https://boards.greenhouse.io/payoneer"
   },
   {
     "name": "PayPal Israel",
@@ -1157,7 +1174,8 @@
   {
     "name": "philips",
     "career_url": "https://www.careers.philips.com/il/en",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers"
   },
   {
     "name": "Pinecone",
@@ -1182,16 +1200,12 @@
   {
     "name": "Plus500",
     "career_url": "https://careers.plus500.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/A1.00F/positions?token=1AF6BCA1AF27A1A35E86B6BC50D0"
   },
   {
     "name": "PointFive",
     "career_url": "https://www.pointfive.co/careers",
-    "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Prelysis",
-    "career_url": "https://prelysis.com/careers/",
     "category": "Core Tech / R&D"
   },
   {
@@ -1222,7 +1236,8 @@
   {
     "name": "Rapyd",
     "career_url": "https://www.rapyd.net/company/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/73.00E/positions?token=37E11766FC1F6E11761F6E6FC01BF06FC"
   },
   {
     "name": "Rayzon group",
@@ -1242,7 +1257,8 @@
   {
     "name": "Redis",
     "career_url": "https://redis.io/careers/",
-    "category": "Database & Infrastructure"
+    "category": "Database & Infrastructure",
+    "official_scrape_url": "https://jobs.ashbyhq.com/redis"
   },
   {
     "name": "Retama Software Solutions",
@@ -1257,7 +1273,8 @@
   {
     "name": "Riskified",
     "career_url": "https://www.riskified.com/careers/",
-    "category": "Fintech / E-Commerce"
+    "category": "Fintech / E-Commerce",
+    "official_scrape_url": "https://boards.greenhouse.io/riskified"
   },
   {
     "name": "Rony Come",
@@ -1270,14 +1287,10 @@
     "category": "Core Tech / R&D"
   },
   {
-    "name": "Run:ai",
-    "career_url": "https://www.run.ai/careers",
-    "category": "AI / GPU Infrastructure"
-  },
-  {
     "name": "Salesforce",
     "career_url": "https://careers.salesforce.com/en/jobs/?search=&country=Argentina&pagesize=20#results",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
   },
   {
     "name": "Samsung",
@@ -1307,7 +1320,8 @@
   {
     "name": "SentinelOne",
     "career_url": "https://www.sentinelone.com/careers/",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://boards.greenhouse.io/sentinellabs"
   },
   {
     "name": "ServiceNow Israel",
@@ -1332,7 +1346,8 @@
   {
     "name": "Sierra",
     "career_url": "https://sierra.ai/careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://jobs.ashbyhq.com/sierra"
   },
   {
     "name": "Silverfort",
@@ -1342,12 +1357,14 @@
   {
     "name": "SimilarWeb LTD",
     "career_url": "https://www.similarweb.com/corp/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/similarweb"
   },
   {
     "name": "Sisense",
     "career_url": "https://www.sisense.com/careers/",
-    "category": "BI & Analytics"
+    "category": "BI & Analytics",
+    "official_scrape_url": "https://jobs.ashbyhq.com/sisense"
   },
   {
     "name": "SITE 123",
@@ -1357,7 +1374,8 @@
   {
     "name": "Snyk",
     "career_url": "https://snyk.io/careers/",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://jobs.ashbyhq.com/snyk"
   },
   {
     "name": "SodaStream",
@@ -1365,19 +1383,16 @@
     "category": "Core Tech / R&D"
   },
   {
-    "name": "Sony Semiconductor Israel",
-    "career_url": "https://www.sony-semicon.com/en/company/careers.html",
-    "category": "Cellular IoT / Chipsets"
-  },
-  {
     "name": "Speedata",
-    "career_url": "https://www.speedata.io/careers/",
+    "career_url": "https://www.speedata.io/careers-1",
     "category": "Analytics Processor"
   },
   {
     "name": "Sunbit",
     "career_url": "https://sunbit.com/careers/",
-    "category": "Fintech / BNPL"
+    "category": "Fintech / BNPL",
+    "render_js": true,
+    "official_scrape_url": "https://sunbit.com/careers-il"
   },
   {
     "name": "SVT.jobs",
@@ -1387,7 +1402,8 @@
   {
     "name": "Sweet Security",
     "career_url": "https://sweet.security/careers",
-    "category": "Cybersecurity"
+    "category": "Cybersecurity",
+    "official_scrape_url": "https://boards.greenhouse.io/sweetsecurity"
   },
   {
     "name": "Swimm",
@@ -1407,7 +1423,8 @@
   {
     "name": "Taboola",
     "career_url": "https://www.taboola.com/careers/jobs#team=&location=18982",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/taboola"
   },
   {
     "name": "Taldor Consultants",
@@ -1446,7 +1463,7 @@
   },
   {
     "name": "Teva",
-    "career_url": "https://www.tevapharm.com/careers/",
+    "career_url": "https://www.careers.teva/careers?location=Israel",
     "category": "Core Tech / R&D"
   },
   {
@@ -1462,7 +1479,8 @@
   {
     "name": "Titan",
     "career_url": "https://titandxp.com/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.co/careers-api/2.0/company/88.00A/positions?token=88A333C3BC6199E3BC6445088A445022284CDA"
   },
   {
     "name": "Torq",
@@ -1476,7 +1494,7 @@
   },
   {
     "name": "Tranzila",
-    "career_url": "https://www.tranzila.com/careers/",
+    "career_url": "https://www.tranzila.com/careers.html",
     "category": "Core Tech / R&D"
   },
   {
@@ -1537,7 +1555,8 @@
   {
     "name": "WalkMe",
     "career_url": "https://www.walkme.com/careers/",
-    "category": "Digital Adoption SaaS"
+    "category": "Digital Adoption SaaS",
+    "official_scrape_url": "https://jobs.lever.co/walkme"
   },
   {
     "name": "Walnut",
@@ -1567,26 +1586,24 @@
   {
     "name": "Wix",
     "career_url": "https://careers.wix.com/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://jobs.smartrecruiters.com/Wix2"
   },
   {
     "name": "Wiz",
     "career_url": "https://www.wiz.io/careers",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/wizinc"
   },
   {
     "name": "wolt",
     "career_url": "https://careers.wolt.com/en/jobs?location=Israel",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://boards.greenhouse.io/wolt"
   },
   {
     "name": "WSC Sports",
     "career_url": "https://wsc-sports.com/careers/",
-    "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Yad2",
-    "career_url": "https://employer.dueto.io/yad_2/career-website/positions",
     "category": "Core Tech / R&D"
   },
   {
@@ -1622,6 +1639,208 @@
   {
     "name": "חברת בינת bynet software",
     "career_url": "https://www.bynet.co.il/career/",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Applied Materials",
+    "career_url": "https://jobs.appliedmaterials.com/location/israel-jobs/95/294640/2",
+    "category": "Semiconductors"
+  },
+  {
+    "name": "airSlate",
+    "career_url": "https://www.airslate.com/careers",
+    "category": "SaaS / Automation",
+    "official_scrape_url": "https://jobs.lever.co/airslate"
+  },
+  {
+    "name": "Jazz",
+    "career_url": "https://www.comeet.com/jobs/jazz/6A.009",
+    "category": "Cybersecurity"
+  },
+  {
+    "name": "Forter",
+    "career_url": "https://job-boards.greenhouse.io/forter",
+    "category": "Fintech / Fraud"
+  },
+  {
+    "name": "Similarweb",
+    "career_url": "https://job-boards.greenhouse.io/similarweb",
+    "category": "Data & Analytics"
+  },
+  {
+    "name": "Verbit",
+    "career_url": "https://verbit.ai/careers/",
+    "category": "AI / Speech"
+  },
+  {
+    "name": "Elementor",
+    "career_url": "https://www.comeet.com/jobs/Elementor/A3.00F",
+    "category": "Web Platform"
+  },
+  {
+    "name": "Qodo",
+    "career_url": "https://www.comeet.com/jobs/qodo/B8.00B",
+    "category": "Developer Tools / AI"
+  },
+  {
+    "name": "Coralogix",
+    "career_url": "https://coralogix.com/careers/",
+    "category": "Observability / AI"
+  },
+  {
+    "name": "groundcover",
+    "career_url": "https://www.comeet.com/jobs/groundcover/88.008",
+    "category": "Observability / eBPF"
+  },
+  {
+    "name": "Zenity",
+    "career_url": "https://www.comeet.com/jobs/zenity/19.000",
+    "category": "AI Security"
+  },
+  {
+    "name": "BigID",
+    "career_url": "https://job-boards.greenhouse.io/bigid",
+    "category": "Data Security"
+  },
+  {
+    "name": "Guesty",
+    "career_url": "https://www.guesty.com/careers/",
+    "category": "PropTech / SaaS"
+  },
+  {
+    "name": "Datarails",
+    "career_url": "https://job-boards.greenhouse.io/datarails",
+    "category": "Fintech / AI"
+  },
+  {
+    "name": "Bluevine",
+    "career_url": "https://job-boards.greenhouse.io/bluevineisrael",
+    "category": "Fintech"
+  },
+  {
+    "name": "Nebius",
+    "career_url": "https://job-boards.greenhouse.io/nebius",
+    "category": "AI Cloud"
+  },
+  {
+    "name": "BeyondTrust",
+    "career_url": "https://job-boards.greenhouse.io/beyondtrust",
+    "category": "Cybersecurity"
+  },
+  {
+    "name": "Snappy",
+    "career_url": "https://jobs.ashbyhq.com/Snappy",
+    "category": "SaaS"
+  },
+  {
+    "name": "Novidea",
+    "career_url": "https://jobs.ashbyhq.com/novidea",
+    "category": "InsurTech"
+  },
+  {
+    "name": "Irregular",
+    "career_url": "https://jobs.ashbyhq.com/Irregular",
+    "category": "AI Security"
+  },
+  {
+    "name": "Kela Technologies",
+    "career_url": "https://www.comeet.com/jobs/kelatechnologies/2A.007",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Echo",
+    "career_url": "https://jobs.ashbyhq.com/echo.ai",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Skapion",
+    "career_url": "https://www.skapion.com/careers",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Vega",
+    "career_url": "https://www.comeet.com/jobs/vega/C9.009",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Chamelio",
+    "career_url": "https://jobs.ashbyhq.com/chamelio",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "ZyG",
+    "career_url": "https://www.comeet.com/jobs/zyg/DA.006",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Tenzai",
+    "career_url": "https://www.tenzai.com/careers",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Materialspace",
+    "career_url": "https://materialspace.io/careers",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "RealSense",
+    "career_url": "https://www.realsenseai.com/company/careers/",
+    "category": "Core Tech / R&D",
+    "render_js": true
+  },
+  {
+    "name": "Reindeer",
+    "career_url": "https://jobs.ashbyhq.com/reindeer-ai",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Frame Security",
+    "career_url": "https://www.comeet.com/jobs/framesecurity/FA.002",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Fig Security",
+    "career_url": "https://www.comeet.com/jobs/figsecurity/0B.003",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Novee Security",
+    "career_url": "https://www.comeet.com/jobs/noveesecurity/AA.008",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Bay",
+    "career_url": "https://jobs.ashbyhq.com/bay",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Gambit Security",
+    "career_url": "https://www.comeet.com/jobs/gambit_security/BA.00E",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "NewCore",
+    "career_url": "https://www.comeet.com/jobs/newcore/4B.00D",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Act Security",
+    "career_url": "https://jobs.ashbyhq.com/act-security",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Way Security",
+    "career_url": "https://www.comeet.com/jobs/waysecurity/2B.007",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Limy AI",
+    "career_url": "https://limy.ai/careers",
+    "category": "Core Tech / R&D"
+  },
+  {
+    "name": "Charm Security",
+    "career_url": "https://www.comeet.com/jobs/team8/61.003",
     "category": "Core Tech / R&D"
   }
 ]

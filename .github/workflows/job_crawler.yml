@@ -2,11 +2,19 @@ name: Daily Israeli Tech Job Crawler
 
 on:
   schedule:
-    # Runs 4 times a day (UTC 06:00, 10:00, 14:00, 18:00 -> Israel 08:00, 12:00, 16:00, 20:00)
-    - cron: '0 6,10,14,18 * * *'
+    # Primary + backup off-peak triggers per window (UTC 06, 10, 14, 18 -> IL ~08, 12, 16, 20)
+    # Avoids :00 queue congestion; backup runs only if the primary trigger was dropped
+    - cron: '17,52 6,10,14,18 * * *'
   workflow_dispatch: # Allows manual run at any time from GitHub UI
+  push: # Re-crawl when the crawler, its settings or the company list change
+    branches: [main]
+    paths: ['job_crawler.py', 'config.json', 'companies_registry_public.json', '.github/workflows/job_crawler.yml']
+
+concurrency: # two runs at once would overwrite each other's data
+  group: job-crawler
 
 permissions:
+  actions: read
   contents: write
 
 jobs:
@@ -14,38 +22,126 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Skip if a recent run already succeeded
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          LAST_RUN=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/job_crawler.yml/runs?status=success&per_page=1" \
+            | jq -r '.workflow_runs[0].created_at // empty')
+          if [ -n "$LAST_RUN" ]; then
+            DIFF=$(($(date +%s) - $(date -d "$LAST_RUN" +%s) ))
+            if [ "$DIFF" -lt 9000 ]; then
+              echo "Last successful run was ${DIFF}s ago (<2.5h). Skipping backup trigger."
+              echo "should_run=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
+
       - name: Checkout Repository
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install Dependencies
+        if: steps.gate.outputs.should_run == 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           playwright install chromium
 
+      - name: Run Tests
+        if: github.event_name == 'push'
+        run: |
+          python -m unittest discover -s tests
+          python test_ats.py
+
+      - name: Restore Runtime Data from Data Branch
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          restore_legacy_seen_jobs() {
+            if [ -f seen_jobs.json ]; then
+              return
+            fi
+            legacy_commit="$(git log -1 --all --diff-filter=AM --format=%H -- seen_jobs.json)"
+            if [ -n "$legacy_commit" ] && git cat-file -e "$legacy_commit:seen_jobs.json" 2>/dev/null; then
+              git show "$legacy_commit:seen_jobs.json" > seen_jobs.json
+            else
+              printf '[]\n' > seen_jobs.json
+            fi
+          }
+
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch origin data
+            if git cat-file -e origin/data:seen_jobs.json 2>/dev/null; then
+              git show origin/data:seen_jobs.json > seen_jobs.json
+            else
+              restore_legacy_seen_jobs
+            fi
+            if git cat-file -e origin/data:audit_report.json 2>/dev/null; then
+              git show origin/data:audit_report.json > audit_report.json
+            fi
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              echo "Failed to check whether the data branch exists."
+              exit "$status"
+            fi
+            restore_legacy_seen_jobs
+          fi
+
       - name: Run Job Crawler
+        if: steps.gate.outputs.should_run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-flash-lite-latest"
         run: |
           python job_crawler.py
 
-      - name: Commit and Push Updated Seen Jobs
+      - name: Commit and Push Runtime Data to Data Branch
+        if: steps.gate.outputs.should_run == 'true'
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add seen_jobs.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update seen jobs database [skip ci]" && git pull --rebase origin main && git push origin main)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          data_worktree="$RUNNER_TEMP/job-crawler-data"
+          if git show-ref --verify --quiet refs/remotes/origin/data; then
+            git worktree add --detach "$data_worktree" refs/remotes/origin/data
+          else
+            git worktree add --detach "$data_worktree" HEAD
+            git -C "$data_worktree" switch --orphan data
+          fi
+
+          cp seen_jobs.json "$data_worktree/seen_jobs.json"
+          cp audit_report.json "$data_worktree/audit_report.json"
+          git -C "$data_worktree" config user.name "github-actions[bot]"
+          git -C "$data_worktree" config user.email "github-actions[bot]@users.noreply.github.com"
+          git -C "$data_worktree" add -f seen_jobs.json audit_report.json
+          if git -C "$data_worktree" diff --cached --quiet; then
+            echo "Runtime data has no changes."
+          else
+            git -C "$data_worktree" commit -m "Auto-update crawler runtime data [skip ci]"
+            git -C "$data_worktree" push origin HEAD:refs/heads/data
+          fi
+          git worktree remove --force "$data_worktree"
 
       - name: Upload Daily Excel Report
         uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.gate.outputs.should_run == 'true'
         with:
           name: daily-jobs-excel
           path: new_jobs_*.xlsx

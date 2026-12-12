@@ -264,7 +264,7 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
         <option value="company">לפי חברה</option><option value="prio">לפי עדיפות</option>
       </select>
       <label class="ck"><input type="checkbox" id="fMyCities"> רק המיקומים שלי</label>
-      <label class="ck"><input type="checkbox" id="fNoise"> הצג רעש</label>
+      <label class="ck"><input type="checkbox" id="fNoise"> הצג גם מסוננות וסגורות</label>
     </div>
     <div class="chips" id="statusChips"></div>
     <div class="chips" id="roleChips"></div>
@@ -338,6 +338,10 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
         <div id="chCompany"></div>
       </div>
       <div class="panel">
+        <div class="ph"><div><h3>הטכנולוגיות המבוקשות</h3><p class="hint">בכמה משרות שמתאימות לך כל טכנולוגיה נדרשת. ✓ מסמן כישור שכבר בפרופיל שלך.</p></div></div>
+        <div id="chSkill"></div>
+      </div>
+      <div class="panel">
         <div class="ph"><div><h3>משרות לפי רמת ניסיון</h3><p class="hint">לפי מה שזוהה בכותרת המשרה או על ידי הסורק</p></div></div>
         <div id="chLevel"></div>
       </div>
@@ -378,7 +382,7 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
         </div>
       </div>
       <div class="panel"><h3>🧠 הכישורים שלי</h3><p class="hint">משרות שמזכירות את הכישורים האלה יקבלו ציון התאמה גבוה יותר. Enter להוספה, לחיצה להסרה.</p>
-        <div class="tagsin" id="skillsTags"></div><input id="skillIn" placeholder="למשל: Python, React, SQL" style="width:100%">
+        <datalist id="skillList"></datalist><div class="tagsin" id="skillsTags"></div><input id="skillIn" list="skillList" placeholder="למשל: Python, React, SQL" style="width:100%">
       </div>
       <div class="panel"><h3>📍 מיקומים מועדפים</h3><p class="hint">אפשר לבחור עיר או אזור שלם (למשל "השרון" או "גוש דן"). משרות במיקומים האלה יקבלו בונוס בציון, ואפשר גם לסנן רק אותן.</p>
         <div class="tagsin" id="cityTags"></div><input id="cityIn" list="placeList" placeholder="הקלד/י עיר או אזור ולחץ/י Enter" style="width:100%">
@@ -529,6 +533,7 @@ function enrichOne(r,custom){
   const text=title+' '+(r.url||'')+' '+(r.location&&!/^israel$/i.test(r.location)?r.location:'');
   j.id=r.id||hash(r.url||dedupKey(j));
   j.roles=ROLES.filter(([,re])=>re.test(text)).map(([n])=>n);
+  j.skills=Array.isArray(r.skills)?r.skills.map(String):[];
   j.levels=LEVELS.filter(([,re])=>re.test(text)).map(([n])=>n);
   const SEN={student:'סטודנט',junior:'ג׳וניור',mid:'מיד',senior:'בכיר',lead:'בכיר'};
   if(r.seniority&&SEN[r.seniority]){j.levels=j.levels.filter(l=>l!=='מיד'&&l!=='בכיר');if(!j.levels.includes(SEN[r.seniority]))j.levels.push(SEN[r.seniority])}
@@ -574,11 +579,12 @@ const yoeLabel=()=>{const p=st.profile,o=YOE_OPTS.find(([a,b])=>a===p.yoeMin&&b=
 function scoreAll(){
   const p=st.profile,skillRes=p.skills.map(s=>[s,wordRe(s)]);
   for(const j of jobs){
-    const t=j.title+' '+j.url;
+    const t=j.title+' '+j.url+' '+j.skills.join(' , ');
     let sc=30,why=[];
     const lv=levelFit(j,p.yoeMin,p.yoeMax);sc+=lv.d;if(lv.why)why.push(lv.why);
     j.noise=j.baseNoise||(!j.custom&&!!lv.mismatch);j.noiseWhy=j.baseNoise?j.baseWhy:lv.why;
-    const hit=skillRes.filter(([,re])=>re.test(t)).map(([s])=>s);
+    j.gone=!j.noise&&!!j.closed_at&&stOf(j)==='new';if(j.gone){j.noise=true;j.noiseWhy='המשרה נסגרה'}
+    const hit=skillRes.filter(([,re])=>re.test(t)).map(([s])=>s);j.hit=hit;
     if(hit.length){sc+=Math.min(30,hit.length*15);why.push('כישורים: '+hit.join(', '))}
     const rh=j.roles.filter(r=>p.roles.includes(r));
     if(rh.length){sc+=15;why.push('תחום מועדף: '+rh.join(', '))}
@@ -596,6 +602,7 @@ const stOf=j=>(st.jobs[j.id]||{}).s||'new';
 function setStatus(id,s){
   const o=rec(id);if(o.s===s)return;o.s=s;o.t=Date.now();(o.h||(o.h=[])).push([s,o.t]);
   if(s==='applied'&&!o.applied)o.applied=today();
+  if((jobs.find(j=>j.id===id)||{}).closed_at)scoreAll();
   if(s==='applied'&&!o.next){o.next=addDays(today(),st.profile.follow);o.nextText='פולואפ על ההגשה'}
   save();
 }
@@ -613,7 +620,10 @@ function relDay(ds){const n=daysTo(ds);return n===0?'היום':n===1?'מחר':n=
 
 async function init(){
   if(st.theme)document.documentElement.dataset.theme=st.theme;
-  try{const r=await fetch('seen_jobs.json?'+Date.now());if(!r.ok)throw 0;rawJobs=await r.json()}catch(e){$('#loadErr').classList.remove('hide')}
+  const gh=location.hostname.match(/^([^.]+)\.github\.io$/i),repo=location.pathname.split('/')[1];
+  for(const u of[gh&&repo&&`https://raw.githubusercontent.com/${gh[1]}/${repo}/data/seen_jobs.json`,'seen_jobs.json'].filter(Boolean)){
+    try{const r=await fetch(u+'?'+Date.now());if(!r.ok)continue;const d=await r.json();if(Array.isArray(d)&&d.length){rawJobs=d;break}}catch(e){}}
+  if(!rawJobs.length)$('#loadErr').classList.remove('hide');
   try{const r=await fetch('companies_registry_public.json');companies=await r.json()}catch(e){}
   rebuild();setup();
   if(prevVisit){const n=jobs.filter(j=>!j.noise&&!j.blocked&&isUnseen(j)).length;
@@ -627,12 +637,15 @@ function setup(){
   fill('#fCompany',[...new Set(jobs.map(j=>j.company))].sort((a,b)=>a.localeCompare(b)));
   const cnt={};jobs.filter(j=>!j.noise).forEach(j=>{cnt[j.city]=(cnt[j.city]||0)+1;if(j.region&&j.region!==j.city)cnt[j.region]=(cnt[j.region]||0)+1});
   $('#placeList').innerHTML=REGIONS.map(r=>`<option value="${esc(r)}">אזור${cnt[r]?' · '+cnt[r]+' משרות':''}</option>`).join('')+CITY_DATA.filter(c=>!REGIONS.includes(c[0])).map(([c,r])=>`<option value="${esc(c)}">${esc(r)}${cnt[c]?' · '+cnt[c]+' משרות':''}</option>`).join('');
+  $('#skillList').innerHTML=[...new Set(jobs.flatMap(j=>j.skills))].sort().map(k=>`<option value="${esc(k)}">`).join('');
   $('#yoeBadge').textContent=yoeLabel();syncYoeSelect();
   fill('#cCat',[...new Set(companies.map(c=>c.category))].sort());
 
   $('#aSt').innerHTML=STATUSES.filter(s=>s.k!=='dismissed').map(s=>`<option value="${s.k}">${s.e} ${s.l}</option>`).join('');$('#aSt').value='saved';
   const last=jobs.filter(j=>!j.custom).reduce((m,j)=>j.date>m?j.date:m,new Date(0));
-  $('#lastUpdate').textContent=+last?'הסריקה האחרונה: '+fmtDate(last):'';
+  const stale=+last&&Date.now()-last>4*DAY;
+  $('#lastUpdate').textContent=+last?(stale?'⚠️ ':'')+'עדכון אחרון: '+fmtDate(last):'';
+  $('#lastUpdate').title=stale?'לא נוספו משרות כבר כמה ימים. ייתכן שהסורק לא רץ: בדקו את לשונית Actions ב-GitHub.':'';
 }
 
 /* ---------- JOBS ---------- */
@@ -640,6 +653,7 @@ let fStatus='active',fRole='';
 function visibleBase(){return jobs.filter(j=>($('#fNoise').checked||!j.noise)&&!j.blocked)}
 function filtered(){
   const q=$('#q').value.trim().toLowerCase(),co=$('#fCompany').value,city=$('#fCity').value.trim(),dv=$('#fDate').value,myc=$('#fMyCities').checked;
+  const qSkill=q&&jobs.some(j=>j.skills.some(k=>k.toLowerCase()===q))&&wordRe(q); // "go" the language, not every title containing "go"
   let r=visibleBase().filter(j=>{
     const s=stOf(j);
     if(fStatus==='active'&&(s==='dismissed'||s==='rejected'))return false;
@@ -650,7 +664,8 @@ function filtered(){
     if(myc&&st.profile.cities.length&&!inMyPlaces(j))return false;
     if(dv==='since'&&!isUnseen(j))return false;
     if(dv&&dv!=='since'&&Date.now()-j.date>+dv*DAY)return false;
-    if(q){const o=st.jobs[j.id]||{};if(!(j.title+' '+j.company+' '+j.roles.join(' ')+' '+j.city+' '+j.region+' '+(o.n||'')+' '+(o.contact||'')).toLowerCase().includes(q))return false}
+    if(qSkill){if(!j.skills.some(k=>k.toLowerCase()===q)&&!qSkill.test(j.title))return false}
+    else if(q){const o=st.jobs[j.id]||{};if(!(j.title+' '+j.company+' '+j.skills.join(' ')+' '+j.roles.join(' ')+' '+j.city+' '+j.region+' '+(o.n||'')+' '+(o.contact||'')).toLowerCase().includes(q))return false}
     return true;
   });
   const so=$('#fSort').value,pr=j=>(st.jobs[j.id]||{}).p||0;
@@ -692,7 +707,8 @@ function card(j){
     <h3 data-a="open" dir="auto">${esc(j.title)}</h3>
     <div class="meta"><span class="match ${matchCls(j.score)}" title="${esc(j.why.join(' · ')||'הוסף כישורים בפרופיל לשיפור הדיוק')}">התאמה ${j.score}%</span>
       ${j.levels.map(l=>`<span class="tag t-lvl">${l}</span>`).join('')}${j.roles.map(r=>`<span class="tag t-role">${esc(r)}</span>`).join('')}
-      ${j.noise?`<span class="tag t-bad">⚠ ${j.noiseWhy}</span>`:''}</div>
+      ${j.noise?`<span class="tag t-bad">⚠ ${esc(j.noiseWhy)}</span>`:j.closed_at?'<span class="tag t-bad">🔒 המשרה נסגרה</span>':''}</div>
+    ${j.skills.length?`<div class="meta">${skillTags(j,6)}</div>`:''}
     ${ref||o.contact?`<div class="meta"><span class="tag t-warn">👥 ${esc(o.contact||ref.referral_contact)}${ref&&ref.referral_type&&!o.contact?' ('+esc(ref.referral_type)+')':''}</span></div>`:''}
     ${o.next&&!['rejected','dismissed','offer'].includes(s)?`<div class="meta"><span class="tag ${daysTo(o.next)<0?'t-bad':daysTo(o.next)===0?'t-warn':''}">⏰ ${esc(o.nextText||'צעד הבא')}: ${relDay(o.next)}</span></div>`:''}
     ${o.n?`<div class="meta" style="color:var(--text)">📝 ${esc(o.n.slice(0,120))}${o.n.length>120?'…':''}</div>`:''}
@@ -705,6 +721,10 @@ function card(j){
       ${s!=='dismissed'?'<button class="btn sm" data-a="dismiss" title="לא רלוונטי">🙈</button>':''}
     </div></article>`;
 }
+// the user's own skills come first and are highlighted
+function skillTags(j,max){const s=[...j.skills].sort((a,b)=>mine(j,b)-mine(j,a));
+  return s.slice(0,max).map(k=>`<span class="tag ${mine(j,k)?'t-new':''}" dir="ltr">${esc(k)}</span>`).join('')+(s.length>max?`<span title="${esc(s.slice(max).join(', '))}">+${s.length-max}</span>`:'')}
+const mine=(j,k)=>(j.hit||[]).some(h=>wordRe(h).test(k))?1:0;
 let shown=60;
 function renderJobs(){
   renderGoal();renderStats('#stats');renderChips();
@@ -720,6 +740,9 @@ function openJob(id){
     <div class="meta"><b style="color:var(--text);font-size:15px">${esc(j.company)}</b><span>· ${esc(j.city)}</span><span class="sp"></span><span class="match ${matchCls(j.score)}">התאמה ${j.score}%</span></div>
     <h3 style="margin:6px 0 4px" dir="auto">${esc(j.title)}</h3>
     ${j.why.length?`<div class="meta" style="margin-bottom:6px">✔ ${esc(j.why.join(' · '))}</div>`:''}
+    ${j.closed_at?`<div class="alert" style="margin:8px 0">🔒 המשרה כבר לא מופיעה באתר החברה (זוהה ב-${fmtDate(j.closed_at)})</div>`:''}
+    ${j.skills.length?`<div class="meta" style="margin-bottom:6px">${skillTags(j,99)}</div>`:''}
+    ${j.experience&&/[א-ת]/.test(j.experience)?`<div class="meta" style="margin-bottom:6px">🎓 ${esc(j.experience)}</div>`:''}
     ${ref?`<div class="alert" style="margin:8px 0">👥 רפרל מהרשימה: <b>${esc(ref.referral_contact)}</b> ${esc(ref.referral_type||'')}</div>`:''}
     <div class="form" style="margin-top:10px">
       <label>סטטוס<select data-f="s">${STATUSES.map(x=>`<option value="${x.k}" ${x.k===stOf(j)?'selected':''}>${x.e} ${x.l}</option>`).join('')}</select></label>
@@ -812,6 +835,8 @@ function renderTasks(){
   if(saved.length)sug.push(`⭐ יש <b>${saved.length}</b> משרות ששמרת לפני יותר מ-3 ימים ועדיין לא הגשת. <a href="#" data-goto="saved">לרשימה</a>`);
   const stale=jobs.filter(j=>stOf(j)==='applied'&&!(st.jobs[j.id]||{}).next&&Date.now()-((st.jobs[j.id]||{}).t||0)>F*DAY);
   if(stale.length)sug.push(`📨 <b>${stale.length}</b> הגשות בלי תגובה ובלי צעד הבא כבר ${F}+ ימים: ${stale.slice(0,4).map(j=>esc(j.company)).join(', ')}. שקול פולואפ או לסמן כנדחה.`);
+  const gone=jobs.filter(j=>j.closed_at&&stOf(j)==='saved');
+  if(gone.length)sug.push(`🔒 <b>${gone.length}</b> משרות ששמרת כבר נסגרו באתר החברה: ${gone.slice(0,3).map(j=>esc(j.company)).join(', ')}. <a href="#" data-goto="saved">לרשימה</a>`);
   const refJobs=jobs.filter(j=>!j.noise&&stOf(j)==='new'&&refMap[j.company.toLowerCase()]);
   if(refJobs.length)sug.push(`👥 יש <b>${refJobs.length}</b> משרות חדשות בחברות שבהן יש לך רפרל: ${[...new Set(refJobs.map(j=>esc(j.company)))].slice(0,5).join(', ')}`);
   const hi=jobs.filter(j=>!j.noise&&!j.blocked&&stOf(j)==='new'&&j.score>=70);
@@ -930,7 +955,7 @@ function jumpTo(set){$('#q').value='';$('#fCompany').value='';$('#fCity').value=
 
 function renderStatsView(){
   const wLine=$('#chLine').clientWidth,wWeeks=$('#chWeeks').clientWidth; // read layout once, before writing
-  const now=Date.now(),rel=jobs.filter(j=>!j.noise&&!j.blocked&&+j.date>0);
+  const now=Date.now(),rel=jobs.filter(j=>(!j.noise||j.gone)&&!j.blocked&&+j.date>0);
   const first=rel.reduce((m,j)=>Math.min(m,+j.date),now);
   const nDays=statRange||Math.min(180,Math.max(7,Math.ceil((now-first)/DAY)+1));
   const days=lastDays(nDays),from=days[0],prevFrom=from-nDays*DAY;
@@ -1004,6 +1029,8 @@ function renderStatsView(){
   const total=rel.length,tipOf=(l,v)=>`<b>${esc(l)}</b><br>${v===1?'משרה אחת':v+' משרות'} · ${pct(v,total)}% מהמשרות הרלוונטיות`;
   hbars('#chRole',count(rel.flatMap(j=>j.roles.length?j.roles:['אחר'])).map(([l,v])=>({label:l,value:v,tip:tipOf(l,v),go:()=>jumpTo(()=>{fRole=l})})));
   hbars('#chRegion',count(rel.map(j=>j.region||'מיקום לא ידוע')).map(([l,v])=>({label:l,value:v,tip:tipOf(l,v),go:l==='מיקום לא ידוע'?null:()=>jumpTo(()=>{$('#fCity').value=l})})));
+  const have=st.profile.skills.map(wordRe);
+  hbars('#chSkill',count(rel.flatMap(j=>j.skills)).slice(0,12).map(([l,v])=>({label:(have.some(re=>re.test(l))?'✓ ':'')+l,value:v,tip:tipOf(l,v),go:()=>jumpTo(()=>{$('#q').value=l})})));
   hbars('#chCompany',count(rel.map(j=>j.company)).slice(0,10).map(([l,v])=>({label:l,value:v,tip:tipOf(l,v),go:()=>jumpTo(()=>{$('#fCompany').value=l})})));
   const LV_ORDER=['סטודנט','בוגר','ג׳וניור','מיד','בכיר','לא צוין'];const lvc=Object.fromEntries(count(rel.flatMap(j=>j.levels.length?j.levels:['לא צוין'])));
   hbars('#chLevel',LV_ORDER.filter(l=>lvc[l]).map(l=>({label:l,value:lvc[l],tip:tipOf(l,lvc[l])})));

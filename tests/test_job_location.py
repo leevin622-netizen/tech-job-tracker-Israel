@@ -68,6 +68,10 @@ class JobLocationTests(unittest.TestCase):
             [{"name": "Broken", "url": "https://broken.example/jobs"}],
         )
         self.assertEqual(
+            diagnostics["companies"]["failed"],
+            [{"name": "Broken", "url": "https://broken.example/jobs", "reason": "HTTP error 404"}],
+        )
+        self.assertEqual(
             diagnostics["ai"]["rejected_sample"][0]["rejection_stage"],
             "description_gate",
         )

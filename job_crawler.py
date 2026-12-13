@@ -142,6 +142,7 @@ def new_run_diagnostics(total_companies):
             },
             "failure_breakdown": {},
             "broken_404": [],
+            "failed": [],
         },
         "filtering": {
             "candidate_links_found": 0,
@@ -194,6 +195,7 @@ def record_company_scrape(diagnostics, name, url, success, reason="", method="un
         category = str(reason or "Unknown")
     breakdown = companies["failure_breakdown"]
     breakdown[category] = breakdown.get(category, 0) + 1
+    companies["failed"].append({"name": name, "url": url, "reason": str(reason)[:200]})
     if category == "404":
         companies["broken_404"].append({"name": name, "url": url})
 
@@ -2189,6 +2191,7 @@ def main():
         "failed_scrapes": 0,
         "failure_breakdown": {},
         "broken_404": [],
+        "failed": [],
         "scrape_methods": {"ats_api": 0, "html": 0, "playwright": 0, "unknown": 0},
     })
     for company_name, result in company_results.items():

@@ -59,6 +59,8 @@ skills = jc.extract_skills("Python, Java and C++; React/Node.js, Go, k8s. Going 
 assert {"Python", "Java", "JavaScript", "C++", "React", "Node.js", "Go", "Kubernetes"} <= set(skills), skills
 assert jc.extract_skills("Going to digital ergonomics") == []
 
+assert all(jc.ISRAEL_LOCATION_REGEX.search(c) for c in ("Raanana", "Ra'anana", "Ra'ananna"))
+
 # --- rule-based verification keeps the AI answer format
 req = "Requirements: 3+ years of experience with Python. " * 5
 jobs = [
@@ -95,6 +97,13 @@ jc._workday_next, jc._workday_wait_left = 0.0, 5  # budget spent: give up instea
 with mock.patch.object(jc.requests, "get", return_value=mock.Mock(status_code=429, headers={"Retry-After": "60"})) as get:
     assert jc.workday_request("get", "https://x.wd1.myworkdayjobs.com/").status_code == 429
 assert get.call_count == 1
+
+# --- home crawl: updates and adds without touching other companies or repeating a posting
+import local_crawl
+job = lambda company, title, **extra: {"company": company, "title": title, "url": f"https://x.com/{title}", **extra}
+latest = [job("a", "t1"), job("b", "t2")]
+crawled = [job("a", "t1", closed_at="2026-01-01"), job("a", "t2"), job("a", "t3")]
+assert local_crawl.merge(latest, crawled) == [crawled[0], latest[1], crawled[2]]
 print("offline: OK")
 
 if "--live" in sys.argv:

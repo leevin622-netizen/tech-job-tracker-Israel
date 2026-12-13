@@ -332,7 +332,7 @@ ISRAEL_LOCATION_REGEX = re.compile(
     r"beer[\s\-_]+sheva|באר[\s\-_]+שבע|petah[\s\-_]+tikva|פתח[\s\-_]+תקווה|raanana|רעננה|rehovot|רחובות|"
     r"ramat[\s\-_]+gan|רמת[\s\-_]+גן|yokneam|יוקנעם|glil[\s\-_]+yam|גליל[\s\-_]+ים|netanya|נתניה|"
     r"kfar[\s\-_]+saba|כפר[\s\-_]+סבא|holon|חולון|remote\s*\(?israel\)?|"
-    r"tlv|jaffa|petach[\s\-_]+tikva|פתח[\s\-_]+תקוה|ra['’]anana|kefar[\s\-_]+sava|herzl?iy?ya|yoqne?['’]?am|yokne['’]am|be['’]er[\s\-_]+sheva|"
+    r"tlv|jaffa|petach[\s\-_]+tikva|פתח[\s\-_]+תקוה|ra['’]?anann?a|kefar[\s\-_]+sava|herzl?iy?ya|yoqne?['’]?am|yokne['’]am|be['’]er[\s\-_]+sheva|"
     r"rishon[\s\-_]+le[\s\-_]*(?:zion|tsiyon|ziyyon)|ראשון[\s\-_]+לציון|modi['’]?in|מודיעין|לוד|ramla|רמלה|rosh[\s\-_]+ha['’]?ayin|ראש[\s\-_]+העין|"
     r"hod[\s\-_]+hasharon|הוד[\s\-_]+השרון|ramat[\s\-_]+hasharon|רמת[\s\-_]+השרון|giv['’]?atayim|גבעתיים|bnei[\s\-_]+brak|בני[\s\-_]+ברק|"
     r"ness[\s\-_]+ziona|נס[\s\-_]+ציונה|yavne|יבנה|ashdod|אשדוד|ashkelon|אשקלון|[kq]ir?yat[\s\-_]+\w+|קרי+ת[\s\-_]+[א-ת]+|caesarea|קיסריה|"

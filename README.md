@@ -88,6 +88,7 @@ python job_crawler.py
 * `config.json` — קובץ הגדרות הדרישות (שנות ניסיון, תפקידים, מיקום).
 * `job_crawler.py` — מנוע הסריקה המקבילי והסינון מול Gemini AI.
   * מקורות משרות: ממשקי JSON ציבוריים של Greenhouse, Lever, Ashby, Comeet, Workday ו-SmartRecruiters. דפי קריירה של חברות שמטמיעים לוח של אחת מהמערכות האלה (iframe, סקריפט או קישור) מזוהים אוטומטית ונסרקים דרך הממשק. שאר האתרים נסרקים כ-HTML, ובמקרה הצורך דרך Playwright.
+* `local_crawl.py` — סריקה מהמחשב הביתי של החברות שנכשלו בהרצה האחרונה ב-GitHub, ופרסום המשרות לענף `data` (רץ יומית דרך Windows Task Scheduler, יומן: `local_crawl.log`).
 * `test_ats.py` — בדיקה עצמית למקורות (`python test_ats.py --live` בודק גם מול השרתים האמיתיים).
 * `index.html` — ממשק הווב האינטראקטיבי למעקב אחר משרות וטעינת רפרלים מקומית.
 * `seen_jobs.json` — מאגר המשרות שאותרו (מתעדכן אוטומטית על ידי הבוט).

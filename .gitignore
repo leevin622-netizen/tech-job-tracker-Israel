@@ -11,3 +11,4 @@ new_jobs_*.xlsx
 __pycache__/
 *.pyc
 .DS_Store
+local_crawl.log

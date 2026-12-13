@@ -20,6 +20,7 @@ permissions:
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 120 # a hung crawl would otherwise block later runs for 6 hours
 
     steps:
       - name: Skip if a recent run already succeeded

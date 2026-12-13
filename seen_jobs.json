@@ -1936,7 +1936,8 @@
     "location": "Petah Tikva / Israel",
     "url": "https://logica-it.com/jobs/21503/",
     "experience": "Integration Developer role without explicit minimum years requirement",
-    "discovered_at": "2026-12-10T22:55:15.500086+00:00"
+    "discovered_at": "2026-12-10T22:55:15.500086+00:00",
+    "closed_at": "2026-12-13T08:00:28.222959+00:00"
   },
   {
     "company": "abra",
@@ -19184,5 +19185,35 @@
       "LLM"
     ],
     "discovered_at": "2026-12-13T07:07:59.265259+00:00"
+  },
+  {
+    "company": "Cato Networks",
+    "title": "SW Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv District, Israel",
+    "url": "https://www.catonetworks.com/careers/careers-post/5058079101?gh_jid=5058079101",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Linux"
+    ],
+    "discovered_at": "2026-12-13T08:04:36.104191+00:00"
+  },
+  {
+    "company": "Cato Networks",
+    "title": "SW Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv District, Israel",
+    "url": "https://www.catonetworks.com/careers/careers-post/5058066101?gh_jid=5058066101",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Linux"
+    ],
+    "discovered_at": "2026-12-13T08:04:36.105715+00:00"
   }
 ]

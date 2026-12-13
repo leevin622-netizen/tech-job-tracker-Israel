@@ -19081,5 +19081,107 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:26.500063+00:00"
+  },
+  {
+    "company": "Jedify",
+    "title": "AI Engineer R&D · Tel Aviv",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://jedify.com/careers/ai-engineer/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "Django",
+      "AWS",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-13T07:07:59.206671+00:00"
+  },
+  {
+    "company": "Legit Security",
+    "title": "Senior Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/legitsecurity.com/37.004/senior-software-engineer/DE.E6E",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "C#",
+      "Go",
+      "React",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-13T07:07:59.259767+00:00"
+  },
+  {
+    "company": "Legit Security",
+    "title": "Senior SW Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/legitsecurity.com/37.004/senior-sw-engineer/3B.37E",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "C#",
+      "Go",
+      "React",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-13T07:07:59.263155+00:00"
+  },
+  {
+    "company": "Legit Security",
+    "title": "Software Eng Team Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/legitsecurity.com/37.004/software-eng-team-lead/6A.37E",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-13T07:07:59.265259+00:00"
   }
 ]

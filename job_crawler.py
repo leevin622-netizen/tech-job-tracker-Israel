@@ -26,6 +26,7 @@ import json
 import time
 import hashlib
 import html
+import threading
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -675,6 +676,30 @@ def build_workday_cxs_url(host, tenant, site, path="jobs"):
     return f"https://{host}/wday/cxs/{tenant}/{site}/{path.lstrip('/')}"
 
 
+WORKDAY_INTERVAL = 0.4  # seconds between requests
+_workday_lock = threading.Lock()
+_workday_next = 0.0
+
+
+def workday_request(method, url, **kwargs):
+    """Workday limits requests per IP across all its customers, so every company shares one paced queue."""
+    global _workday_next
+    for attempt in range(4):
+        with _workday_lock:
+            now = time.monotonic()
+            slot = max(now, _workday_next)
+            _workday_next = slot + WORKDAY_INTERVAL
+        time.sleep(slot - now)
+        response = getattr(requests, method)(url, **kwargs)
+        if response.status_code != 429:
+            break
+        retry_after = response.headers.get("Retry-After", "")
+        wait = min(int(retry_after), 60) if retry_after.isdigit() else 10 * (attempt + 1)
+        with _workday_lock:  # pause the other companies too
+            _workday_next = max(_workday_next, time.monotonic() + wait)
+    return response
+
+
 def _job_location_text(location):
     if isinstance(location, dict):
         return ", ".join(
@@ -710,7 +735,8 @@ def try_ats_api_scrape(company_info, url):
         candidates = []
         try:
             for offset in range(0, 100, 20):
-                response = requests.post(
+                response = workday_request(
+                    "post",
                     api_url,
                     json={
                         "appliedFacets": {},
@@ -750,7 +776,7 @@ def try_ats_api_scrape(company_info, url):
                         detail_url = build_workday_cxs_url(
                             workday_host, tenant, site, external_path
                         )
-                        detail_response = requests.get(detail_url, headers=HEADERS, timeout=10)
+                        detail_response = workday_request("get", detail_url, headers=HEADERS, timeout=10)
                         if detail_response.status_code == 200:
                             detail_payload = detail_response.json()
                             details = detail_payload.get("jobPostingInfo", {})
@@ -1855,7 +1881,7 @@ def is_job_closed(url):
         if workday:
             host, tenant, site = workday
             path = urlparse(url).path.split(f"/{site}", 1)[-1]
-            r = requests.get(build_workday_cxs_url(host, tenant, site, path), headers={**HEADERS, "Accept": "application/json"}, timeout=10)
+            r = workday_request("get", build_workday_cxs_url(host, tenant, site, path), headers={**HEADERS, "Accept": "application/json"}, timeout=10)
             return r.status_code in (404, 410)
         r = requests.get(url, headers=HEADERS, timeout=10)
         if r.status_code in (404, 410):

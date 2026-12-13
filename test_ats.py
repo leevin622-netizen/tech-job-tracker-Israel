@@ -85,6 +85,13 @@ seen.append({"company": "a", "title": "back", "url": "https://a.com/back", "clos
 with mock.patch.object(jc.requests, "get", fake_get):
     jc.update_known_jobs(seen, [{"company": "a", "title": "back", "url": "https://a.com/back"}])
 assert [bool(j.get("closed_at")) for j in seen] == [True, True, False, False, False], seen
+
+# --- Workday: waits as asked after a 429, then retries
+replies = [mock.Mock(status_code=429, headers={"Retry-After": "7"}), mock.Mock(status_code=200)]
+with mock.patch.object(jc.requests, "get", side_effect=replies), mock.patch.object(jc.time, "sleep") as sleep:
+    assert jc.workday_request("get", "https://x.wd1.myworkdayjobs.com/").status_code == 200
+assert 6 < sleep.call_args[0][0] <= 7, sleep.call_args
+jc._workday_next = 0.0
 print("offline: OK")
 
 if "--live" in sys.argv:

@@ -679,11 +679,12 @@ def build_workday_cxs_url(host, tenant, site, path="jobs"):
 WORKDAY_INTERVAL = 0.4  # seconds between requests
 _workday_lock = threading.Lock()
 _workday_next = 0.0
+_workday_wait_left = 180  # seconds per run; GitHub's shared IPs can stay blocked for hours
 
 
 def workday_request(method, url, **kwargs):
     """Workday limits requests per IP across all its customers, so every company shares one paced queue."""
-    global _workday_next
+    global _workday_next, _workday_wait_left
     for attempt in range(4):
         with _workday_lock:
             now = time.monotonic()
@@ -696,7 +697,12 @@ def workday_request(method, url, **kwargs):
         retry_after = response.headers.get("Retry-After", "")
         wait = min(int(retry_after), 60) if retry_after.isdigit() else 10 * (attempt + 1)
         with _workday_lock:  # pause the other companies too
-            _workday_next = max(_workday_next, time.monotonic() + wait)
+            resume = time.monotonic() + wait
+            added = max(0, resume - max(_workday_next, time.monotonic()))
+            if added > _workday_wait_left:
+                break
+            _workday_wait_left -= added
+            _workday_next = max(_workday_next, resume)
     return response
 
 

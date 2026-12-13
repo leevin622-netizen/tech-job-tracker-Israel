@@ -91,7 +91,10 @@ replies = [mock.Mock(status_code=429, headers={"Retry-After": "7"}), mock.Mock(s
 with mock.patch.object(jc.requests, "get", side_effect=replies), mock.patch.object(jc.time, "sleep") as sleep:
     assert jc.workday_request("get", "https://x.wd1.myworkdayjobs.com/").status_code == 200
 assert 6 < sleep.call_args[0][0] <= 7, sleep.call_args
-jc._workday_next = 0.0
+jc._workday_next, jc._workday_wait_left = 0.0, 5  # budget spent: give up instead of waiting
+with mock.patch.object(jc.requests, "get", return_value=mock.Mock(status_code=429, headers={"Retry-After": "60"})) as get:
+    assert jc.workday_request("get", "https://x.wd1.myworkdayjobs.com/").status_code == 429
+assert get.call_count == 1
 print("offline: OK")
 
 if "--live" in sys.argv:

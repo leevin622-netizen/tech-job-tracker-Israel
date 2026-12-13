@@ -19215,5 +19215,40 @@
       "Linux"
     ],
     "discovered_at": "2026-12-13T08:04:36.105715+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת COBOL",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "רמת גן, Israel",
+    "url": "https://logica-it.com/jobs/22148266/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-13T08:10:05.445594+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מהנדס מערכת/ Principal Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/20159/",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "lead",
+    "skills": [
+      ".NET",
+      "React",
+      "Azure",
+      "Kubernetes",
+      "Kafka",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-13T08:10:05.445594+00:00"
   }
 ]

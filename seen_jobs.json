@@ -1108,7 +1108,8 @@
     "location": "Rehovot",
     "url": "https://jobs.appliedmaterials.com/job/rehovot/global-product-support-gps-engineer/95/103458466064",
     "experience": "0-2 years of experience",
-    "discovered_at": "2026-11-24T13:27:43.099874"
+    "discovered_at": "2026-11-24T13:27:43.099874",
+    "closed_at": "2026-12-14T02:01:34.687777+00:00"
   },
   {
     "company": "upwind",
@@ -1128,7 +1129,8 @@
     "location": "Rehovot, Israel",
     "url": "https://jobs.appliedmaterials.com/job/rehovot/junior-systems-engineer/95/103765045872",
     "experience": "Junior / Graduate role suitable for entry level (0-2 YOE)",
-    "discovered_at": "2026-11-26T01:18:09.155338"
+    "discovered_at": "2026-11-26T01:18:09.155338",
+    "closed_at": "2026-12-14T02:01:34.687795+00:00"
   },
   {
     "company": "Applied Materials",
@@ -1461,7 +1463,8 @@
     "location": "Ramat Gan, Israel",
     "url": "https://jobs.eu.lever.co/mobileye/da4f0a8d-6af3-4150-9acf-1898e83d5a61/apply",
     "experience": "Non-senior C++ Developer role with no minimum years requirement",
-    "discovered_at": "2026-12-02T11:00:16.753420+00:00"
+    "discovered_at": "2026-12-02T11:00:16.753420+00:00",
+    "closed_at": "2026-12-14T02:01:34.687822+00:00"
   },
   {
     "company": "Mobileye",
@@ -1628,7 +1631,8 @@
     "location": "Jerusalem",
     "url": "https://jobs.eu.lever.co/mobileye/2a8920e0-6dc6-48a8-b8b7-2f42f432e637/apply",
     "experience": "Algorithm Developer requiring grade sheet submission, typical for student/graduate positions",
-    "discovered_at": "2026-12-03T06:36:38.473128+00:00"
+    "discovered_at": "2026-12-03T06:36:38.473128+00:00",
+    "closed_at": "2026-12-14T02:01:34.687842+00:00"
   },
   {
     "company": "Mobileye",
@@ -7239,7 +7243,8 @@
       "Airflow",
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:01.130950+00:00"
+    "discovered_at": "2026-12-12T22:56:01.130950+00:00",
+    "closed_at": "2026-12-14T02:01:34.687891+00:00"
   },
   {
     "company": "Fetcherr",
@@ -7262,7 +7267,8 @@
       "Airflow",
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:01.135950+00:00"
+    "discovered_at": "2026-12-12T22:56:01.135950+00:00",
+    "closed_at": "2026-12-14T02:01:34.687895+00:00"
   },
   {
     "company": "Fetcherr",
@@ -9616,7 +9622,8 @@
       "SQL",
       "AWS"
     ],
-    "discovered_at": "2026-12-12T22:56:05.870188+00:00"
+    "discovered_at": "2026-12-12T22:56:05.870188+00:00",
+    "closed_at": "2026-12-14T02:01:34.687948+00:00"
   },
   {
     "company": "Next Insurance",
@@ -19284,5 +19291,396 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-13T08:30:45.301824+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "Formal Verification student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.021101+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "Formal Verification student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://jobs.apple.com/en-il/details/200697678-0865/formal-verification-student?team=HRDWR",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.023779+00:00"
+  },
+  {
+    "company": "biocatch",
+    "title": "Mobile Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/biocatch/03.00E/mobile-developer/EE.27D",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "React",
+      "Node.js",
+      "Machine Learning",
+      "Android",
+      "iOS"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.159517+00:00"
+  },
+  {
+    "company": "Claroty",
+    "title": "Network Researcher Team Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/Claroty/F2.004/network-researcher-team-lead/A3.670",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.235525+00:00"
+  },
+  {
+    "company": "Claroty",
+    "title": "Software Architect",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/Claroty/F2.004/software-architect/3D.473",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Azure",
+      "Docker",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.241080+00:00"
+  },
+  {
+    "company": "Connecteam",
+    "title": "Full Stack Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv District, Israel",
+    "url": "https://connecteam.com/careers/6227866004",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "React",
+      "React Native",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.340673+00:00"
+  },
+  {
+    "company": "Connecteam",
+    "title": "Senior Full Stack Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv District, Israel",
+    "url": "https://connecteam.com/careers/6092468004",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "React",
+      "React Native",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.344294+00:00"
+  },
+  {
+    "company": "hiBob",
+    "title": "Senior Backend Engineer – Canada – EST Permanent | Canada",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/360ec98d-ca90-4590-b5fd-96e52ae6722f",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Scala",
+      "SQL",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.478403+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת תוכנה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22148276/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      ".NET",
+      "SQL",
+      "NoSQL",
+      "React",
+      "Angular",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Git"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.590438+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מהנדס/ת אבטחת מידע",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "לוד, Israel",
+    "url": "https://logica-it.com/jobs/22148275/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Azure",
+      "iOS"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.642562+00:00"
+  },
+  {
+    "company": "Next Insurance",
+    "title": "Information Systems Engineer-Automations & Integrations",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Kfar Saba, Israel",
+    "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8229188003",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.691279+00:00"
+  },
+  {
+    "company": "Pango",
+    "title": "AI Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/pango/59.002/ai-lead/F8.673",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-14T02:07:02.787026+00:00"
+  },
+  {
+    "company": "Riskified",
+    "title": "Senior Software Engineer ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8966739002",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Node.js",
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.867892+00:00"
+  },
+  {
+    "company": "Torq",
+    "title": "Lead Security Research Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/torq/jobs/6291070004",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-14T02:07:02.939320+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "AI & Threats Engineering",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/upwind/49.004/ai--threats-engineering/D8.674",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "LLM",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-14T02:07:02.989773+00:00"
+  },
+  {
+    "company": "Nebius",
+    "title": "Senior Business and Data Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://careers.nebius.com/?gh_jid=5054481101",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Tableau",
+      "Excel"
+    ],
+    "discovered_at": "2026-12-14T02:07:03.220897+00:00"
+  },
+  {
+    "company": "groundcover",
+    "title": "Software Architect",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/groundcover/88.008/software-architect/7E.172",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "C++",
+      "Go",
+      "Rust",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-14T02:07:03.233661+00:00"
+  },
+  {
+    "company": "Salesforce",
+    "title": "Senior Offensive AI Security Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel - Tel Aviv",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-14T02:07:03.377324+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Technical-Product-Engineer--Cortex-Agentic-Endpoint-Security-_JR-024875-1",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-14T02:07:03.382449+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Senior Staff Software Engineer -Issues & Cases (Cortex)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv, Israel",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Staff-Software-Engineer--Issues---Cases--Cortex-_JR-025407",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Go",
+      "SQL",
+      "NoSQL",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Snowflake",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-14T02:07:03.474868+00:00"
+  },
+  {
+    "company": "Marvell Israel",
+    "title": "Hardware Board Design Senior Staff Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "IL - Yokneam, Israel",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Hardware-Board-Design-Senior-Staff-Engineer_2603477",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-14T02:07:03.481772+00:00"
+  },
+  {
+    "company": "RealSense",
+    "title": "Junior Product Quality and Reliability Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://realsense.bamboohr.com/careers/89",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": 0,
+    "seniority": "junior",
+    "skills": [
+      "Excel"
+    ],
+    "discovered_at": "2026-12-14T02:07:03.484735+00:00"
   }
 ]

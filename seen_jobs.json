@@ -553,7 +553,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all",
     "experience": "Student position, entry-level",
-    "discovered_at": "2026-11-08T12:20:40.882570"
+    "discovered_at": "2026-11-08T12:20:40.882570",
+    "closed_at": "2026-12-15T01:51:02.668655+00:00"
   },
   {
     "company": "KPMG",
@@ -573,7 +574,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/A1.543/security-analyst-student-position/all",
     "experience": "Student Position (0-2 YOE)",
-    "discovered_at": "2026-11-08T18:35:18.922478"
+    "discovered_at": "2026-11-08T18:35:18.922478",
+    "closed_at": "2026-12-15T01:51:02.668679+00:00"
   },
   {
     "company": "Fullpath",
@@ -1007,7 +1009,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/5C.D67/research-software-engineer/all",
     "experience": "Junior to mid-level engineering role suitable for early-career or general software engineers",
-    "discovered_at": "2026-11-20T23:30:34.874810"
+    "discovered_at": "2026-11-20T23:30:34.874810",
+    "closed_at": "2026-12-15T01:51:03.862734+00:00"
   },
   {
     "company": "opisoft",
@@ -1087,7 +1090,8 @@
     "location": "Tel Aviv / Ramat Gan",
     "url": "https://www.upwind.io/careers/co/tel-aviv/D6.370/software-engineer-intern/all",
     "experience": "Student position / entry-level with no prior professional experience required.",
-    "discovered_at": "2026-11-22T19:42:56.617713"
+    "discovered_at": "2026-11-22T19:42:56.617713",
+    "closed_at": "2026-12-15T01:51:03.876742+00:00"
   },
   {
     "company": "Applied Materials",
@@ -1119,7 +1123,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all",
     "experience": "Student Position / Entry-level",
-    "discovered_at": "2026-11-25T01:44:02.999473"
+    "discovered_at": "2026-11-25T01:44:02.999473",
+    "closed_at": "2026-12-15T01:51:03.876757+00:00"
   },
   {
     "company": "Applied Materials",
@@ -1331,7 +1336,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/14.078/cloud-security-researcher/all",
     "experience": "Not specified, but suitable for junior/entry level research role without a senior title requirement",
-    "discovered_at": "2026-11-28T14:44:13.173016"
+    "discovered_at": "2026-11-28T14:44:13.173016",
+    "closed_at": "2026-12-15T01:51:03.876779+00:00"
   },
   {
     "company": "upwind",
@@ -1341,7 +1347,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/C6.E69/threat-security-researcher/all",
     "experience": "Not specified, non-senior title",
-    "discovered_at": "2026-11-28T14:44:13.173102"
+    "discovered_at": "2026-11-28T14:44:13.173102",
+    "closed_at": "2026-12-15T01:51:03.876787+00:00"
   },
   {
     "company": "Logica-it",
@@ -1372,7 +1379,8 @@
     "location": "Ramat Gan, Israel",
     "url": "https://www.upwind.io/careers/co/tel-aviv/1F.574/junior-software-engineer-platforms/all",
     "experience": "1 to 3 years of professional experience (within allowed criteria)",
-    "discovered_at": "2026-11-29T11:52:05.554237+00:00"
+    "discovered_at": "2026-11-29T11:52:05.554237+00:00",
+    "closed_at": "2026-12-15T01:51:03.876797+00:00"
   },
   {
     "company": "apple",
@@ -1413,7 +1421,8 @@
     "location": "Tel Aviv",
     "url": "https://www.upwind.io/careers/co/tel-aviv/8F.570/full-stack-engineer/all",
     "experience": "No minimum years of experience required for this non-senior full-stack engineering role",
-    "discovered_at": "2026-11-30T14:38:11.580995+00:00"
+    "discovered_at": "2026-11-30T14:38:11.580995+00:00",
+    "closed_at": "2026-12-15T01:51:03.876801+00:00"
   },
   {
     "company": "apple",
@@ -1763,7 +1772,8 @@
     "location": "Gush Dan, Israel",
     "url": "https://logica-it.com/jobs/21297/",
     "experience": "Entry-level / Unspecified YOE for a non-senior Python Backend role",
-    "discovered_at": "2026-12-04T14:41:45.118978+00:00"
+    "discovered_at": "2026-12-04T14:41:45.118978+00:00",
+    "closed_at": "2026-12-15T01:51:06.432527+00:00"
   },
   {
     "company": "Logica-it",
@@ -8883,7 +8893,8 @@
     "skills": [
       "SQL"
     ],
-    "discovered_at": "2026-12-12T22:56:04.767844+00:00"
+    "discovered_at": "2026-12-12T22:56:04.767844+00:00",
+    "closed_at": "2026-12-15T01:51:08.625969+00:00"
   },
   {
     "company": "Logica-it",
@@ -9096,7 +9107,8 @@
       "Angular",
       "Git"
     ],
-    "discovered_at": "2026-12-12T22:56:05.066080+00:00"
+    "discovered_at": "2026-12-12T22:56:05.066080+00:00",
+    "closed_at": "2026-12-15T01:51:08.698554+00:00"
   },
   {
     "company": "Logica-it",
@@ -10444,7 +10456,8 @@
       "Python",
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:07.359433+00:00"
+    "discovered_at": "2026-12-12T22:56:07.359433+00:00",
+    "closed_at": "2026-12-15T01:51:08.698573+00:00"
   },
   {
     "company": "Overwolf",
@@ -15202,7 +15215,8 @@
       "Kubernetes",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:17.773053+00:00"
+    "discovered_at": "2026-12-12T22:56:17.773053+00:00",
+    "closed_at": "2026-12-15T01:51:10.946727+00:00"
   },
   {
     "company": "Chamelio",
@@ -15226,7 +15240,8 @@
       "Terraform",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:17.778517+00:00"
+    "discovered_at": "2026-12-12T22:56:17.778517+00:00",
+    "closed_at": "2026-12-15T01:51:10.946743+00:00"
   },
   {
     "company": "ZyG",
@@ -19577,7 +19592,8 @@
       "Tableau",
       "Excel"
     ],
-    "discovered_at": "2026-12-14T02:07:03.220897+00:00"
+    "discovered_at": "2026-12-14T02:07:03.220897+00:00",
+    "closed_at": "2026-12-15T01:52:01.445534+00:00"
   },
   {
     "company": "groundcover",
@@ -19732,5 +19748,642 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-14T08:31:29.879381+00:00"
+  },
+  {
+    "company": "AppsFlyer",
+    "title": "Cloud Security Engineer ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://careers.appsflyer.com/jobs/position/8984917002?gh_jid=8984917002",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Terraform"
+    ],
+    "discovered_at": "2026-12-15T01:55:04.312727+00:00"
+  },
+  {
+    "company": "AppsFlyer",
+    "title": "Senior Backend Software Engineer - 2943",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://careers.appsflyer.com/jobs/position/8899639002?gh_jid=8899639002",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Go",
+      "Node.js",
+      "AWS",
+      "Kafka",
+      "Snowflake",
+      "Redis"
+    ],
+    "discovered_at": "2026-12-15T01:55:04.318470+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Applied Scientist, Personalization, Personalization Strategic Initiatives Science",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10628124/applied-scientist-personalization-personalization-strategic-initiatives-science",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "Java",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-15T01:55:04.493392+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "System Hardware Lead Engineer, Nitro Team, Annapurna Labs",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10619885/system-hardware-lead-engineer-nitro-team-annapurna-labs",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "lead",
+    "skills": [
+      "AWS",
+      "Machine Learning",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-15T01:55:04.498253+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "Senior Software AI Engineer AI Netanya Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://www.fetcherr.io/careers/position-69_670",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Azure",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-15T01:55:04.852317+00:00"
+  },
+  {
+    "company": "Israel Discount Bank",
+    "title": "Cloud & AI Risk Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rishon LeTsiyon, Israel",
+    "url": "https://www.comeet.com/jobs/dbank/F8.004/cloud--ai-risk-lead/69.67B",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-15T01:55:04.995068+00:00"
+  },
+  {
+    "company": "Lumenis",
+    "title": "Supplier & Operation Quality Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokne'am Illit, Israel",
+    "url": "https://www.comeet.com/jobs/lumenis/A1.00C/supplier--operation-quality-engineer/29.676",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-15T01:55:05.056083+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת Android ו-Flutter",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/22148287/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Git",
+      "Android",
+      "Figma"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.057625+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת ומנתח/ת מערכות BI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ראשון לציון, Israel",
+    "url": "https://logica-it.com/jobs/22148279/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "SQL",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.059112+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Backend Software Engineer Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/backend-software-engineer-ba-04a",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.472015+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Backend Software Engineer Belfast, Northern Ireland (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/backend-software-engineer-ba-04e",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Java",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.475816+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Backend Team Lead Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/backend-team-lead-43-46e",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.479561+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Frontend Developer (Belfast) Belfast, Northern Ireland (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/frontend-developer-belfast-a9-377",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "TypeScript",
+      "React"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.483290+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Frontend Software Engineer Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/frontend-software-engineer-ca-042",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "TypeScript",
+      "React"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.486786+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Junior Cloud Security Validation Engineer India (Remote) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/junior-cloud-security-validation-engineer-a9-f58",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Redis",
+      "Elasticsearch",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.492354+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Senior Backend Software Engineer Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/senior-backend-software-engineer-cb-472",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "C#",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.574982+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Software Engineer US (Remote) (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/software-engineer-1f-f5b",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Terraform"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.577879+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Cloud Monitoring Engineer (Student Position) Tel Aviv (Hybrid) ⋅ Part-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/cloud-monitoring-engineer-student-position-63-053",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.585064+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Backend Engineer US (Remote) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/backend-engineer-11-677",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Java",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.588666+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Cloud Security Researcher Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/cloud-security-researcher-14-078",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.592288+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Research Software Engineer Tel Aviv ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/research-software-engineer-5c-d67",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Java",
+      "Go"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.600222+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Senior Vulnerability Researcher Tel Aviv ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/senior-vulnerability-researcher-26-d6e",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "Go",
+      "Rust",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.605623+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Vulnerability Researcher (Mid-Level) Tel Aviv (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/vulnerability-researcher-mid-level-83-676",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Go",
+      "Rust",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.701355+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "AI & Threats Engineering Tel Aviv ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/ai-threats-engineering-d8-674",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "LLM",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.705747+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Security Engineer Australia (Remote) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/security-engineer-0d-f6e",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Machine Learning",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.716463+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Security Engineer Belfast, Northern Ireland (Hybrid) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/security-engineer-8e-17b",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Machine Learning",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.727366+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Security Engineer Singapore (Remote) ⋅ Full-time",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.upwind.io/careers/security-engineer-e0-37f",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Machine Learning",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:05.738133+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "New Product Mfg Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/new-product-mfg-engineer/95/100290848992",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-15T01:55:06.023703+00:00"
+  },
+  {
+    "company": "Zenity",
+    "title": "Software Engineer - Device Agent",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Jaffa, Israel",
+    "url": "https://www.comeet.com/jobs/zenity/19.000/software-engineer---device-agent/73.D6E",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "C#",
+      ".NET",
+      "Swift",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-15T01:55:06.028513+00:00"
+  },
+  {
+    "company": "Salesforce",
+    "title": "Lead Software Engineer, Agentforce Observability",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel - Tel Aviv",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-Software-Engineer--Agentforce-Observability_JR371605",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "C++",
+      "C#",
+      "Go",
+      "Scala",
+      "SQL",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Kafka",
+      "Elasticsearch",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-15T01:55:06.316984+00:00"
+  },
+  {
+    "company": "Cisco",
+    "title": "ASIC Engineer- ETR- Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/ASIC-Engineer--ETR--Israel_2034525",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-15T01:55:06.324828+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "Embedded Software Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://experis.co.il/job/246452",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-15T01:55:06.357893+00:00"
   }
 ]

@@ -1885,7 +1885,8 @@
     "location": "Jerusalem",
     "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa/apply",
     "experience": "No minimum YOE specified for this technical developer role",
-    "discovered_at": "2026-12-09T04:05:30.662423+00:00"
+    "discovered_at": "2026-12-09T04:05:30.662423+00:00",
+    "closed_at": "2026-12-16T02:26:39.097916+00:00"
   },
   {
     "company": "Daylight",
@@ -8266,7 +8267,8 @@
       "Docker",
       "Kubernetes"
     ],
-    "discovered_at": "2026-12-12T22:56:03.190504+00:00"
+    "discovered_at": "2026-12-12T22:56:03.190504+00:00",
+    "closed_at": "2026-12-16T02:26:42.287628+00:00"
   },
   {
     "company": "JFrog",
@@ -11861,7 +11863,8 @@
       "Airflow",
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:10.582179+00:00"
+    "discovered_at": "2026-12-12T22:56:10.582179+00:00",
+    "closed_at": "2026-12-16T02:26:50.223114+00:00"
   },
   {
     "company": "Samsung",
@@ -20398,5 +20401,529 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-15T08:30:54.091163+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "AI Project Lead with a strong",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Jerusalem",
+    "url": "https://www.abra-it.com/en/career/professional-services/ai-project-lead-with-a-strong/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "lead",
+    "skills": [
+      "SQL",
+      "Angular"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.628090+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Data Scientist, Prime Video Sports",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10629619/data-scientist-prime-video-sports",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.630600+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Product Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10625338/product-engineer",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "AWS"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.669947+00:00"
+  },
+  {
+    "company": "Capow",
+    "title": "Failure Analysis Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be’er Sheva",
+    "url": "https://capow.energy/job/failure-analysis-engineer/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.757017+00:00"
+  },
+  {
+    "company": "Capow",
+    "title": "Sr. Hardware Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be’er Sheva",
+    "url": "https://capow.energy/job/sr-hardware-engineer/",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.792585+00:00"
+  },
+  {
+    "company": "Capow",
+    "title": "Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be’er Sheva",
+    "url": "https://capow.energy/job/board-design-engineer/",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:49.793849+00:00"
+  },
+  {
+    "company": "Capow",
+    "title": "Embedded Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be’er Sheva",
+    "url": "https://capow.energy/job/embedded-engineer/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.795255+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "ML Research Engineer – Q",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://jobs.apple.com/en-il/details/200699866-0865/ml-research-engineer-q?team=MLAI",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.837336+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "Machine Learning Data Researcher - Q",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.839690+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Security Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Or Yehuda, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/security-engineer/5A.67A",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Git"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.872219+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Security Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Or Yehuda",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/security-engineer/5A.67A-03.608",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Git"
+    ],
+    "discovered_at": "2026-12-16T02:32:49.874640+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מהנדס/ת AI Ops",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "חיפה, Israel",
+    "url": "https://logica-it.com/jobs/22148295/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Azure",
+      "Kubernetes",
+      "Terraform",
+      "Elasticsearch",
+      "Linux",
+      "Git"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.150359+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מנהל/ת פרויקטי AI בדימות",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "חיפה, Israel",
+    "url": "https://logica-it.com/jobs/22148290/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.164670+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת אינטגרציות שכר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/22148274/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.165298+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מהנדס/ת פלטפורמת ענן",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "רמת גן, Israel",
+    "url": "https://logica-it.com/jobs/19010/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Spark"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.166036+00:00"
+  },
+  {
+    "company": "Rapyd",
+    "title": "SecOps Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/rapyd/73.00E/secops-specialist/C8.67B",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "AWS",
+      "GCP",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.297472+00:00"
+  },
+  {
+    "company": "SimilarWeb LTD",
+    "title": "AI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/similarweb/jobs/8487065",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.300834+00:00"
+  },
+  {
+    "company": "VAST Data",
+    "title": "Python Expert developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/vastdata/43.001/python-expert-developer/BC.D66",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.393746+00:00"
+  },
+  {
+    "company": "VIA",
+    "title": "Analytics Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/via/jobs/8986373002",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "Airflow",
+      "Snowflake",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.462995+00:00"
+  },
+  {
+    "company": "BeyondTrust",
+    "title": "Software Development Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Hybrid Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8279053",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "TypeScript",
+      "SQL",
+      "React",
+      "Node.js",
+      "Kubernetes",
+      "Kafka",
+      "Redis"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.551723+00:00"
+  },
+  {
+    "company": "Irregular",
+    "title": "Empirical AI Security Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://jobs.ashbyhq.com/Irregular/b1188ea1-9e8e-4d1b-8926-97a108cae899",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.555008+00:00"
+  },
+  {
+    "company": "Materialspace",
+    "title": "Staff AI Engineer R&D Israel Senior View role",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://materialspace.io/careers/staff-ai-engineer",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.556396+00:00"
+  },
+  {
+    "company": "Salesforce",
+    "title": "Offensive AI Security Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel - Tel Aviv",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.639719+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Software Technical Program Manager",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam, Israel",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Excel"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.696823+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "דרוש/ה! מנהל/ת פרויקטים ומנתח/ת מערכות AI בתחום הדימות הרפואי",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/246515",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "lead",
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.699551+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "דרוש/ה!! מנהל/ת פרויקטים טכנולוגיים בתחום מערכות רפואיות ו-AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/246513",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.747056+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "מפתח בדיקות אוטומציה רמה ב’ – רוה”מ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/246376",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Java",
+      "C#",
+      "Azure",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.750754+00:00"
+  },
+  {
+    "company": "Cadence Israel",
+    "title": "Application Engineer - Physical Design (Back-End)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "PETAH TIKVA 01, Israel",
+    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/PETAH-TIKVA/Application-Engineer---Physical-Design--Back-End-_R57655",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.752486+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Electrical Engineer.",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-HA Caesarea Blg C, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Electrical-Engineer_R80129-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-16T02:32:50.756037+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Senior Algorithm Engineer - Computer Vision & AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-TA Herzliya Hamenofim, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-Algorithm-Engineer---Computer-Vision---AI_R82682-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.759353+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "מהנדס תוכנה בכיר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-HA Caesarea Blg C, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Software-Engineer---Data-Engineering_R81499-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Terraform",
+      "Spark"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.807668+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Principal Software Automation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-HA Caesarea Blg C, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Principal-Software-Automation-Engineer_R82515-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "lead",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-16T02:32:50.811394+00:00"
   }
 ]

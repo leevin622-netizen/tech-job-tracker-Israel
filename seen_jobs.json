@@ -11347,7 +11347,8 @@
     "min_yoe": 2,
     "seniority": "mid",
     "skills": [],
-    "discovered_at": "2026-12-12T22:56:09.533317+00:00"
+    "discovered_at": "2026-12-12T22:56:09.533317+00:00",
+    "closed_at": "2026-12-16T08:30:52.118555+00:00"
   },
   {
     "company": "intel",
@@ -20925,5 +20926,41 @@
       "Selenium"
     ],
     "discovered_at": "2026-12-16T02:32:50.811394+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "Senior AI GPU Kernel & Performance Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Haifa",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-AI-Algorithms---GPU-Performance-Engineer_JR0289415",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T08:31:02.231439+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "AI GPU Kernel & Performance Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Petah-Tikva",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/AI-Algorithms---GPU-Performance-Engineer_JR0289412",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T08:31:02.245784+00:00"
   }
 ]

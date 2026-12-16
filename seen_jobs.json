@@ -687,7 +687,8 @@
     "location": "Israel",
     "url": "https://webz.io/job/backend-developer/",
     "experience": "Backend Developer",
-    "discovered_at": "2026-11-10T20:42:00.706380"
+    "discovered_at": "2026-11-10T20:42:00.706380",
+    "closed_at": "2026-12-16T17:20:13.360027+00:00"
   },
   {
     "company": "Shavit Software",
@@ -8267,8 +8268,7 @@
       "Docker",
       "Kubernetes"
     ],
-    "discovered_at": "2026-12-12T22:56:03.190504+00:00",
-    "closed_at": "2026-12-16T02:26:42.287628+00:00"
+    "discovered_at": "2026-12-12T22:56:03.190504+00:00"
   },
   {
     "company": "JFrog",
@@ -19478,7 +19478,8 @@
       "GCP",
       "Git"
     ],
-    "discovered_at": "2026-12-14T02:07:02.590438+00:00"
+    "discovered_at": "2026-12-14T02:07:02.590438+00:00",
+    "closed_at": "2026-12-16T17:21:34.211631+00:00"
   },
   {
     "company": "Logica-it",
@@ -20962,5 +20963,231 @@
       "LLM"
     ],
     "discovered_at": "2026-12-16T08:31:02.245784+00:00"
+  },
+  {
+    "company": "Aman Group",
+    "title": "דרוש/ה מפתח/ת ומנתח/ת BI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%95%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-bi/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-16T17:24:17.970435+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Tech Lead Analog Design Engineer, Annapurna Labs",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10616434/tech-lead-analog-design-engineer-annapurna-labs",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "AWS"
+    ],
+    "discovered_at": "2026-12-16T17:24:17.973611+00:00"
+  },
+  {
+    "company": "Bridgewise",
+    "title": "Senior Automation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/bridgewise/F9.009/senior-automation-engineer/D2.477",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "Django",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "Git",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.117121+00:00"
+  },
+  {
+    "company": "Lendbuzz",
+    "title": "AI Productivity Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://jobs.lever.co/lendbuzz/b0647f81-fd2f-4678-b4eb-ede6adfc2c83",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.520940+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת תוכנה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22148308/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.521930+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת בדיקות אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/22148271/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Java",
+      "C#",
+      "Azure",
+      "Elasticsearch",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.522628+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת Java Backend בכיר/ה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ראשון לציון, Israel",
+    "url": "https://logica-it.com/jobs/21003/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "NoSQL",
+      "Spring",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.550857+00:00"
+  },
+  {
+    "company": "nice",
+    "title": "Senior Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel - Raanana",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/5077701101?gh_jid=5077701101",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "LLM",
+      "Excel"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.603670+00:00"
+  },
+  {
+    "company": "Rapyd",
+    "title": "NOC - Student Position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/rapyd/73.00E/noc---student-position/A3.E6F",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "SQL",
+      "AWS",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.647968+00:00"
+  },
+  {
+    "company": "VIA",
+    "title": "Senior Android Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/via/jobs/8987956002",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Kotlin",
+      "Android"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.765197+00:00"
+  },
+  {
+    "company": "VIA",
+    "title": "Senior iOS Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/via/jobs/8987957002",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Swift",
+      "iOS"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.812808+00:00"
+  },
+  {
+    "company": "Wiz",
+    "title": "Vulnerability Research Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "C++",
+      "Go",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-16T17:24:18.815657+00:00"
+  },
+  {
+    "company": "Cadence Israel",
+    "title": "Application Engineer - Physical Design (Back-End)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "PETAH TIKVA 01, Israel",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PETAH-TIKVA/Application-Engineer---Physical-Design--Back-End-_R57655",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-16T17:24:18.997613+00:00"
   }
 ]

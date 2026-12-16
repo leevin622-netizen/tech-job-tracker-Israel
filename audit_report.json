@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "timestamp": "2026-12-16T02:32:50.818223+00:00",
+    "timestamp": "2026-12-16T17:24:19.004817+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 306,
-      "failed_scrapes": 52,
+      "successful_scrapes": 303,
+      "failed_scrapes": 55,
       "scrape_methods": {
-        "ats_api": 132,
-        "html": 165,
-        "playwright": 9,
+        "ats_api": 131,
+        "html": 166,
+        "playwright": 6,
         "unknown": 0
       },
       "failure_breakdown": {
@@ -18,11 +18,12 @@
         "SPA": 8,
         "LinkedIn": 6,
         "Network exception: SSLError": 2,
-        "Timeout": 4,
+        "Timeout": 3,
         "HTTP error 400": 1,
-        "429": 6,
+        "429": 9,
         "HTTP error 491": 1,
-        "HTTP error 502": 1
+        "HTTP error 502": 1,
+        "HTTP error 500": 1
       },
       "broken_404": [],
       "failed": [
@@ -97,6 +98,11 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
+          "name": "Engineering Software Lab (ESL)",
+          "url": "https://esl.co.il/careers/",
+          "reason": "Network exception: SSLError"
+        },
+        {
           "name": "Elbit Systems Ltd",
           "url": "https://elbitsystemscareer.com/jobs/",
           "reason": "Client-side rendered SPA (requires JS/browser)"
@@ -105,11 +111,6 @@
           "name": "Fiverr",
           "url": "https://www.fiverr.com/jobs/teams",
           "reason": "Blocked by server (HTTP 403)"
-        },
-        {
-          "name": "Engineering Software Lab (ESL)",
-          "url": "https://esl.co.il/careers/",
-          "reason": "Network exception: SSLError"
         },
         {
           "name": "Gavish",
@@ -137,11 +138,6 @@
           "reason": "Network exception: ReadTimeout"
         },
         {
-          "name": "Horizon Technologies (EMET group)",
-          "url": "https://horizontech.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94/",
-          "reason": "Network exception: ReadTimeout"
-        },
-        {
           "name": "Jit",
           "url": "https://www.jit.io/careers",
           "reason": "Network exception: ConnectionError"
@@ -162,14 +158,14 @@
           "reason": "Network exception: ConnectionError"
         },
         {
-          "name": "Marketeam",
-          "url": "https://marketeam.io/careers/",
-          "reason": "Network exception: ConnectTimeout"
-        },
-        {
           "name": "Meta",
           "url": "https://www.metacareers.com/",
           "reason": "HTTP error 400"
+        },
+        {
+          "name": "Marketeam",
+          "url": "https://marketeam.io/careers/",
+          "reason": "Network exception: ConnectTimeout"
         },
         {
           "name": "Morphisec",
@@ -192,11 +188,6 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "FLEX",
-          "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
-          "reason": "Blocked by server (HTTP 429)"
-        },
-        {
           "name": "Pantera",
           "url": "https://pantera.co.il/careers/",
           "reason": "Network exception: ConnectionError"
@@ -212,8 +203,8 @@
           "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
-          "name": "Broadcom Israel",
-          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+          "name": "Cisco",
+          "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -222,8 +213,8 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "intel",
-          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+          "name": "FLEX",
+          "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -232,9 +223,19 @@
           "reason": "HTTP error 491"
         },
         {
+          "name": "intel",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Recruitx",
           "url": "https://www.recruitx.co.il/jobs",
           "reason": "Network exception: ConnectTimeout"
+        },
+        {
+          "name": "Marvell Israel",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Mastercard",
@@ -242,8 +243,8 @@
           "reason": "Blocked by server (HTTP 429)"
         },
         {
-          "name": "Qualcomm Israel",
-          "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
+          "name": "Medtronic",
+          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -252,14 +253,19 @@
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
+          "name": "PayPal Israel",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "Qualcomm Israel",
+          "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Sheba hospital",
           "url": "https://www.sheba.co.il/89400",
           "reason": "Client-side rendered SPA (requires JS/browser)"
-        },
-        {
-          "name": "tech19",
-          "url": "https://www.linkedin.com/company/tech-19/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
           "name": "Taldor Consultants",
@@ -267,14 +273,14 @@
           "reason": "Network exception: SSLError"
         },
         {
+          "name": "tech19",
+          "url": "https://www.linkedin.com/company/tech-19/",
+          "reason": "LinkedIn profile/company page (direct outreach recommended)"
+        },
+        {
           "name": "Walnut",
           "url": "https://www.walnut.io/jobs/",
           "reason": "Blocked by server (HTTP 403)"
-        },
-        {
-          "name": "Synopsys Israel",
-          "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
-          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "yael group",
@@ -285,16 +291,26 @@
           "name": "Zap group",
           "url": "https://zapgroup.co.il/careers/",
           "reason": "Blocked by server (HTTP 403)"
+        },
+        {
+          "name": "philips",
+          "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "Synopsys Israel",
+          "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
+          "reason": "HTTP error 500"
         }
       ]
     },
     "filtering": {
-      "candidate_links_found": 1262,
-      "unseen_candidates": 428,
+      "candidate_links_found": 1204,
+      "unseen_candidates": 382,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 7,
-      "rejected_location_gate": 189,
-      "playwright_detail_fetch_cap_hits": 3
+      "rejected_excessive_min_yoe": 2,
+      "rejected_location_gate": 172,
+      "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
       {
@@ -336,28 +352,10 @@
         "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
       },
       {
-        "company": "Marvell Israel",
-        "title": "Optomechanics-Thermal Senior Staff Engineer",
-        "matched_phrase": "15+ years of",
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
-      },
-      {
         "company": "Salesforce",
         "title": "Software Engineering Architect",
         "matched_phrase": "12+ years of",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-      },
-      {
-        "company": "Palo Alto Networks",
-        "title": "Principal Software Engineer (Secure Agentic AI)",
-        "matched_phrase": "12+ years of experience",
-        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-Software-Engineer--Secure-Agentic-AI-_JR-024873"
-      },
-      {
-        "company": "Nvidia",
-        "title": "Principal Open-Source Networking Architect",
-        "matched_phrase": "15+ years of experience",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Principal-SAI-System-Architect_JR2018224"
       }
     ],
     "spa_failures_sample": [
@@ -393,260 +391,108 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "abra",
-          "title": "AI Project Lead with a strong",
-          "url": "https://www.abra-it.com/en/career/professional-services/ai-project-lead-with-a-strong/",
-          "location": "Jerusalem",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "AI Project Lead with a strong\nOpen menu\nHebrew\nEnglish\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nAI Project Lead with a strong\nJerusalem\nOn-site, Full-time\nDescription\nabra professional services is hiring an AI Project Lead with a strong development background\nThe role involves software development, deep technical understanding, and the ability to lead and manage innovative AI projects.\nFull-time position | S"
+          "company": "Aman Group",
+          "title": "דרוש/ה מפתח/ת ומנתח/ת BI",
+          "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%95%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-bi/",
+          "location": "Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "לחברה מובילה דרוש/ה מפתח/ת ETL עם ניסיון משמעותי בעבודה עם DataStage. מה כולל התפקיד? פיתוח, אפיון ותכנון תהליכי ETL/ELT מורכבים באמצעות DataStage. עבודה מול מערכות מקור וממשקים מגוונים והטמעת נתונים ב-DWH. כתיבת מסמכי אפיון טכניים ופונקציונליים. כתיבת שאילתות SQL מורכבות, אופטימיזציה וטיפול בתקלות. עבודה עם קבצי XML ו-JSON."
         },
         {
           "company": "Amazon",
-          "title": "Data Scientist, Prime Video Sports",
-          "url": "https://www.amazon.jobs/en/jobs/10629619/data-scientist-prime-video-sports",
-          "location": "Tel Aviv-Yafo, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "Requirements:\n- Experience working as a Data Scientist\n- Experience with data querying or modeling with SQL\n- Experience with statistical methods (e.g., A/B Testing, Regression)\n- Master's degree or above in a quantitative field\n- Knowledge of relevant statistical measures such as confidence intervals, significance of error measurements, development and evaluation data sets, etc.\n- Experience applying quantitative analysis to solve business problems and making data-driven business decisions\n- Experience effectively communicating complex concepts through written and verbal communication\nOur inc"
+          "title": "Tech Lead Analog Design Engineer, Annapurna Labs",
+          "url": "https://www.amazon.jobs/en/jobs/10616434/tech-lead-analog-design-engineer-annapurna-labs",
+          "location": "Tel Aviv, Israel",
+          "experience": "8+ שנות ניסיון",
+          "text_snippet": "Requirements:\n- BSc/MSc in Electrical Engineering.\n- 8+ years of hands-on analog/mixed-signal circuit design experience.\n- A record of taking IPs to production silicon in advanced nodes (7nm and below).\n- Experience as a technical lead or block owner on complex IPs.\n- Expert-level use of Cadence Virtuoso/Spectre and post-layout analysis tools.\n- MSc/PhD with a focus on analog/RF design.\n- Experience with high-speed interfaces (SerDes, PCIe, DDR/HBM PHY) or low-jitter clocking.\n- Lab experience with silicon characterization and debug.\n- Ability to influence across teams without formal authority"
         },
         {
-          "company": "Amazon",
-          "title": "Product Engineer",
-          "url": "https://www.amazon.jobs/en/jobs/10625338/product-engineer",
-          "location": "Haifa, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "Requirements:\n- Bachelor's degree in Electrical Engineering.\n- Strong analytical and problem-solving skills.\n- Experience working in the semiconductor industry, in one of the following post-silicon fields – Q&R, Test, Foundry, or Product Engineering.\n- Experience in analyzing production data using BI tools and analysis tools such as JMP.\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding proc"
-        },
-        {
-          "company": "Capow",
-          "title": "Failure Analysis Engineer",
-          "url": "https://capow.energy/job/failure-analysis-engineer/",
-          "location": "Be’er Sheva",
+          "company": "Bridgewise",
+          "title": "Senior Automation Engineer",
+          "url": "https://www.comeet.com/jobs/bridgewise/F9.009/senior-automation-engineer/D2.477",
+          "location": "Ramat Gan, Israel",
           "experience": "5+ שנות ניסיון",
-          "text_snippet": "Failure Analysis Engineer | CaPow\nBook a Meeting\nFailure Analysis Engineer\nBe’er Sheva, Israel\nFull time, on-site\nCaPow is seeking a hands-on Failure Analysis Engineer to join its Failure Analysis team and take a key role in improving the quality, reliability, and performance of its wireless power transfer systems.\nThe position involves investigating complex failures across hardware, power electronics, embedded systems, and system-level interfaces, from development and validation through mass production and customer deployments.\nApply for this job\nFirst Name\nLast Name\nEmail\nPhone Number\nResume"
+          "text_snippet": "Description:\nABOUT BRIDGEWISE\nBridgewise builds investment AI for financial institutions. Our compliant AI sits inside financial platforms and gives every type of investor premium, guided investment experiences, 24/7. Leading global institutions, including Rakuten Securities, ING, and Discount Bank, use Bridgewise to redefine how their customers invest and to build deeper, longer-lasting relationships with them.\nWe serve more than 140 financial institutions and millions of investors worldwide, and we have offices in the US, Latin America, Europe, East Asia, and the Middle East.\nJoin us and hel"
         },
         {
-          "company": "Capow",
-          "title": "Sr. Hardware Engineer",
-          "url": "https://capow.energy/job/sr-hardware-engineer/",
-          "location": "Be’er Sheva",
-          "experience": "7+ שנות ניסיון",
-          "text_snippet": "Sr. Hardware Engineer | CaPow\nBook a Meeting\nSr. Hardware Engineer\nBe’er Sheva, Israel\nFull time, on-site\nWe are looking for an experienced Senior Hardware Engineer with a strong background in Power Electronics to lead the development of advanced high-power electronic systems, from concept through mass production.\nYou will play a key technical role in the architecture, design, validation, and certification of cutting-edge wireless power transfer systems, working closely with multidisciplinary teams including firmware, algorithms, mechanics, system engineering, and manufacturing.\nApply for this"
-        },
-        {
-          "company": "Capow",
-          "title": "Board Design Engineer",
-          "url": "https://capow.energy/job/board-design-engineer/",
-          "location": "Be’er Sheva",
-          "experience": "7+ שנות ניסיון",
-          "text_snippet": "Board Design Engineer | CaPow\nBook a Meeting\nBoard Design Engineer\nBe’er Sheva, Israel\nFull time, on-site\nCaPow is growing! We are looking for a highly skilled Hardware Design Engineer to join our R&D team and take part in developing our ultra-deep-tech innovative products and solutions for wireless energy transfer systems for autonomous robotics. The team deals with multidisciplinary R&D tasks for developing in-house solutions and platforms. Come work with us in a dynamic working environment with high responsibility. Joining us, you’ll have the chance to develop unique products from scratch t"
-        },
-        {
-          "company": "Capow",
-          "title": "Embedded Engineer",
-          "url": "https://capow.energy/job/embedded-engineer/",
-          "location": "Be’er Sheva",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "Embedded Engineer | CaPow\nBook a Meeting\nEmbedded Engineer\nBe’er Sheva, Israel\nFull time, on-site\nCaPow is growing! We are looking for a highly skilled Software Embedded Engineer to join our R&D team and take part in developing our ultra-deep-tech innovative products and solutions for wireless energy transfer systems for autonomous robotics. The team deals with multidisciplinary R&D tasks for developing in-house solutions and platforms. Come work with us in a dynamic working environment with high responsibility. Joining us, you’ll have the chance to develop unique products from scratch to mass"
-        },
-        {
-          "company": "apple",
-          "title": "ML Research Engineer – Q",
-          "url": "https://jobs.apple.com/en-il/details/200699866-0865/ml-research-engineer-q?team=MLAI",
-          "location": "Herzliya",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "ML Research Engineer – Q - Jobs at Apple\nBack to search results\nML Research Engineer – Q\nHerzliya, Tel Aviv District, Israel\nMachine Learning and AI\nSubmit Resume\nSummary\nPosted:\nDec 15, 2026\nRole Number:\n200699866-0865\nOur team is new, growing, and evolving quickly, and we are hiring across multiple disciplines. We work at the intersection of machine learning, hardware, and software, creating technologies that reshape how people communicate and experience the world around them in everyday life.\nDescription\nWe’re looking for experienced machine learning researchers and engineers with a strong "
-        },
-        {
-          "company": "apple",
-          "title": "Machine Learning Data Researcher - Q",
-          "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-          "location": "Herzliya",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "Machine Learning Data Researcher - Q - Jobs at Apple\nBack to search results\nMachine Learning Data Researcher - Q\nHerzliya, Tel Aviv District, Israel\nMachine Learning and AI\nSubmit Resume\nSummary\nPosted:\nDec 02, 2026\nRole Number:\n200665429-0865\nOur team is new, growing, and evolving quickly, and we are hiring across multiple disciplines. We work at the intersection of machine learning, hardware, and software, creating technologies that reshape how people communicate and experience the world around them in everyday life.\nDescription\nWe are looking for a talented and curious ML Data Researcher to"
-        },
-        {
-          "company": "commit",
-          "title": "Security Engineer",
-          "url": "https://www.comeet.com/jobs/comm-it/76.008/security-engineer/5A.67A",
-          "location": "Or Yehuda, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "Description:\nWe are looking for hiring a mid-level\nSecurity Operations Engineer in Or Yehuda\nto own the day-to-day security of its web edge and hybrid AWS + on-prem environment. The core of the role is Cloudflare WAF investigation and configuration managed as code (Terraform), alongside identity and endpoint protection and cloud security controls. This is a hands-on engineering role: investigate traffic and security events, change WAF configuration through Terraform, harden configurations and execute remediation plans defined by the SecOps Team Lead, while growing toward independent ownership "
-        },
-        {
-          "company": "commit",
-          "title": "Security Engineer",
-          "url": "https://www.comeet.com/jobs/comm-it/76.008/security-engineer/5A.67A-03.608",
-          "location": "Or Yehuda",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "Description:\nWe are looking for hiring a mid-level\nSecurity Operations Engineer in Or Yehuda\nto own the day-to-day security of its web edge and hybrid AWS + on-prem environment. The core of the role is Cloudflare WAF investigation and configuration managed as code (Terraform), alongside identity and endpoint protection and cloud security controls. This is a hands-on engineering role: investigate traffic and security events, change WAF configuration through Terraform, harden configurations and execute remediation plans defined by the SecOps Team Lead, while growing toward independent ownership "
-        },
-        {
-          "company": "Logica-it",
-          "title": "מהנדס/ת AI Ops",
-          "url": "https://logica-it.com/jobs/22148295/",
-          "location": "חיפה, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מהנדס/ת AI Ops\nהזדמנות להצטרף לצוות Platforms & Applications Ops בתפקיד מהנדס/ת AI Ops. התפקיד כולל תפעול, תחזוקה ויישום של תשתיות AI ארגוניות בענן, ותמיכה בשירותי AI המשמשים אפליקציות ארגוניות.\nמה בתפקיד?\nתפעול, תחזוקה וניהול של תשתיות AI בסביבת Azure.\nיישום ותחזוקה של ארכיטקטורות ענן, כולל היבטי רשת ואבטחת מידע.\nתמיכה במודלי AI ובשירותים ארגוניים מבוססי AI.\nעבודה עם ארכיטקטים וצוותי פיתוח להטמעת פתרונות בהתאם לסטנדרטים ארגוניים.\nניהול ותחזוקת סביבות Kubernetes, Microservices ותהליכי Deployment.\nפיתוח ותחזוקת תהליכי CI/CD.\nדרישות חובה\nלפחות 5 שנות ניסיון בתפקידי DevOps או Cloud Enginee"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנהל/ת פרויקטי AI בדימות",
-          "url": "https://logica-it.com/jobs/22148290/",
-          "location": "חיפה, Israel",
+          "company": "Lendbuzz",
+          "title": "AI Productivity Engineer",
+          "url": "https://jobs.lever.co/lendbuzz/b0647f81-fd2f-4678-b4eb-ede6adfc2c83",
+          "location": "Tel Aviv",
           "experience": "4+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנהל/ת פרויקטים ומנתח/ת מערכות AI בדימות\nאנחנו מחפשים מנהל/ת פרויקטים ומנתח/ת מערכות AI בדימות להובלת פרויקטים וניתוח מערכות בתחום הדימות הרפואי.\nמה בתפקיד?\nניהול פרויקטים בתחום הדימות ומערכות רפואיות מורכבות\nניתוח מערכות AI בדימות\nעבודה מול ממשקים מקצועיים וטכנולוגיים\nדרישות חובה\nלפחות 4 שנות ניסיון בניהול פרויקטים ובניתוח מערכות\nלפחות שנת ניסיון בפרויקטי AI\nלפחות 3 שנות ניסיון בהובלת פרויקטי דימות או מערכות רפואיות מורכבות"
+          "text_snippet": "At Lendbuzz, we believe financial opportunity should be more personalized and fair. We develop innovative technologies that provide underserved and overlooked borrowers with better access to credit. From our employees to our dealers, partners, and borrowers, we’ve built a company and a culture around a resolute belief in the promise and power of diversity. We value independent and critical thinking.\n\n\nWe are looking for a curious, hands-on engineer to join our AI Productivity team in Tel Aviv. The team owns AI velocity for the company: we build the infrastructure, tooling and measurement that "
         },
         {
           "company": "Logica-it",
-          "title": "מפתח/ת אינטגרציות שכר",
-          "url": "https://logica-it.com/jobs/22148274/",
+          "title": "מפתח/ת תוכנה",
+          "url": "https://logica-it.com/jobs/22148308/",
+          "location": "ירושלים, Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
+        },
+        {
+          "company": "Logica-it",
+          "title": "מפתח/ת בדיקות אוטומציה",
+          "url": "https://logica-it.com/jobs/22148271/",
           "location": "תל אביב - יפו, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח/ת Full Stack במוצר שכר, בסביבה מקצועית ומאתגרת. התפקיד כולל פיתוח ותחזוקה של המוצר ומערכותיו.\nמה בתפקיד?\nפיתוח Full Stack במוצר שכר\nעבודה על רכיבי מערכת וממשקים בין מערכות ורשתות\nתחזוקת קוד ושיפור פתרונות קיימים\nדרישות חובה\nלפחות 3 שנות ניסיון בפיתוח Full Stack\nתואר אקדמי במדעי המחשב או בהנדסת תוכנה\nיכולת עבודה בסביבה מקצועית ובשיתוף פעולה עם גורמים טכנולוגיים\nיתרון משמעותי\nניסיון בפיתוח ובתחזוקה של ממשקים להעברת נתונים בין מערכות ורשתות שונות\nבוגרי יחידות טכנולוגיות בצה״ל או לימודי תעודה Full Stack עם פרויקט רלוונטי"
+          "experience": "4+ שנות ניסיון",
+          "text_snippet": "דרוש/ה מפתח בדיקות אוטומציה\nהזדמנות להצטרף לתפקיד מפתח/ת בדיקות אוטומציה ברמה ג׳, הכולל פיתוח ותחזוקת תשתיות ובדיקות אוטומטיות בסביבות תוכנה מורכבות.\nמה בתפקיד?\nפיתוח ותחזוקת בדיקות אוטומטיות באמצעות Selenium או Playwright\nכתיבת קוד בדיקות בשפות Java או C#\nשילוב בדיקות אוטומטיות בתהליכי פיתוח ו-CI/CD\nעבודה משותפת עם צוותי פיתוח ו-QA ותיעוד בדיקות\nדרישות חובה\nלפחות 4 שנות ניסיון כמפתח/ת בדיקות אוטומציה\nניסיון עדכני בתפקיד מפתח/ת בדיקות אוטומציה\nתואר במדעי המחשב או בהנדסת תוכנה, או הכשרה מקצועית רלוונטית בתחום\nניסיון בכתיבת בדיקות אוטומטיות באמצעות Selenium או Playwright\nניסיון בתכנות ב-Java או "
         },
         {
           "company": "Logica-it",
-          "title": "מהנדס/ת פלטפורמת ענן",
-          "url": "https://logica-it.com/jobs/19010/",
-          "location": "רמת גן, Israel",
+          "title": "מפתח/ת Java Backend בכיר/ה",
+          "url": "https://logica-it.com/jobs/21003/",
+          "location": "ראשון לציון, Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "דרוש/ה מפתח/ת JAVA בכיר/ה\nהזדמנות להצטרף לצוות Backend במחלקת הדיגיטל של ארגון פיננסי מוביל ולפתח שירותים ויישומים בעולמות הדיגיטל, באמצעות Java, Spring Boot, MongoDB וענן.\nמשרה מלאה במתכונת היברידית, במשרדי החברה בראשון לציון.\nמה בתפקיד?\nפיתוח שירותי Backend ב-Java וב-Spring Boot.\nעבודה עם MongoDB ועם תשתיות ענן.\nהשתלבות בפרויקטים דיגיטליים וב-Squads מקצועיים.\nהובלה מקצועית, ביצוע Code Reviews וסיוע למפתחים בתחילת דרכם.\nלקיחת אחריות על משימות ותהליכים ועבודה עצמאית.\nדרישות חובה\nניסיון מעשי בפיתוח Java בסביבת Backend.\nניסיון מעשי בפיתוח Spring Boot.\nניסיון מעשי בעבודה עם MongoDB.\nניסיון מעשי ב"
+        },
+        {
+          "company": "nice",
+          "title": "Senior Software Engineer",
+          "url": "https://boards.eu.greenhouse.io/nice/jobs/5077701101?gh_jid=5077701101",
+          "location": "Israel - Raanana",
           "experience": "5+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מהנדס/ת פלטפורמת ענן\nלחברת הראל דרוש/ה מהנדס/ת פלטפורמת ענן לתפקיד העוסק בהקמה ובתפעול של סביבות ענן ופלטפורמות דאטה, בדגש על Azure Databricks.\nמה בתפקיד?\nהקמה ותפעול של Azure Databricks\nעבודה בסביבות Cloud, DevOps ו-Platform Engineering\nאחריות מקצועית על פלטפורמות ענן ותשתיות דאטה\nדרישות חובה\nלפחות 5 שנות ניסיון בתפקידי Cloud, DevOps או Platform Engineering\nניסיון מעשי בהקמה ובתפעול של Azure Databricks\nיתרון משמעותי\nניסיון תפעולי ב-Microsoft Fabric או Azure Data Factory\nניסיון בשירותי דאטה ב-AWS\nניסיון ב-Unity Catalog, Microsoft Purview או בתהליכי Data Governance\nמיקום: רמת גן\nמתכונת ע"
+          "text_snippet": "At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.\nSo, what’s the role all about?\nAs a\nSenior\nSoftware Engineer\n, you will be at the heart of building NICE’s next\n‑\ngeneration Workforce Management platform - an advanced cloud\n‑\nnative solution enhanced with intelligent, AI\n‑\npowered capabilities.\nIn this role, you will build full\n‑\nstack features,\norchestra"
         },
         {
           "company": "Rapyd",
-          "title": "SecOps Specialist",
-          "url": "https://www.comeet.com/jobs/rapyd/73.00E/secops-specialist/C8.67B",
+          "title": "NOC - Student Position",
+          "url": "https://www.comeet.com/jobs/rapyd/73.00E/noc---student-position/A3.E6F",
           "location": "Tel Aviv, Israel",
           "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "Description:\nRapyd has unified payments, payouts and fintech on one worldwide platform, and we’re assembling the world’s best team to liberate global commerce. With offices in Tel Aviv, Amsterdam, Singapore, Iceland, London, Dubai, Hong Kong, and the U.S., the opportunities at Rapyd are limitless.\nWe believe in straight talk, quick decisions, strong execution and elegant solutions. Rapyd is where hard work pays off and careers take off. Join us and let’s build the future of fintech together.\nGet the tools to grow globally at\nwww.rapyd.net\n. Follow:\nBlog\n,\nInsta\n,\nLinkedIn\n,\nTwitter\nWe're looki"
-        },
-        {
-          "company": "SimilarWeb LTD",
-          "title": "AI Engineer",
-          "url": "https://job-boards.greenhouse.io/similarweb/jobs/8487065",
-          "location": "Tel Aviv, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "About Similarweb\nEvery business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.\nFrom websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we've built a strong global foundation while cont"
-        },
-        {
-          "company": "VAST Data",
-          "title": "Python Expert developer",
-          "url": "https://www.comeet.com/jobs/vastdata/43.001/python-expert-developer/BC.D66",
-          "location": "Tel Aviv-Yafo, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "Description:\nShape the Future of AI Infrastructure with VAST Data\nThis is a rare opportunity to join one of the fastest-growing infrastructure companies in tech history, right at the epicenter of the AI revolution.\nRecognized by\nForbes\nas\n\"the future of the market,\"\nVAST Data is building the foundational enterprise software powering the AI era. We engineer platforms that capture, catalog, refine, and protect massive datasets across data centers, edge, and cloud, making real-time analytics, AI training, and inference simpler and faster than ever before.\nOur explosive growth is fueled by relentl"
+          "text_snippet": "Description:\nRapyd has unified payments, payouts and fintech on one worldwide platform, and we’re assembling the world’s best team to liberate global commerce. With offices in Tel Aviv, Amsterdam, Singapore, Iceland, London, Dubai, Hong Kong, and the U.S., the opportunities at Rapyd are limitless.\nWe believe in straight talk, quick decisions, strong execution and elegant solutions. Rapyd is where hard work pays off and careers take off. Join us and let’s build the future of fintech together.\nGet the tools to grow globally at\nwww.rapyd.net\n. Follow:\nBlog\n,\nInsta\n,\nLinkedIn\n,\nTwitter\nAs a Monito"
         },
         {
           "company": "VIA",
-          "title": "Analytics Engineer",
-          "url": "https://job-boards.greenhouse.io/via/jobs/8986373002",
+          "title": "Senior Android Engineer",
+          "url": "https://job-boards.greenhouse.io/via/jobs/8987956002",
           "location": "Tel Aviv",
           "experience": "5+ שנות ניסיון",
-          "text_snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\nAs an\nAnalytics Engineer\nat Via, you will be part of the Partner Analytics team (inside the DATA group) design, build, and evolve a n"
+          "text_snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\nAs a\nSenior Android Engineer\nat Via, you'll be a core member of the rider mobile team, owning the Android experience that millions of"
         },
         {
-          "company": "BeyondTrust",
-          "title": "Software Development Engineer",
-          "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8279053",
-          "location": "Hybrid Tel Aviv, Israel",
-          "experience": "2+ שנות ניסיון",
-          "text_snippet": "BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS portfolio.\nOur culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.\nThe Role\nAs a Junior Software Development Engineer, you will be crucial in launching and supporting Entitle - BeyondTrust’s Just-In-Time Access Management system. You will be part of "
-        },
-        {
-          "company": "Irregular",
-          "title": "Empirical AI Security Researcher",
-          "url": "https://jobs.ashbyhq.com/Irregular/b1188ea1-9e8e-4d1b-8926-97a108cae899",
-          "location": "Tel Aviv, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "ABOUT IRREGULAR\n\nIrregular is the first frontier security lab with the mission of protecting the world in the time of increasingly capable and sophisticated AI systems. We develop high-fidelity research platforms that simulate and monitor real-world AI security scenarios, enabling us to stay ahead of emerging threats and vulnerabilities to ensure that powerful technologies can be deployed securely.\n\n\n\n\nABOUT THE ROLE\n\nYou'll join the Empirical AI Security team, which measures what frontier models can do in cyber and turns that into actionable security insights for frontier labs and other custo"
-        },
-        {
-          "company": "Materialspace",
-          "title": "Staff AI Engineer R&D Israel Senior View role",
-          "url": "https://materialspace.io/careers/staff-ai-engineer",
-          "location": "Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "Staff AI Engineer – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nStaff AI Engineer\nLocation\nIsrael\nDepartment\nSeniority\nSenior\nJoin our team!\nApply now\nWe’re looking for a strong AI engineer with a builder mindset to lead the tech work on our LLM/Agentic flows.\nWhat we do:\nAI vertical software for companies that design and build interior spaces.\n0>$2M ARR in less than a year.\nBuilding from scratch the industry tech stack - at the core, 3D engineering/design software that connects to customer workflows "
-        },
-        {
-          "company": "Salesforce",
-          "title": "Offensive AI Security Researcher",
-          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-          "location": "Israel - Tel Aviv",
+          "company": "VIA",
+          "title": "Senior iOS Engineer",
+          "url": "https://job-boards.greenhouse.io/via/jobs/8987957002",
+          "location": "Tel Aviv",
           "experience": "5+ שנות ניסיון",
-          "text_snippet": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nProduct\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the h"
+          "text_snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\nAs a\nSenior iOS Engineer\nat Via, you'll be a core member of the rider mobile team, owning the iOS experience that millions of riders "
         },
         {
-          "company": "Nvidia",
-          "title": "Senior Software Technical Program Manager",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
-          "location": "Israel, Yokneam, Israel",
-          "experience": "8+ שנות ניסיון",
-          "text_snippet": "NVIDIA Networking is looking for Senior Software Technical Program Manager to join the Israeli team. As a TPM You will have an overall responsibility for managing end-to-end programs, planning, and execution of FW & SW projects. This role will include direct communication with R&D leaders, executives, HW, Chip Design all relevant stakeholders to drive the program delivery while aligning with corporate priorities and constraints for powering NVIDIA’s next-generation AI data centers. NVIDIA Networking is a global leader in cutting-edge InfiniBand and Ethernet connectivity solutions. We design ad"
-        },
-        {
-          "company": "Experis (Manpower)",
-          "title": "דרוש/ה! מנהל/ת פרויקטים ומנתח/ת מערכות AI בתחום הדימות הרפואי",
-          "url": "https://experis.co.il/job/246515",
-          "location": "תל אביב",
-          "experience": "4+ שנות ניסיון",
-          "text_snippet": "דרוש/ה! מנהל/ת פרויקטים ומנתח/ת מערכות AI בתחום הדימות הרפואי - Experis\nלחץ על Alt+1 עבור מצב קריאת מסך, Alt+0 לביטול\nמדריך קורא מסך, משוב ודיווח על בעיות | חלון חדש\n> חזרה לתוצאות החיפוש\nדרוש/ה! מנהל/ת פרויקטים ומנתח/ת מערכות AI בתחום הדימות הרפואי\nמס' משרה\n246515\nאזור בארץ\nתל אביב והמרכז\nתעשייה\nBiotech & Medical\nסוג משרה\nמשרה מלאה\nשליחת קו\"ח\nשיתוף\nשמירה למועדפים\nחזרה לתוצאות חיפוש\nלחברה מובילה בתחום הבריאות דרוש/ה מנהל/ת פרויקטים ומנתח/ת מערכות AI לתפקיד משמעותי המשלב הובלת פרויקטים טכנולוגיים, ניתוח מערכות והטמעת פתרונות בינה מלאכותית בתחום הדימות הרפואי.\nהתפקיד כולל עבודה בסביבה טכנולוגית "
-        },
-        {
-          "company": "Experis (Manpower)",
-          "title": "דרוש/ה!! מנהל/ת פרויקטים טכנולוגיים בתחום מערכות רפואיות ו-AI",
-          "url": "https://experis.co.il/job/246513",
-          "location": "תל אביב",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "דרוש/ה!! מנהל/ת פרויקטים טכנולוגיים בתחום מערכות רפואיות ו-AI - Experis\nלחץ על Alt+1 עבור מצב קריאת מסך, Alt+0 לביטול\nמדריך קורא מסך, משוב ודיווח על בעיות | חלון חדש\n> חזרה לתוצאות החיפוש\nדרוש/ה!! מנהל/ת פרויקטים טכנולוגיים בתחום מערכות רפואיות ו-AI\nמס' משרה\n246513\nאזור בארץ\nתל אביב והמרכז\nתעשייה\nBiotech & Medical\nסוג משרה\nמשרה מלאה\nשליחת קו\"ח\nשיתוף\nשמירה למועדפים\nחזרה לתוצאות חיפוש\nלארגון גדול ומוביל בתחום הבריאות דרוש/ה מנהל/ת פרויקטים טכנולוגיים להובלת פרויקטים מורכבים במערכות מידע רפואיות ובפתרונות מבוססי בינה מלאכותית.\nהתפקיד כולל עבודה מול גורמים קליניים, עסקיים וטכנולוגיים, אפיון צרכים,"
-        },
-        {
-          "company": "Experis (Manpower)",
-          "title": "מפתח בדיקות אוטומציה רמה ב’ – רוה”מ",
-          "url": "https://experis.co.il/job/246376",
-          "location": "תל אביב",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "מפתח בדיקות אוטומציה רמה ב' - רוה\"מ - Experis\nלחץ על Alt+1 עבור מצב קריאת מסך, Alt+0 לביטול\nמדריך קורא מסך, משוב ודיווח על בעיות | חלון חדש\n> חזרה לתוצאות החיפוש\nמפתח בדיקות אוטומציה רמה ב’ – רוה”מ\nמס' משרה\n246376\nאזור בארץ\nתל אביב והמרכז\nתעשייה\nGovernment\nסוג משרה\nמשרה מלאה\nשליחת קו\"ח\nשיתוף\nשמירה למועדפים\nחזרה לתוצאות חיפוש\nמפתח/ת בדיקות אוטומציה (Automation Engineer) | תל אביב\nלארגון מוביל דרוש/ה מפתח/ת בדיקות אוטומציה להשתלבות בצוות מקצועי ומתקדם.\nדרישות התפקיד:\nלפחות שנתיים ניסיון בפיתוח ותחזוקת אוטומציה.\nניסיון בפיתוח בשפות Java או C#.\nניסיון ב-Selenium ו/או Playwright.\nניסיון בעבודה מול "
+          "company": "Wiz",
+          "title": "Vulnerability Research Engineer",
+          "url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006",
+          "location": "Tel Aviv",
+          "experience": "6+ שנות ניסיון",
+          "text_snippet": "Come join the organization that is redefining security for the AI era. As one of the\nfastest-growing startups ever,\nwe enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven\ntrack record of success\nand a culture that values world-class talent. Not to mention, we're now\npowered by Google\n, meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all e"
         },
         {
           "company": "Cadence Israel",
           "title": "Application Engineer - Physical Design (Back-End)",
-          "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/PETAH-TIKVA/Application-Engineer---Physical-Design--Back-End-_R57655",
+          "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PETAH-TIKVA/Application-Engineer---Physical-Design--Back-End-_R57655",
           "location": "PETAH TIKVA 01, Israel",
           "experience": "5+ שנות ניסיון",
           "text_snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. This is an excellent opportunity to work on challenging and complex projects at advanced technology environment with major companies in the semiconductor domain! This role will enable you to improve your technical skills, working with the industry leading engineers over a wide range of topics while interacting with the business world. The Application Engineer will provide expert level technical customer Pre-Sale and post-sale support for Cadence customers in Physical Design area. Requi"
-        },
-        {
-          "company": "Medtronic",
-          "title": "Electrical Engineer.",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Electrical-Engineer_R80129-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-          "location": "ISR-HA Caesarea Blg C, ישראל",
-          "experience": "2+ שנות ניסיון",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים Medtronic Cranial, Spine, and Therapy (CST) is seeking an Electrical Hardware Engineer to join our Robotics Research and Development (R&D) organization and support the development and sustaining engineering of advanced robotic surgical systems. As part of the multidisciplinary Engineering team, you will be responsible for supporting electrical hardware design, investigating tec"
-        },
-        {
-          "company": "Medtronic",
-          "title": "Senior Algorithm Engineer - Computer Vision & AI",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-Algorithm-Engineer---Computer-Vision---AI_R82682-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-          "location": "ISR-TA Herzliya Hamenofim, ישראל",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Surgical Operating Unit develops advanced technologies that support lung navigation, biopsy, and diagnostic procedures. By combining expertise in medical imaging, computer vision, artificial intelligence, robotics, and software engineering, the team develops solutions that help physicians accurately navigate complex anatomy, improve procedural decision-making, and support e"
-        },
-        {
-          "company": "Medtronic",
-          "title": "מהנדס תוכנה בכיר",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Software-Engineer---Data-Engineering_R81499-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-          "location": "ISR-HA Caesarea Blg C, ישראל",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Cranial & Spinal Technologies (CST) Operating Unit within Medtronic Neuroscience develops an integrated ecosystem of spinal implants, navigation and robotic guidance systems, advanced imaging technologies, and digital surgery platforms that support complex spine and cranial procedures. The team combines software engineering, cloud technologies, and data platforms to enable "
-        },
-        {
-          "company": "Medtronic",
-          "title": "Principal Software Automation Engineer",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Principal-Software-Automation-Engineer_R82515-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-          "location": "ISR-HA Caesarea Blg C, ישראל",
-          "experience": "7+ שנות ניסיון",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Cranial & Spinal Technologies (CST) Operating Unit within Medtronic Neuroscience develops an integrated ecosystem of spinal implants, navigation and robotic guidance systems, advanced imaging technologies, and digital surgery platforms that support complex spine and cranial procedures. The team works at the intersection of software, automation, and medical technology to del"
         }
       ],
       "rejected_sample": [
@@ -691,20 +537,20 @@
           "reason": "Explicit non-Israel location: US - Remote"
         },
         {
-          "company": "Axonius",
-          "title": "Product Security Architect- 9-month temp position",
-          "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
-          "location": "United Kindom",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: United Kindom"
-        },
-        {
           "company": "Amazon",
           "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
           "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
           "location": "Tel Aviv, Israel",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+        },
+        {
+          "company": "Axonius",
+          "title": "Product Security Architect- 9-month temp position",
+          "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
+          "location": "United Kindom",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: United Kindom"
         },
         {
           "company": "Crusoe AI",
@@ -731,7 +577,7 @@
           "reason": "Explicit non-Israel location: Denver, CO - US"
         }
       ],
-      "final_approved_count": 32
+      "final_approved_count": 13
     },
     "demoted_false_positives": [],
     "conclusions": "",
@@ -739,531 +585,6 @@
     "audit_status": "skipped_no_ai_key"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-13T08:04:36.979670+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 302,
-        "failed_scrapes": 56,
-        "scrape_methods": {
-          "ats_api": 136,
-          "html": 159,
-          "playwright": 7,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 19,
-          "Network exception: ConnectionError": 6,
-          "LinkedIn": 6,
-          "SPA": 7,
-          "Network exception: SSLError": 2,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 202": 2,
-          "429": 7,
-          "HTTP error 491": 1,
-          "404": 1
-        },
-        "broken_404": [
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers"
-          }
-        ],
-        "failed": [
-          {
-            "name": "Akamai",
-            "url": "https://jobs.akamai.com/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Akamai Technologies",
-            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Armis",
-            "url": "https://www.armis.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "arplus (Startup)",
-            "url": "https://www.arpalus.com/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Astrix Security",
-            "url": "https://astrix.security/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Ben-Gurion University of the Negev",
-            "url": "http://bgu.wanted.co.il/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Datwise",
-            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Dentsu",
-            "url": "https://www.linkedin.com/company/dentsuil/about/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Depoint",
-            "url": "https://www.linkedin.com/company/depoint/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "DRS Rada",
-            "url": "https://www.drsrada.com/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Dialog",
-            "url": "https://www.dialog.co.il/high-tech/jobs/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "eBay Israel",
-            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Elbit Systems Ltd",
-            "url": "https://elbitsystemscareer.com/jobs/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Engineering Software Lab (ESL)",
-            "url": "https://esl.co.il/careers/",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "Fiverr",
-            "url": "https://www.fiverr.com/jobs/teams",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Gavish",
-            "url": "https://gavish.com/careers/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "GotFriends",
-            "url": "https://www.gotfriends.co.il/jobslobby/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Granulate (Intel)",
-            "url": "https://granulate.io/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Haat",
-            "url": "https://careers.haat.delivery/open-positions",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "IAI",
-            "url": "https://jobs.iai.co.il/jobs/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Elad Software Systems",
-            "url": "https://www.elad.co.il/careers/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "Jit",
-            "url": "https://www.jit.io/careers",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Leidos",
-            "url": "https://careers.leidos.com/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Log-On Software",
-            "url": "https://b.log-on.com/%D7%97%D7%99%D7%A4%D7%95%D7%A9-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%99%D7%99%D7%98%D7%A7/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Malam Team",
-            "url": "https://www.malamteam.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "MEMO Global",
-            "url": "https://www.memoglobal.com/jobs/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Marketeam",
-            "url": "https://marketeam.io/careers/",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "Meta",
-            "url": "https://www.metacareers.com/",
-            "reason": "HTTP error 400"
-          },
-          {
-            "name": "Logica-it",
-            "url": "https://www.logica-it.com/jobs/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "Morphisec",
-            "url": "https://www.linkedin.com/company/morphisec/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Nayax",
-            "url": "https://www.nayax.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "NeuReality",
-            "url": "https://neureality.ai/careers/",
-            "reason": "HTTP error 202"
-          },
-          {
-            "name": "Ness",
-            "url": "https://www.ness-tech.co.il/careers/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Noname Security",
-            "url": "https://nonamesecurity.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Pantera",
-            "url": "https://pantera.co.il/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Partner company",
-            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Peax software (EMET group)",
-            "url": "https://peax.co.il/career/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Marvell Israel",
-            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Mastercard",
-            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Rafael",
-            "url": "https://career.rafael.co.il/",
-            "reason": "HTTP error 491"
-          },
-          {
-            "name": "Recruitx",
-            "url": "https://www.recruitx.co.il/jobs",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "Medtronic",
-            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "PayPal Israel",
-            "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Qualcomm Israel",
-            "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "SB0",
-            "url": "https://sb0.tech/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "philips",
-            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Sheba hospital",
-            "url": "https://www.sheba.co.il/89400",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Sygnia",
-            "url": "https://www.sygnia.co/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Taldor Consultants",
-            "url": "https://www.taldor.co.il/careers",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "tech19",
-            "url": "https://www.linkedin.com/company/tech-19/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Tipalti",
-            "url": "https://tipalti.com/en-eu/company/careers/",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Walnut",
-            "url": "https://www.walnut.io/jobs/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Synopsys Israel",
-            "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Zap group",
-            "url": "https://zapgroup.co.il/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "yael group",
-            "url": "https://yaelgroup.com/jobs/",
-            "reason": "HTTP error 202"
-          },
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers",
-            "reason": "HTTP error 404"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 1244,
-        "unseen_candidates": 372,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 11,
-        "rejected_location_gate": 177,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Axonius",
-          "title": "Product Security Architect- 9-month temp position",
-          "page_location": "United Kindom",
-          "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003"
-        },
-        {
-          "company": "Crusoe AI",
-          "title": "Staff Software Engineer, Developer Experience",
-          "page_location": "Sunnyvale, United States",
-          "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9"
-        },
-        {
-          "company": "Crusoe AI",
-          "title": "Senior Staff Mechanical Systems Engineer - Spark",
-          "page_location": "Denver, CO - US",
-          "url": "https://jobs.ashbyhq.com/Crusoe/9aa892be-71db-455e-9980-ffff4badfee3"
-        },
-        {
-          "company": "Crusoe AI",
-          "title": "Staff Instrumentation & Controls Engineer",
-          "page_location": "Denver, CO - US",
-          "url": "https://jobs.ashbyhq.com/Crusoe/6039abb1-516d-4730-8f8a-932d6b60fb8a"
-        },
-        {
-          "company": "Crusoe AI",
-          "title": "Data Center Hardware Technician",
-          "page_location": "Springfield, United States",
-          "url": "https://jobs.ashbyhq.com/Crusoe/1e02db37-9329-42f3-b55b-2c9631414661"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Amazon",
-          "title": "Principal Software Engineer",
-          "matched_phrase": "15+ years of hands-on",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-software-engineer"
-        },
-        {
-          "company": "Salesforce",
-          "title": "Software Engineering Architect",
-          "matched_phrase": "12+ years of",
-          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-        },
-        {
-          "company": "Palo Alto Networks",
-          "title": "Principal Software Engineer (Secure Agentic AI)",
-          "matched_phrase": "12+ years of experience",
-          "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-Software-Engineer--Secure-Agentic-AI-_JR-024873"
-        },
-        {
-          "company": "Nvidia",
-          "title": "Software Architect, Network System Validation",
-          "matched_phrase": "12+ years of experience",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705"
-        },
-        {
-          "company": "Nvidia",
-          "title": "Senior System Hardware Architect",
-          "matched_phrase": "12+ years of",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-System-Hardware-Architect_JR2025297"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IAI",
-          "url": "https://jobs.iai.co.il/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 0,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Cato Networks",
-            "title": "SW Engineer",
-            "url": "https://www.catonetworks.com/careers/careers-post/5058079101?gh_jid=5058079101",
-            "location": "Tel Aviv District, Israel",
-            "experience": "6+ שנות ניסיון",
-            "text_snippet": "Cato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.\nJoin us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.\nWe’re looking fo"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "SW Engineer",
-            "url": "https://www.catonetworks.com/careers/careers-post/5058066101?gh_jid=5058066101",
-            "location": "Tel Aviv District, Israel",
-            "experience": "6+ שנות ניסיון",
-            "text_snippet": "Cato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.\nJoin us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.\nWe’re looking fo"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "Amazon",
-            "title": "Principal Software Engineer",
-            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-software-engineer",
-            "location": "Tel Aviv, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-          },
-          {
-            "company": "Axonius",
-            "title": "Product Security Architect- 9-month temp position",
-            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
-            "location": "United Kindom",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United Kindom"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Staff Software Engineer, Developer Experience",
-            "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
-            "location": "Sunnyvale, United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Sunnyvale, United States"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Senior Staff Mechanical Systems Engineer - Spark",
-            "url": "https://jobs.ashbyhq.com/Crusoe/9aa892be-71db-455e-9980-ffff4badfee3",
-            "location": "Denver, CO - US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Denver, CO - US"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Staff Instrumentation & Controls Engineer",
-            "url": "https://jobs.ashbyhq.com/Crusoe/6039abb1-516d-4730-8f8a-932d6b60fb8a",
-            "location": "Denver, CO - US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Denver, CO - US"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Data Center Hardware Technician",
-            "url": "https://jobs.ashbyhq.com/Crusoe/1e02db37-9329-42f3-b55b-2c9631414661",
-            "location": "Springfield, United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Springfield, United States"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Senior Manufacturing Engineer",
-            "url": "https://jobs.ashbyhq.com/Crusoe/4ba723b1-35f9-46dd-b7ca-eb2afcc36af8",
-            "location": "Tulsa, OK - US (2)",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Tulsa, OK - US (2)"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Principal Electrical Engineer",
-            "url": "https://jobs.ashbyhq.com/Crusoe/d72502c5-20ff-4c6a-bf83-b8a2d694b73f",
-            "location": "Arvada, CO - US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Arvada, CO - US"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Senior Staff Data Center Systems Engineer, R&D",
-            "url": "https://jobs.ashbyhq.com/Crusoe/a02d7665-254c-439b-8771-b8eaa30addd0",
-            "location": "Denver, CO - US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Denver, CO - US"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Electrical Field Engineer - Data Center",
-            "url": "https://jobs.ashbyhq.com/Crusoe/95347434-cb96-426e-b1d7-b15bb327c4fd",
-            "location": "Remote - US",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Remote - US"
-          }
-        ],
-        "final_approved_count": 2
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "skipped_no_ai_key"
-    },
     {
       "timestamp": "2026-12-13T08:21:59.284322+00:00",
       "status": "completed",
@@ -3911,6 +3232,591 @@
           }
         ],
         "final_approved_count": 32
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "skipped_no_ai_key"
+    },
+    {
+      "timestamp": "2026-12-16T17:24:19.004817+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 303,
+        "failed_scrapes": 55,
+        "scrape_methods": {
+          "ats_api": 131,
+          "html": 166,
+          "playwright": 6,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 18,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "Network exception: SSLError": 2,
+          "Timeout": 3,
+          "HTTP error 400": 1,
+          "429": 9,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1,
+          "HTTP error 500": 1
+        },
+        "broken_404": [],
+        "failed": [
+          {
+            "name": "Akamai Technologies",
+            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Akamai",
+            "url": "https://jobs.akamai.com/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Armis",
+            "url": "https://www.armis.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "arplus (Startup)",
+            "url": "https://www.arpalus.com/careers/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Astrix Security",
+            "url": "https://astrix.security/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Ben-Gurion University of the Negev",
+            "url": "http://bgu.wanted.co.il/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Bluevoyant",
+            "url": "https://www.bluevoyant.com/company/careers",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Cambium",
+            "url": "https://cambium.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Check Point",
+            "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Datwise",
+            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Dentsu",
+            "url": "https://www.linkedin.com/company/dentsuil/about/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Depoint",
+            "url": "https://www.linkedin.com/company/depoint/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "DRS Rada",
+            "url": "https://www.drsrada.com/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "eBay Israel",
+            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Engineering Software Lab (ESL)",
+            "url": "https://esl.co.il/careers/",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "Elbit Systems Ltd",
+            "url": "https://elbitsystemscareer.com/jobs/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Fiverr",
+            "url": "https://www.fiverr.com/jobs/teams",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Gavish",
+            "url": "https://gavish.com/careers/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Haat",
+            "url": "https://careers.haat.delivery/open-positions",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Granulate (Intel)",
+            "url": "https://granulate.io/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "IAI",
+            "url": "https://jobs.iai.co.il/jobs/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Elad Software Systems",
+            "url": "https://www.elad.co.il/careers/",
+            "reason": "Network exception: ReadTimeout"
+          },
+          {
+            "name": "Jit",
+            "url": "https://www.jit.io/careers",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Kaltura",
+            "url": "https://corp.kaltura.com/company/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Malam Team",
+            "url": "https://www.malamteam.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "MEMO Global",
+            "url": "https://www.memoglobal.com/jobs/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Meta",
+            "url": "https://www.metacareers.com/",
+            "reason": "HTTP error 400"
+          },
+          {
+            "name": "Marketeam",
+            "url": "https://marketeam.io/careers/",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Morphisec",
+            "url": "https://www.linkedin.com/company/morphisec/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Nayax",
+            "url": "https://www.nayax.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Ness",
+            "url": "https://www.ness-tech.co.il/careers/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Noname Security",
+            "url": "https://nonamesecurity.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Pantera",
+            "url": "https://pantera.co.il/careers/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Partner company",
+            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Cisco",
+            "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Peax software (EMET group)",
+            "url": "https://peax.co.il/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "FLEX",
+            "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Rafael",
+            "url": "https://career.rafael.co.il/",
+            "reason": "HTTP error 491"
+          },
+          {
+            "name": "intel",
+            "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Recruitx",
+            "url": "https://www.recruitx.co.il/jobs",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Marvell Israel",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Mastercard",
+            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Medtronic",
+            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "SB0",
+            "url": "https://sb0.tech/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "PayPal Israel",
+            "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Qualcomm Israel",
+            "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Sheba hospital",
+            "url": "https://www.sheba.co.il/89400",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Taldor Consultants",
+            "url": "https://www.taldor.co.il/careers",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "tech19",
+            "url": "https://www.linkedin.com/company/tech-19/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Walnut",
+            "url": "https://www.walnut.io/jobs/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "yael group",
+            "url": "https://yaelgroup.com/jobs/",
+            "reason": "HTTP error 502"
+          },
+          {
+            "name": "Zap group",
+            "url": "https://zapgroup.co.il/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "philips",
+            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Synopsys Israel",
+            "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
+            "reason": "HTTP error 500"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 1204,
+        "unseen_candidates": 382,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 2,
+        "rejected_location_gate": 172,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "apollo",
+          "title": "Senior Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
+        },
+        {
+          "company": "apollo",
+          "title": "Partner Manager, AI Ecosystems",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Engineer, Detection and Response",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3"
+        },
+        {
+          "company": "apollo",
+          "title": "Principal Product Builder, Data",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "matched_phrase": "15+ years of hands-on",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
+        },
+        {
+          "company": "Salesforce",
+          "title": "Software Engineering Architect",
+          "matched_phrase": "12+ years of",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Bluevoyant",
+          "url": "https://www.bluevoyant.com/company/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IAI",
+          "url": "https://jobs.iai.co.il/jobs/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 0,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Aman Group",
+            "title": "דרוש/ה מפתח/ת ומנתח/ת BI",
+            "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%95%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-bi/",
+            "location": "Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "לחברה מובילה דרוש/ה מפתח/ת ETL עם ניסיון משמעותי בעבודה עם DataStage. מה כולל התפקיד? פיתוח, אפיון ותכנון תהליכי ETL/ELT מורכבים באמצעות DataStage. עבודה מול מערכות מקור וממשקים מגוונים והטמעת נתונים ב-DWH. כתיבת מסמכי אפיון טכניים ופונקציונליים. כתיבת שאילתות SQL מורכבות, אופטימיזציה וטיפול בתקלות. עבודה עם קבצי XML ו-JSON."
+          },
+          {
+            "company": "Amazon",
+            "title": "Tech Lead Analog Design Engineer, Annapurna Labs",
+            "url": "https://www.amazon.jobs/en/jobs/10616434/tech-lead-analog-design-engineer-annapurna-labs",
+            "location": "Tel Aviv, Israel",
+            "experience": "8+ שנות ניסיון",
+            "text_snippet": "Requirements:\n- BSc/MSc in Electrical Engineering.\n- 8+ years of hands-on analog/mixed-signal circuit design experience.\n- A record of taking IPs to production silicon in advanced nodes (7nm and below).\n- Experience as a technical lead or block owner on complex IPs.\n- Expert-level use of Cadence Virtuoso/Spectre and post-layout analysis tools.\n- MSc/PhD with a focus on analog/RF design.\n- Experience with high-speed interfaces (SerDes, PCIe, DDR/HBM PHY) or low-jitter clocking.\n- Lab experience with silicon characterization and debug.\n- Ability to influence across teams without formal authority"
+          },
+          {
+            "company": "Bridgewise",
+            "title": "Senior Automation Engineer",
+            "url": "https://www.comeet.com/jobs/bridgewise/F9.009/senior-automation-engineer/D2.477",
+            "location": "Ramat Gan, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Description:\nABOUT BRIDGEWISE\nBridgewise builds investment AI for financial institutions. Our compliant AI sits inside financial platforms and gives every type of investor premium, guided investment experiences, 24/7. Leading global institutions, including Rakuten Securities, ING, and Discount Bank, use Bridgewise to redefine how their customers invest and to build deeper, longer-lasting relationships with them.\nWe serve more than 140 financial institutions and millions of investors worldwide, and we have offices in the US, Latin America, Europe, East Asia, and the Middle East.\nJoin us and hel"
+          },
+          {
+            "company": "Lendbuzz",
+            "title": "AI Productivity Engineer",
+            "url": "https://jobs.lever.co/lendbuzz/b0647f81-fd2f-4678-b4eb-ede6adfc2c83",
+            "location": "Tel Aviv",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "At Lendbuzz, we believe financial opportunity should be more personalized and fair. We develop innovative technologies that provide underserved and overlooked borrowers with better access to credit. From our employees to our dealers, partners, and borrowers, we’ve built a company and a culture around a resolute belief in the promise and power of diversity. We value independent and critical thinking.\n\n\nWe are looking for a curious, hands-on engineer to join our AI Productivity team in Tel Aviv. The team owns AI velocity for the company: we build the infrastructure, tooling and measurement that "
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת תוכנה",
+            "url": "https://logica-it.com/jobs/22148308/",
+            "location": "ירושלים, Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת בדיקות אוטומציה",
+            "url": "https://logica-it.com/jobs/22148271/",
+            "location": "תל אביב - יפו, Israel",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "דרוש/ה מפתח בדיקות אוטומציה\nהזדמנות להצטרף לתפקיד מפתח/ת בדיקות אוטומציה ברמה ג׳, הכולל פיתוח ותחזוקת תשתיות ובדיקות אוטומטיות בסביבות תוכנה מורכבות.\nמה בתפקיד?\nפיתוח ותחזוקת בדיקות אוטומטיות באמצעות Selenium או Playwright\nכתיבת קוד בדיקות בשפות Java או C#\nשילוב בדיקות אוטומטיות בתהליכי פיתוח ו-CI/CD\nעבודה משותפת עם צוותי פיתוח ו-QA ותיעוד בדיקות\nדרישות חובה\nלפחות 4 שנות ניסיון כמפתח/ת בדיקות אוטומציה\nניסיון עדכני בתפקיד מפתח/ת בדיקות אוטומציה\nתואר במדעי המחשב או בהנדסת תוכנה, או הכשרה מקצועית רלוונטית בתחום\nניסיון בכתיבת בדיקות אוטומטיות באמצעות Selenium או Playwright\nניסיון בתכנות ב-Java או "
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת Java Backend בכיר/ה",
+            "url": "https://logica-it.com/jobs/21003/",
+            "location": "ראשון לציון, Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "דרוש/ה מפתח/ת JAVA בכיר/ה\nהזדמנות להצטרף לצוות Backend במחלקת הדיגיטל של ארגון פיננסי מוביל ולפתח שירותים ויישומים בעולמות הדיגיטל, באמצעות Java, Spring Boot, MongoDB וענן.\nמשרה מלאה במתכונת היברידית, במשרדי החברה בראשון לציון.\nמה בתפקיד?\nפיתוח שירותי Backend ב-Java וב-Spring Boot.\nעבודה עם MongoDB ועם תשתיות ענן.\nהשתלבות בפרויקטים דיגיטליים וב-Squads מקצועיים.\nהובלה מקצועית, ביצוע Code Reviews וסיוע למפתחים בתחילת דרכם.\nלקיחת אחריות על משימות ותהליכים ועבודה עצמאית.\nדרישות חובה\nניסיון מעשי בפיתוח Java בסביבת Backend.\nניסיון מעשי בפיתוח Spring Boot.\nניסיון מעשי בעבודה עם MongoDB.\nניסיון מעשי ב"
+          },
+          {
+            "company": "nice",
+            "title": "Senior Software Engineer",
+            "url": "https://boards.eu.greenhouse.io/nice/jobs/5077701101?gh_jid=5077701101",
+            "location": "Israel - Raanana",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.\nSo, what’s the role all about?\nAs a\nSenior\nSoftware Engineer\n, you will be at the heart of building NICE’s next\n‑\ngeneration Workforce Management platform - an advanced cloud\n‑\nnative solution enhanced with intelligent, AI\n‑\npowered capabilities.\nIn this role, you will build full\n‑\nstack features,\norchestra"
+          },
+          {
+            "company": "Rapyd",
+            "title": "NOC - Student Position",
+            "url": "https://www.comeet.com/jobs/rapyd/73.00E/noc---student-position/A3.E6F",
+            "location": "Tel Aviv, Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "Description:\nRapyd has unified payments, payouts and fintech on one worldwide platform, and we’re assembling the world’s best team to liberate global commerce. With offices in Tel Aviv, Amsterdam, Singapore, Iceland, London, Dubai, Hong Kong, and the U.S., the opportunities at Rapyd are limitless.\nWe believe in straight talk, quick decisions, strong execution and elegant solutions. Rapyd is where hard work pays off and careers take off. Join us and let’s build the future of fintech together.\nGet the tools to grow globally at\nwww.rapyd.net\n. Follow:\nBlog\n,\nInsta\n,\nLinkedIn\n,\nTwitter\nAs a Monito"
+          },
+          {
+            "company": "VIA",
+            "title": "Senior Android Engineer",
+            "url": "https://job-boards.greenhouse.io/via/jobs/8987956002",
+            "location": "Tel Aviv",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\nAs a\nSenior Android Engineer\nat Via, you'll be a core member of the rider mobile team, owning the Android experience that millions of"
+          },
+          {
+            "company": "VIA",
+            "title": "Senior iOS Engineer",
+            "url": "https://job-boards.greenhouse.io/via/jobs/8987957002",
+            "location": "Tel Aviv",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\nAs a\nSenior iOS Engineer\nat Via, you'll be a core member of the rider mobile team, owning the iOS experience that millions of riders "
+          },
+          {
+            "company": "Wiz",
+            "title": "Vulnerability Research Engineer",
+            "url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006",
+            "location": "Tel Aviv",
+            "experience": "6+ שנות ניסיון",
+            "text_snippet": "Come join the organization that is redefining security for the AI era. As one of the\nfastest-growing startups ever,\nwe enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven\ntrack record of success\nand a culture that values world-class talent. Not to mention, we're now\npowered by Google\n, meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all e"
+          },
+          {
+            "company": "Cadence Israel",
+            "title": "Application Engineer - Physical Design (Back-End)",
+            "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PETAH-TIKVA/Application-Engineer---Physical-Design--Back-End-_R57655",
+            "location": "PETAH TIKVA 01, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. This is an excellent opportunity to work on challenging and complex projects at advanced technology environment with major companies in the semiconductor domain! This role will enable you to improve your technical skills, working with the industry leading engineers over a wide range of topics while interacting with the business world. The Application Engineer will provide expert level technical customer Pre-Sale and post-sale support for Cadence customers in Physical Design area. Requi"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "apollo",
+            "title": "Senior Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Partner Manager, AI Ecosystems",
+            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Engineer, Detection and Response",
+            "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Principal Product Builder, Data",
+            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "Amazon",
+            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+            "location": "Tel Aviv, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+          },
+          {
+            "company": "Axonius",
+            "title": "Product Security Architect- 9-month temp position",
+            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
+            "location": "United Kindom",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United Kindom"
+          },
+          {
+            "company": "Crusoe AI",
+            "title": "Staff Software Engineer, Developer Experience",
+            "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
+            "location": "Sunnyvale, United States",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Sunnyvale, United States"
+          },
+          {
+            "company": "Crusoe AI",
+            "title": "Senior Staff Mechanical Systems Engineer - Spark",
+            "url": "https://jobs.ashbyhq.com/Crusoe/9aa892be-71db-455e-9980-ffff4badfee3",
+            "location": "Denver, CO - US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Denver, CO - US"
+          },
+          {
+            "company": "Crusoe AI",
+            "title": "Staff Instrumentation & Controls Engineer",
+            "url": "https://jobs.ashbyhq.com/Crusoe/6039abb1-516d-4730-8f8a-932d6b60fb8a",
+            "location": "Denver, CO - US",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Denver, CO - US"
+          }
+        ],
+        "final_approved_count": 13
       },
       "demoted_false_positives": [],
       "conclusions": "",

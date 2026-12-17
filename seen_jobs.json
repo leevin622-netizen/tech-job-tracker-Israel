@@ -1969,7 +1969,8 @@
     "min_yoe": null,
     "seniority": null,
     "skills": [],
-    "discovered_at": "2026-12-12T22:55:53.355655+00:00"
+    "discovered_at": "2026-12-12T22:55:53.355655+00:00",
+    "closed_at": "2026-12-17T19:06:08.779429+00:00"
   },
   {
     "company": "abra",
@@ -1992,7 +1993,8 @@
       "Snowflake",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:55:53.355655+00:00"
+    "discovered_at": "2026-12-12T22:55:53.355655+00:00",
+    "closed_at": "2026-12-17T19:06:08.779446+00:00"
   },
   {
     "company": "abra",
@@ -2005,7 +2007,8 @@
     "min_yoe": 3,
     "seniority": "mid",
     "skills": [],
-    "discovered_at": "2026-12-12T22:55:53.355655+00:00"
+    "discovered_at": "2026-12-12T22:55:53.355655+00:00",
+    "closed_at": "2026-12-17T19:06:08.779451+00:00"
   },
   {
     "company": "abra",
@@ -2023,7 +2026,8 @@
       ".NET",
       "Angular"
     ],
-    "discovered_at": "2026-12-12T22:55:53.362951+00:00"
+    "discovered_at": "2026-12-12T22:55:53.362951+00:00",
+    "closed_at": "2026-12-17T19:06:08.779454+00:00"
   },
   {
     "company": "AI21 Labs",
@@ -10920,7 +10924,8 @@
       "Android",
       "iOS"
     ],
-    "discovered_at": "2026-12-12T22:56:08.601022+00:00"
+    "discovered_at": "2026-12-12T22:56:08.601022+00:00",
+    "closed_at": "2026-12-17T19:06:20.592091+00:00"
   },
   {
     "company": "Plus500",
@@ -20427,7 +20432,8 @@
       "SQL",
       "Angular"
     ],
-    "discovered_at": "2026-12-16T02:32:49.628090+00:00"
+    "discovered_at": "2026-12-16T02:32:49.628090+00:00",
+    "closed_at": "2026-12-17T19:07:30.518105+00:00"
   },
   {
     "company": "Amazon",
@@ -21453,5 +21459,155 @@
       "LLM"
     ],
     "discovered_at": "2026-12-17T13:18:25.151207+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "experienced Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Raanana",
+    "url": "https://www.abra-it.com/en/career/rd/experienced-systems-engineer/",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-17T19:10:33.323024+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "AI Project Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Jerusalem",
+    "url": "https://www.abra-it.com/en/career/rd/ai-project-lead/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "lead",
+    "skills": [
+      "SQL",
+      "Angular"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.323947+00:00"
+  },
+  {
+    "company": "Earnix",
+    "title": "AI Builder - Agents & Gateway",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/earnix/93.00B/ai-builder---agents--gateway/21.77F",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Snowflake",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.537380+00:00"
+  },
+  {
+    "company": "Earnix",
+    "title": "Head of Data & AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/earnix/93.00B/head-of-data--ai/21.77D",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "lead",
+    "skills": [
+      "Snowflake",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.541287+00:00"
+  },
+  {
+    "company": "Israel Discount Bank",
+    "title": "Data Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rishon LeTsiyon, Israel",
+    "url": "https://www.comeet.com/jobs/dbank/F8.004/data-analyst/21.775",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL",
+      "Excel"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.659920+00:00"
+  },
+  {
+    "company": "Lemonade",
+    "title": "Senior AI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "TLV",
+    "url": "https://jobs.ashbyhq.com/Lemonade/07b42610-02a9-4a7d-aaa1-bda10639dc12",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Node.js",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.855306+00:00"
+  },
+  {
+    "company": "Mentee Robotics",
+    "title": "Interconnect, Harness & Test Jig Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Israel",
+    "url": "https://www.comeet.com/jobs/mentee_robotics/6A.002/interconnect-harness--test-jig-engineer/1B.478",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Machine Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.876393+00:00"
+  },
+  {
+    "company": "Pagaya",
+    "title": "Senior Data Scientist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/pagayais/jobs/8231430003",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-17T19:10:33.948374+00:00"
+  },
+  {
+    "company": "Coralogix",
+    "title": "Senior DevSecOps Engineer Ramat Gan, Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://coralogix.com/careers/co/ramat-gan-israel/B0.759/devsecops-engineer/all/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Go",
+      "AWS",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-17T19:10:34.173543+00:00"
   }
 ]

@@ -1818,7 +1818,8 @@
     "discovered_at": "2026-12-06T11:00:35.044152+00:00",
     "skills": [],
     "min_yoe": null,
-    "seniority": "student"
+    "seniority": "student",
+    "closed_at": "2026-12-17T08:33:27.142872+00:00"
   },
   {
     "company": "intel",
@@ -1876,7 +1877,8 @@
     "discovered_at": "2026-12-08T18:28:55.806123+00:00",
     "skills": [],
     "min_yoe": null,
-    "seniority": "student"
+    "seniority": "student",
+    "closed_at": "2026-12-17T08:33:27.142872+00:00"
   },
   {
     "company": "Mobileye",
@@ -10822,7 +10824,8 @@
       "Java",
       "C#"
     ],
-    "discovered_at": "2026-12-12T22:56:08.585658+00:00"
+    "discovered_at": "2026-12-12T22:56:08.585658+00:00",
+    "closed_at": "2026-12-17T08:33:27.574332+00:00"
   },
   {
     "company": "Marvell Israel",
@@ -21189,5 +21192,18 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-16T17:24:18.997613+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "People and Training Programs Support Student - Kiryat Gat",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Kiryat-Gat",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-17T08:33:40.538821+00:00"
   }
 ]

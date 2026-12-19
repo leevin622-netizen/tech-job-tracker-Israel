@@ -21710,5 +21710,26 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-19T18:37:11.187517+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "מהנדס תוכנה בכיר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-TA Herzliya Hamenofim, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-Software-Engineer_R79174-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "senior",
+    "skills": [
+      "TypeScript",
+      "C#",
+      ".NET",
+      "React",
+      "Docker",
+      "Terraform",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-19T21:55:28.200636+00:00"
   }
 ]

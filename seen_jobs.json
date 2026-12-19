@@ -21627,5 +21627,43 @@
       "Selenium"
     ],
     "discovered_at": "2026-12-18T08:31:53.099546+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "AI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167844630",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-19T12:18:56.735475+00:00"
+  },
+  {
+    "company": "Nebius",
+    "title": "Lead Software Engineer (YDB Team)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://careers.nebius.com/?gh_jid=5084378101",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "lead",
+    "skills": [
+      "C++",
+      "Kubernetes",
+      "Machine Learning",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-19T12:18:57.476305+00:00"
   }
 ]

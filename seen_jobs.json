@@ -11241,7 +11241,8 @@
       "Machine Learning",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:09.286729+00:00"
+    "discovered_at": "2026-12-12T22:56:09.286729+00:00",
+    "closed_at": "2026-12-19T16:38:39.443832+00:00"
   },
   {
     "company": "intel",
@@ -11275,7 +11276,8 @@
     "skills": [
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:09.295469+00:00"
+    "discovered_at": "2026-12-12T22:56:09.295469+00:00",
+    "closed_at": "2026-12-19T16:38:39.443832+00:00"
   },
   {
     "company": "intel",
@@ -11290,7 +11292,8 @@
     "skills": [
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:09.295469+00:00"
+    "discovered_at": "2026-12-12T22:56:09.295469+00:00",
+    "closed_at": "2026-12-19T16:38:39.735703+00:00"
   },
   {
     "company": "intel",
@@ -20962,7 +20965,8 @@
       "Machine Learning",
       "LLM"
     ],
-    "discovered_at": "2026-12-16T08:31:02.231439+00:00"
+    "discovered_at": "2026-12-16T08:31:02.231439+00:00",
+    "closed_at": "2026-12-19T16:38:40.917566+00:00"
   },
   {
     "company": "intel",
@@ -20980,7 +20984,8 @@
       "Machine Learning",
       "LLM"
     ],
-    "discovered_at": "2026-12-16T08:31:02.245784+00:00"
+    "discovered_at": "2026-12-16T08:31:02.245784+00:00",
+    "closed_at": "2026-12-19T16:38:41.202469+00:00"
   },
   {
     "company": "Aman Group",

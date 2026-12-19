@@ -21670,5 +21670,45 @@
       "Linux"
     ],
     "discovered_at": "2026-12-19T12:18:57.476305+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Petach Tikva, Israel",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Sr-Staff-Engineer-Software_JR-021196",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Ruby",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-19T18:37:11.182313+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Software Engineer, DOCA",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam, Israel",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Engineer--DOCA_JR2031872",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "C++",
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-19T18:37:11.187517+00:00"
   }
 ]

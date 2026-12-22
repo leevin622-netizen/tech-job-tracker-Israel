@@ -1,28 +1,29 @@
 {
   "last_run": {
-    "timestamp": "2026-12-19T21:55:28.207322+00:00",
+    "timestamp": "2026-12-22T18:21:01.143897+00:00",
     "status": "completed",
     "companies": {
-      "total": 358,
-      "successful_scrapes": 309,
-      "failed_scrapes": 49,
+      "total": 354,
+      "successful_scrapes": 292,
+      "failed_scrapes": 62,
       "scrape_methods": {
-        "ats_api": 140,
-        "html": 162,
-        "playwright": 7,
+        "ats_api": 139,
+        "html": 148,
+        "playwright": 5,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 18,
+        "403": 13,
+        "SPA": 22,
         "Network exception: ConnectionError": 5,
-        "SPA": 8,
-        "LinkedIn": 6,
-        "Network exception: SSLError": 2,
+        "LinkedIn": 5,
+        "429": 7,
         "Timeout": 4,
+        "Network exception: SSLError": 2,
         "HTTP error 400": 1,
         "HTTP error 491": 1,
-        "429": 3,
-        "HTTP error 502": 1
+        "Job list could not be read": 1,
+        "HTTP error 202": 1
       },
       "broken_404": [],
       "failed": [
@@ -32,9 +33,14 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Akamai",
-          "url": "https://jobs.akamai.com/",
+          "name": "AllCloud",
+          "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
           "reason": "Blocked by server (HTTP 403)"
+        },
+        {
+          "name": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Armis",
@@ -47,9 +53,9 @@
           "reason": "Network exception: ConnectionError"
         },
         {
-          "name": "Astrix Security",
-          "url": "https://astrix.security/careers/",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "Ben-Gurion University of the Negev",
+          "url": "http://bgu.wanted.co.il/",
+          "reason": "Network exception: ConnectionError"
         },
         {
           "name": "Bluevoyant",
@@ -57,24 +63,29 @@
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Ben-Gurion University of the Negev",
-          "url": "http://bgu.wanted.co.il/",
-          "reason": "Network exception: ConnectionError"
+          "name": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Cambium",
-          "url": "https://cambium.co.il/careers",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "Comblack",
+          "url": "https://comblack.co.il/categories/mate/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Check Point",
-          "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "co-impact",
+          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Datwise",
           "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
           "reason": "LinkedIn profile/company page (direct outreach recommended)"
+        },
+        {
+          "name": "Capow",
+          "url": "https://capow.energy/careers/",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Dentsu",
@@ -92,14 +103,19 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
+          "name": "Dialog",
+          "url": "https://www.dialog.co.il/high-tech/jobs/",
+          "reason": "Blocked by server (HTTP 403)"
+        },
+        {
           "name": "eBay Israel",
           "url": "https://jobs.ebayinc.com/search-jobs/Israel",
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "Client-side rendered SPA (requires JS/browser)"
+          "name": "Altshuler Shaham",
+          "url": "https://www.as-invest.co.il/about/career/",
+          "reason": "Network exception: ConnectTimeout"
         },
         {
           "name": "Engineering Software Lab (ESL)",
@@ -107,8 +123,8 @@
           "reason": "Network exception: SSLError"
         },
         {
-          "name": "Fiverr",
-          "url": "https://www.fiverr.com/jobs/teams",
+          "name": "GotFriends",
+          "url": "https://www.gotfriends.co.il/jobslobby/",
           "reason": "Blocked by server (HTTP 403)"
         },
         {
@@ -117,14 +133,9 @@
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Granulate (Intel)",
-          "url": "https://granulate.io/careers/",
+          "name": "Harel",
+          "url": "https://www.harel-group.co.il/careers",
           "reason": "Blocked by server (HTTP 403)"
-        },
-        {
-          "name": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "IAI",
@@ -132,9 +143,9 @@
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Elad Software Systems",
-          "url": "https://www.elad.co.il/careers/",
-          "reason": "Network exception: ReadTimeout"
+          "name": "Horizon Technologies (EMET group)",
+          "url": "https://horizontech.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Jit",
@@ -142,9 +153,14 @@
           "reason": "Network exception: ConnectionError"
         },
         {
-          "name": "Kaltura",
-          "url": "https://corp.kaltura.com/company/careers/",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "jifiti",
+          "url": "https://www.jifiti.com/jobs/",
+          "reason": "Network exception: ReadTimeout"
+        },
+        {
+          "name": "Log-On Software",
+          "url": "https://b.log-on.com/%D7%97%D7%99%D7%A4%D7%95%D7%A9-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%99%D7%99%D7%98%D7%A7/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Malam Team",
@@ -152,9 +168,14 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Marketeam",
-          "url": "https://marketeam.io/careers/",
-          "reason": "Network exception: ConnectTimeout"
+          "name": "Maof Group (cps הייטק)",
+          "url": "https://www.maof-hr.co.il/career/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
+          "name": "MatchPointIT",
+          "url": "https://matchpointit.com/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "MEMO Global",
@@ -162,39 +183,54 @@
           "reason": "Network exception: ConnectionError"
         },
         {
+          "name": "Mertens (Malamteam)",
+          "url": "https://mertens.malam.com/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%91%d7%9e%d7%a8%d7%98%d7%a0%d7%a1-%d7%a8%d7%92%d7%99%d7%9c/?jid=35164",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
           "name": "Meta",
           "url": "https://www.metacareers.com/",
           "reason": "HTTP error 400"
         },
         {
-          "name": "Morphisec",
-          "url": "https://www.linkedin.com/company/morphisec/jobs/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
-        },
-        {
-          "name": "Nayax",
-          "url": "https://www.nayax.com/careers/",
-          "reason": "Blocked by server (HTTP 403)"
-        },
-        {
-          "name": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
+          "name": "Mgroup",
+          "url": "https://mgroup.co.il/",
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Noname Security",
-          "url": "https://nonamesecurity.com/careers/",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "OMC cloud",
+          "url": "https://omc.cloud/career/he",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Pantera",
-          "url": "https://pantera.co.il/careers/",
-          "reason": "Network exception: ConnectionError"
+          "name": "One technologies",
+          "url": "https://one1.global/careers/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
-          "name": "Papaya Global",
-          "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz",
-          "reason": "Blocked by server (HTTP 403)"
+          "name": "opisoft",
+          "url": "https://opisoft.com/job/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
+          "name": "ORS",
+          "url": "https://www.ors.co.il/search/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
+          "name": "Broadcom Israel",
+          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "Cadence Israel",
+          "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "FLEX",
+          "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Partner company",
@@ -207,14 +243,19 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
+          "name": "Pantera",
+          "url": "https://pantera.co.il/careers/",
+          "reason": "Network exception: ConnectionError"
+        },
+        {
           "name": "Rafael",
           "url": "https://career.rafael.co.il/",
           "reason": "HTTP error 491"
         },
         {
-          "name": "Qualcomm Israel",
-          "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
-          "reason": "Blocked by server (HTTP 429)"
+          "name": "Rayzon group",
+          "url": "https://rayzone.com/about-us/career-main/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Recruitx",
@@ -222,8 +263,13 @@
           "reason": "Network exception: ConnectTimeout"
         },
         {
-          "name": "philips",
-          "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+          "name": "Qualcomm Israel",
+          "url": "https://careers.qualcomm.com/careers",
+          "reason": "Job list could not be read"
+        },
+        {
+          "name": "Medtronic",
+          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -232,9 +278,24 @@
           "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
+          "name": "philips",
+          "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Sheba hospital",
           "url": "https://www.sheba.co.il/89400",
           "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
+          "name": "Sunbit",
+          "url": "https://sunbit.com/careers-il",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
+        },
+        {
+          "name": "Sygnia",
+          "url": "https://www.sygnia.co/careers/",
+          "reason": "Blocked by server (HTTP 403)"
         },
         {
           "name": "Taldor Consultants",
@@ -247,24 +308,29 @@
           "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
-          "name": "Synopsys Israel",
-          "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
-          "reason": "Blocked by server (HTTP 429)"
-        },
-        {
           "name": "Walnut",
           "url": "https://www.walnut.io/jobs/",
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "yael group",
-          "url": "https://yaelgroup.com/jobs/",
-          "reason": "HTTP error 502"
+          "name": "WSC Sports",
+          "url": "https://wsc-sports.com/careers/",
+          "reason": "Client-side rendered SPA (requires JS/browser)"
         },
         {
           "name": "Zap group",
           "url": "https://zapgroup.co.il/careers/",
           "reason": "Blocked by server (HTTP 403)"
+        },
+        {
+          "name": "yael group",
+          "url": "https://yaelgroup.com/jobs/",
+          "reason": "HTTP error 202"
+        },
+        {
+          "name": "upwind",
+          "url": "https://www.upwind.io/careers",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "SodaStream",
@@ -274,11 +340,11 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 1266,
-      "unseen_candidates": 391,
+      "candidate_links_found": 1428,
+      "unseen_candidates": 448,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 10,
-      "rejected_location_gate": 174,
+      "rejected_excessive_min_yoe": 5,
+      "rejected_location_gate": 168,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -302,15 +368,15 @@
       },
       {
         "company": "apollo",
-        "title": "Staff Engineer, Detection and Response",
-        "page_location": "US - Remote",
-        "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3"
-      },
-      {
-        "company": "apollo",
         "title": "Principal Product Builder, Data",
         "page_location": "US - Remote",
         "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
+      },
+      {
+        "company": "apollo",
+        "title": "Staff Data Scientist, Fraud ",
+        "page_location": "US - Remote",
+        "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1"
       }
     ],
     "yoe_rejected_sample": [
@@ -321,10 +387,16 @@
         "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
       },
       {
-        "company": "Marvell Israel",
-        "title": "Optomechanics-Thermal Senior Staff Engineer",
-        "matched_phrase": "15+ years of",
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
+        "company": "Synopsys Israel",
+        "title": "SerDes IP's Applications Engineering, Architect Engineer",
+        "matched_phrase": "15+yrs of Industry",
+        "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
+      },
+      {
+        "company": "Synopsys Israel",
+        "title": "Applications Engineering, Principal Engineer",
+        "matched_phrase": "at least 15 years of experience",
+        "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
       },
       {
         "company": "Salesforce",
@@ -333,42 +405,36 @@
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
       },
       {
-        "company": "Palo Alto Networks",
-        "title": "Principal Software Engineer (Secure Agentic AI)",
-        "matched_phrase": "12+ years of experience",
-        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Principal-Software-Engineer--Secure-Agentic-AI-_JR-024873"
-      },
-      {
-        "company": "Nvidia",
-        "title": "Software Architect, Network System Validation",
-        "matched_phrase": "12+ years of experience",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705"
+        "company": "Marvell Israel",
+        "title": "Optomechanics-Thermal Senior Staff Engineer",
+        "matched_phrase": "15+ years of",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
       }
     ],
     "spa_failures_sample": [
+      {
+        "company": "Amarel",
+        "url": "https://www.amarel.net/careers1/",
+        "reason": "No job links found after rendering"
+      },
       {
         "company": "Bluevoyant",
         "url": "https://www.bluevoyant.com/company/careers",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Elbit Systems Ltd",
-        "url": "https://elbitsystemscareer.com/jobs/",
+        "company": "Bringup",
+        "url": "https://bringup.io/come-work-with-us/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Gavish",
-        "url": "https://gavish.com/careers/",
-        "reason": "No job links found after rendering"
+        "company": "Comblack",
+        "url": "https://comblack.co.il/categories/mate/",
+        "reason": "Error: Page.goto: net::ERR_ABORTED at https://comblack.co.il/categories/mate/\nCall log:\n  - navigating to \"https://comblack.co.il/categories/mate/\", waiting until \"domcontentloaded\"\n"
       },
       {
-        "company": "Haat",
-        "url": "https://careers.haat.delivery/open-positions",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "IAI",
-        "url": "https://jobs.iai.co.il/jobs/",
+        "company": "co-impact",
+        "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
         "reason": "No job links found after rendering"
       }
     ],
@@ -378,15 +444,31 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Medtronic",
-          "title": "מהנדס תוכנה בכיר",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-Software-Engineer_R79174-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-          "location": "ISR-TA Herzliya Hamenofim, ישראל",
-          "experience": "4+ שנות ניסיון",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים In this role, you will join a world-class team of engineers within the Surgical Operating unit responsible for developing medical devices that focus on lung cancer diagnosis. Medtronic’s Surgical Operating Unit is a new, powerful operating unit bringing together the people and product portfolio of Surgical Robotics and Surgical Innovations. With the Medtronic Mission as our Nor"
+          "company": "Marvell Israel",
+          "title": "Package Layout Senior Principal Engineer",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Package-Layout-Senior-Principal-Engineer_2605832",
+          "location": "IL - Yokneam, Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The Marvell Advanced"
+        },
+        {
+          "company": "Cisco",
+          "title": "NPI Engineer- Cisco Silicon One",
+          "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/NPI-Engineer--Cisco-Silicon-One_2034561",
+          "location": "ISR-CAESAREA, Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "Meet The Team The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a distributed team of creative experts, bringing our unique backgrounds and bold ideas to push boundaries and help each other grow. Because full product development—from design to qualification to production—is within our team, we’re able to think differently, experiment more, and work quickly. Join us to pow"
         }
       ],
       "rejected_sample": [
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+          "location": "Tel Aviv, Israel",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+        },
         {
           "company": "apollo",
           "title": "Senior Application Security Engineer",
@@ -407,14 +489,6 @@
           "company": "apollo",
           "title": "Staff Application Security Engineer",
           "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-          "location": "US - Remote",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: US - Remote"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Engineer, Detection and Response",
-          "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
           "location": "US - Remote",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: US - Remote"
@@ -444,14 +518,6 @@
           "reason": "Explicit non-Israel location: United Kindom"
         },
         {
-          "company": "Amazon",
-          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
-          "location": "Tel Aviv, Israel",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-        },
-        {
           "company": "Buildots",
           "title": "Schedule Integration Specialist Full-time London, UK Read more",
           "url": "https://buildots.com/careers/E7.67A/",
@@ -466,9 +532,17 @@
           "location": "Portland",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: Portland"
+        },
+        {
+          "company": "Crusoe AI",
+          "title": "Staff Software Engineer, Developer Experience",
+          "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
+          "location": "Sunnyvale, United States",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: Sunnyvale, United States"
         }
       ],
-      "final_approved_count": 1
+      "final_approved_count": 2
     },
     "demoted_false_positives": [],
     "conclusions": "",
@@ -476,568 +550,6 @@
     "audit_status": "skipped_no_ai_key"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-17T19:10:34.324960+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 301,
-        "failed_scrapes": 57,
-        "scrape_methods": {
-          "ats_api": 131,
-          "html": 164,
-          "playwright": 6,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 18,
-          "Network exception: ConnectionError": 5,
-          "SPA": 8,
-          "LinkedIn": 6,
-          "Network exception: SSLError": 2,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "429": 10,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [],
-        "failed": [
-          {
-            "name": "Akamai Technologies",
-            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Akamai",
-            "url": "https://jobs.akamai.com/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Armis",
-            "url": "https://www.armis.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "arplus (Startup)",
-            "url": "https://www.arpalus.com/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Astrix Security",
-            "url": "https://astrix.security/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Ben-Gurion University of the Negev",
-            "url": "http://bgu.wanted.co.il/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Bluevoyant",
-            "url": "https://www.bluevoyant.com/company/careers",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Cambium",
-            "url": "https://cambium.co.il/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Check Point",
-            "url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Datwise",
-            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Dentsu",
-            "url": "https://www.linkedin.com/company/dentsuil/about/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Depoint",
-            "url": "https://www.linkedin.com/company/depoint/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "DRS Rada",
-            "url": "https://www.drsrada.com/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Engineering Software Lab (ESL)",
-            "url": "https://esl.co.il/careers/",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "Elbit Systems Ltd",
-            "url": "https://elbitsystemscareer.com/jobs/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "eBay Israel",
-            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Fiverr",
-            "url": "https://www.fiverr.com/jobs/teams",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Gavish",
-            "url": "https://gavish.com/careers/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Granulate (Intel)",
-            "url": "https://granulate.io/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Haat",
-            "url": "https://careers.haat.delivery/open-positions",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "IAI",
-            "url": "https://jobs.iai.co.il/jobs/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Elad Software Systems",
-            "url": "https://www.elad.co.il/careers/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "Jit",
-            "url": "https://www.jit.io/careers",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Kaltura",
-            "url": "https://corp.kaltura.com/company/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Malam Team",
-            "url": "https://www.malamteam.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Logica-it",
-            "url": "https://www.logica-it.com/jobs/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "MEMO Global",
-            "url": "https://www.memoglobal.com/jobs/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Marketeam",
-            "url": "https://marketeam.io/careers/",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "Meta",
-            "url": "https://www.metacareers.com/",
-            "reason": "HTTP error 400"
-          },
-          {
-            "name": "Morphisec",
-            "url": "https://www.linkedin.com/company/morphisec/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Nayax",
-            "url": "https://www.nayax.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Ness",
-            "url": "https://www.ness-tech.co.il/careers/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Noname Security",
-            "url": "https://nonamesecurity.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Broadcom Israel",
-            "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "FLEX",
-            "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Cisco",
-            "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Papaya Global",
-            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Partner company",
-            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Peax software (EMET group)",
-            "url": "https://peax.co.il/career/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Pantera",
-            "url": "https://pantera.co.il/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Cadence Israel",
-            "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Rafael",
-            "url": "https://career.rafael.co.il/",
-            "reason": "HTTP error 491"
-          },
-          {
-            "name": "Recruitx",
-            "url": "https://www.recruitx.co.il/jobs",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "Marvell Israel",
-            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Mastercard",
-            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Medtronic",
-            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "SB0",
-            "url": "https://sb0.tech/",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Sheba hospital",
-            "url": "https://www.sheba.co.il/89400",
-            "reason": "Client-side rendered SPA (requires JS/browser)"
-          },
-          {
-            "name": "Qualcomm Israel",
-            "url": "https://qualcomm.wd5.myworkdayjobs.com/External",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "philips",
-            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Taldor Consultants",
-            "url": "https://www.taldor.co.il/careers",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "tech19",
-            "url": "https://www.linkedin.com/company/tech-19/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Walnut",
-            "url": "https://www.walnut.io/jobs/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Zap group",
-            "url": "https://zapgroup.co.il/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "yael group",
-            "url": "https://yaelgroup.com/jobs/",
-            "reason": "HTTP error 502"
-          },
-          {
-            "name": "Synopsys Israel",
-            "url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "SodaStream",
-            "url": "https://www.pepsicojobs.com/main/jobs?keywords=sodastream",
-            "reason": "Network exception: ConnectTimeout"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 1173,
-        "unseen_candidates": 384,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 2,
-        "rejected_location_gate": 177,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Senior Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
-        },
-        {
-          "company": "apollo",
-          "title": "Partner Manager, AI Ecosystems",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Engineer, Detection and Response",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3"
-        },
-        {
-          "company": "apollo",
-          "title": "Principal Product Builder, Data",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Amazon",
-          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-          "matched_phrase": "15+ years of hands-on",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
-        },
-        {
-          "company": "Salesforce",
-          "title": "Software Engineering Architect",
-          "matched_phrase": "12+ years of",
-          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Bluevoyant",
-          "url": "https://www.bluevoyant.com/company/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IAI",
-          "url": "https://jobs.iai.co.il/jobs/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 0,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "abra",
-            "title": "experienced Systems Engineer",
-            "url": "https://www.abra-it.com/en/career/rd/experienced-systems-engineer/",
-            "location": "Raanana",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "experienced Systems Engineer\nOpen menu\nHebrew\nEnglish\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nexperienced Systems Engineer\nCentral Area\nHybrid, Full-time\nJob Description:\nabra professional services\nis seeking an\nexperienced Systems Engineer\nto join a technology company specializing in the design, manufacturing, and integration of ground-based systems for the defense industry.\nThe role combines systems engin"
-          },
-          {
-            "company": "abra",
-            "title": "AI Project Lead",
-            "url": "https://www.abra-it.com/en/career/rd/ai-project-lead/",
-            "location": "Jerusalem",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "AI Project Lead\nOpen menu\nHebrew\nEnglish\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nAI Project Lead\nCentral Area, Jerusalem\nOn-site, Full-time\nJob Description:\nabra professional services is hiring an AI Project Lead with a strong development background\nThe role involves software development, deep technical understanding, and the ability to lead and manage innovative AI projects.\nFull-time position | Sunday–Thu"
-          },
-          {
-            "company": "Earnix",
-            "title": "AI Builder - Agents & Gateway",
-            "url": "https://www.comeet.com/jobs/earnix/93.00B/ai-builder---agents--gateway/21.77F",
-            "location": "Ramat Gan, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Description:\nThe AI Builder ships AI agents and skills that do real work for Earnix’s business teams, and operates the governed gateway those agents act through. Business teams want agents that update records, open tickets, fix data quality and prepare transactions, not only agents that read and draft.\nA governed gateway on Workato is being implemented with a partner, giving agents scoped, attributable and logged access to Salesforce, Jira, Zendesk and, later, NetSuite. The successful candidate turns that gateway into business value while keeping every action attributable, reversible and evide"
-          },
-          {
-            "company": "Earnix",
-            "title": "Head of Data & AI",
-            "url": "https://www.comeet.com/jobs/earnix/93.00B/head-of-data--ai/21.77D",
-            "location": "Ramat Gan, Israel",
-            "experience": "6+ שנות ניסיון",
-            "text_snippet": "Description:\nThe Head of Data & AI owns Earnix’s internal data platform and governed enterprise AI capability, and builds most of it. The role turns rising business demand for AI-assisted analysis, retrieval and automation into a predictable, governed delivery capability, so that unmet demand stops turning into shadow AI.\nEarnix serves regulated banks and insurers, who audit us against the standards we help them meet. The foundations are partly built: Snowflake and a dbt semantic layer exist, Claude Enterprise is the company’s AI platform, and a governed write gateway on Workato is being imple"
-          },
-          {
-            "company": "Israel Discount Bank",
-            "title": "Data Analyst",
-            "url": "https://www.comeet.com/jobs/dbank/F8.004/data-analyst/21.775",
-            "location": "Rishon LeTsiyon, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Description:\nבנק דיסקונט מגייס Data Analyst למחלקת מכשירים בשירות עצמי (חטיבת תפעול ונכסים).\nאנו מחפשים אנליסט/ית להובלת ניתוחי נתוני תפעול ושימוש במערך הכספומטים והעמדות הדיגיטליות, פיתוח מודלים ואוטומציות, ותרגום הממצאים לתובנות עסקיות לשיפור ביצועי המערך וחוויית השירות.\nתחומי אחריות\nניתוח נתונים והפקת דוחות: עבודה עם מערכי נתונים גדולים ומורכבים (פנימיים וחיצוניים), הפקה, טיוב וניתוח של דוחות שוטפים ותקופתיים לצורך מדידה, ניבוי ושיפור ביצועים עסקיים.\nפיתוח מודלים ואוטומציות: בניית מודלים אנליטיים, סטטיסטיים/אלגוריתמיים, והקמת תהליכי אוטומציה לצורך חיסכון בעבודה ידנית וייעול תהליכים.\nניהול ו"
-          },
-          {
-            "company": "Lemonade",
-            "title": "Senior AI Engineer",
-            "url": "https://jobs.ashbyhq.com/Lemonade/07b42610-02a9-4a7d-aaa1-bda10639dc12",
-            "location": "TLV",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "We're looking for a Senior AI Engineer to help turn messy, expert-heavy business processes into LLM systems that hold up against human-level accuracy. You'll join our GenAI team and own AI automations from first experiment to production, turning documents, scans, photos, and conversations into reliable decisions across every line of the business.\n\nMost AI demos work 80% of the time. Closing the gap is a different job, and it's this one.\n\nWe believe three things matter for every role at Lemonade: drive to push through challenges, efficiency that keeps standards high while moving fast, and adapt"
-          },
-          {
-            "company": "Mentee Robotics",
-            "title": "Interconnect, Harness & Test Jig Engineer",
-            "url": "https://www.comeet.com/jobs/mentee_robotics/6A.002/interconnect-harness--test-jig-engineer/1B.478",
-            "location": "Herzliya, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Description:\nMentee Robotics, now part of Mobileye, brings world-class robotics expertise, together with Mobileye's decades of leadership in computer vision, machine learning, and autonomous driving technologies. Building on that foundation, Mentee by Mobileye is creating the \"MenteeBot\", the AI-first humanoid robot that combines perception, reasoning, learning, and advanced dexterous manipulation, designed to work alongside people in their everyday lives, at the workplace and in the home.\nAt Mobileye, our technologies power more than 230 million vehicles worldwide and have helped shape the fu"
-          },
-          {
-            "company": "Pagaya",
-            "title": "Senior Data Scientist",
-            "url": "https://job-boards.greenhouse.io/pagayais/jobs/8231430003",
-            "location": "Tel Aviv, Israel",
-            "experience": "6+ שנות ניסיון",
-            "text_snippet": "About Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver seamless user experiences and greater access to the mainstream economy. Pagaya has offices in New"
-          },
-          {
-            "company": "Coralogix",
-            "title": "Senior DevSecOps Engineer Ramat Gan, Israel",
-            "url": "https://coralogix.com/careers/co/ramat-gan-israel/B0.759/devsecops-engineer/all/",
-            "location": "Ramat Gan, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description\nCoralogix is a modern, full-stack observability platform transforming how businesses process and understand their data. Our unique architecture powers in-stream analytics without reliance on expensive indexing or hot storage. We specialize in comprehensive monitoring of logs, metrics, trace and security events with features such as APM, RUM, SIEM, Kubernetes monitoring and more, all enhancing operational efficiency and reducing observability spend by up to 70%.\nAs a Senior DevSecOps Engineer within the Platform group, you will partner closely with R&D and Platform teams to secure t"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Senior Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Partner Manager, AI Ecosystems",
-            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Engineer, Detection and Response",
-            "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Principal Product Builder, Data",
-            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Data Scientist, Fraud ",
-            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "Axonius",
-            "title": "Product Security Architect- 9-month temp position",
-            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
-            "location": "United Kindom",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United Kindom"
-          },
-          {
-            "company": "Amazon",
-            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
-            "location": "Tel Aviv, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-          },
-          {
-            "company": "Buildots",
-            "title": "Schedule Integration Specialist Full-time London, UK Read more",
-            "url": "https://buildots.com/careers/E7.67A/",
-            "location": "London, GB",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: London, GB"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "Order Management Specialist - West Coast",
-            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
-            "location": "Portland",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Portland"
-          }
-        ],
-        "final_approved_count": 9
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "skipped_no_ai_key"
-    },
     {
       "timestamp": "2026-12-18T12:56:25.497975+00:00",
       "status": "completed",
@@ -3046,6 +2558,556 @@
           }
         ],
         "final_approved_count": 1
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "skipped_no_ai_key"
+    },
+    {
+      "timestamp": "2026-12-22T18:21:01.143897+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 354,
+        "successful_scrapes": 292,
+        "failed_scrapes": 62,
+        "scrape_methods": {
+          "ats_api": 139,
+          "html": 148,
+          "playwright": 5,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 13,
+          "SPA": 22,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 5,
+          "429": 7,
+          "Timeout": 4,
+          "Network exception: SSLError": 2,
+          "HTTP error 400": 1,
+          "HTTP error 491": 1,
+          "Job list could not be read": 1,
+          "HTTP error 202": 1
+        },
+        "broken_404": [],
+        "failed": [
+          {
+            "name": "Akamai Technologies",
+            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "AllCloud",
+            "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Amarel",
+            "url": "https://www.amarel.net/careers1/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Armis",
+            "url": "https://www.armis.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "arplus (Startup)",
+            "url": "https://www.arpalus.com/careers/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Ben-Gurion University of the Negev",
+            "url": "http://bgu.wanted.co.il/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Bluevoyant",
+            "url": "https://www.bluevoyant.com/company/careers",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Bringup",
+            "url": "https://bringup.io/come-work-with-us/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Comblack",
+            "url": "https://comblack.co.il/categories/mate/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "co-impact",
+            "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Datwise",
+            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Capow",
+            "url": "https://capow.energy/careers/",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Dentsu",
+            "url": "https://www.linkedin.com/company/dentsuil/about/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Depoint",
+            "url": "https://www.linkedin.com/company/depoint/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "DRS Rada",
+            "url": "https://www.drsrada.com/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Dialog",
+            "url": "https://www.dialog.co.il/high-tech/jobs/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "eBay Israel",
+            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Altshuler Shaham",
+            "url": "https://www.as-invest.co.il/about/career/",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Engineering Software Lab (ESL)",
+            "url": "https://esl.co.il/careers/",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "GotFriends",
+            "url": "https://www.gotfriends.co.il/jobslobby/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Gavish",
+            "url": "https://gavish.com/careers/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Harel",
+            "url": "https://www.harel-group.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "IAI",
+            "url": "https://jobs.iai.co.il/jobs/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Horizon Technologies (EMET group)",
+            "url": "https://horizontech.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Jit",
+            "url": "https://www.jit.io/careers",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "jifiti",
+            "url": "https://www.jifiti.com/jobs/",
+            "reason": "Network exception: ReadTimeout"
+          },
+          {
+            "name": "Log-On Software",
+            "url": "https://b.log-on.com/%D7%97%D7%99%D7%A4%D7%95%D7%A9-%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%94%D7%99%D7%99%D7%98%D7%A7/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Malam Team",
+            "url": "https://www.malamteam.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Maof Group (cps הייטק)",
+            "url": "https://www.maof-hr.co.il/career/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "MatchPointIT",
+            "url": "https://matchpointit.com/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "MEMO Global",
+            "url": "https://www.memoglobal.com/jobs/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Mertens (Malamteam)",
+            "url": "https://mertens.malam.com/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%91%d7%9e%d7%a8%d7%98%d7%a0%d7%a1-%d7%a8%d7%92%d7%99%d7%9c/?jid=35164",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Meta",
+            "url": "https://www.metacareers.com/",
+            "reason": "HTTP error 400"
+          },
+          {
+            "name": "Mgroup",
+            "url": "https://mgroup.co.il/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "OMC cloud",
+            "url": "https://omc.cloud/career/he",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "One technologies",
+            "url": "https://one1.global/careers/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "opisoft",
+            "url": "https://opisoft.com/job/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "ORS",
+            "url": "https://www.ors.co.il/search/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Broadcom Israel",
+            "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Cadence Israel",
+            "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "FLEX",
+            "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Partner company",
+            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Peax software (EMET group)",
+            "url": "https://peax.co.il/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Pantera",
+            "url": "https://pantera.co.il/careers/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Rafael",
+            "url": "https://career.rafael.co.il/",
+            "reason": "HTTP error 491"
+          },
+          {
+            "name": "Rayzon group",
+            "url": "https://rayzone.com/about-us/career-main/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Recruitx",
+            "url": "https://www.recruitx.co.il/jobs",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Qualcomm Israel",
+            "url": "https://careers.qualcomm.com/careers",
+            "reason": "Job list could not be read"
+          },
+          {
+            "name": "Medtronic",
+            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "SB0",
+            "url": "https://sb0.tech/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "philips",
+            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Sheba hospital",
+            "url": "https://www.sheba.co.il/89400",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Sunbit",
+            "url": "https://sunbit.com/careers-il",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Sygnia",
+            "url": "https://www.sygnia.co/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Taldor Consultants",
+            "url": "https://www.taldor.co.il/careers",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "tech19",
+            "url": "https://www.linkedin.com/company/tech-19/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Walnut",
+            "url": "https://www.walnut.io/jobs/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "WSC Sports",
+            "url": "https://wsc-sports.com/careers/",
+            "reason": "Client-side rendered SPA (requires JS/browser)"
+          },
+          {
+            "name": "Zap group",
+            "url": "https://zapgroup.co.il/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "yael group",
+            "url": "https://yaelgroup.com/jobs/",
+            "reason": "HTTP error 202"
+          },
+          {
+            "name": "upwind",
+            "url": "https://www.upwind.io/careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "SodaStream",
+            "url": "https://www.pepsicojobs.com/main/jobs?keywords=sodastream",
+            "reason": "Network exception: ConnectTimeout"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 1428,
+        "unseen_candidates": 448,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 5,
+        "rejected_location_gate": 168,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "apollo",
+          "title": "Senior Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
+        },
+        {
+          "company": "apollo",
+          "title": "Partner Manager, AI Ecosystems",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
+        },
+        {
+          "company": "apollo",
+          "title": "Principal Product Builder, Data",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Data Scientist, Fraud ",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "matched_phrase": "15+ years of hands-on",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "SerDes IP's Applications Engineering, Architect Engineer",
+          "matched_phrase": "15+yrs of Industry",
+          "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "Applications Engineering, Principal Engineer",
+          "matched_phrase": "at least 15 years of experience",
+          "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
+        },
+        {
+          "company": "Salesforce",
+          "title": "Software Engineering Architect",
+          "matched_phrase": "12+ years of",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Optomechanics-Thermal Senior Staff Engineer",
+          "matched_phrase": "15+ years of",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bluevoyant",
+          "url": "https://www.bluevoyant.com/company/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Comblack",
+          "url": "https://comblack.co.il/categories/mate/",
+          "reason": "Error: Page.goto: net::ERR_ABORTED at https://comblack.co.il/categories/mate/\nCall log:\n  - navigating to \"https://comblack.co.il/categories/mate/\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "company": "co-impact",
+          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 0,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Marvell Israel",
+            "title": "Package Layout Senior Principal Engineer",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Package-Layout-Senior-Principal-Engineer_2605832",
+            "location": "IL - Yokneam, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The Marvell Advanced"
+          },
+          {
+            "company": "Cisco",
+            "title": "NPI Engineer- Cisco Silicon One",
+            "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/NPI-Engineer--Cisco-Silicon-One_2034561",
+            "location": "ISR-CAESAREA, Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "Meet The Team The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a distributed team of creative experts, bringing our unique backgrounds and bold ideas to push boundaries and help each other grow. Because full product development—from design to qualification to production—is within our team, we’re able to think differently, experiment more, and work quickly. Join us to pow"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Amazon",
+            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+            "location": "Tel Aviv, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+          },
+          {
+            "company": "apollo",
+            "title": "Senior Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Partner Manager, AI Ecosystems",
+            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Principal Product Builder, Data",
+            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Data Scientist, Fraud ",
+            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "Axonius",
+            "title": "Product Security Architect- 9-month temp position",
+            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
+            "location": "United Kindom",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United Kindom"
+          },
+          {
+            "company": "Buildots",
+            "title": "Schedule Integration Specialist Full-time London, UK Read more",
+            "url": "https://buildots.com/careers/E7.67A/",
+            "location": "London, GB",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: London, GB"
+          },
+          {
+            "company": "Cato Networks",
+            "title": "Order Management Specialist - West Coast",
+            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
+            "location": "Portland",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Portland"
+          },
+          {
+            "company": "Crusoe AI",
+            "title": "Staff Software Engineer, Developer Experience",
+            "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
+            "location": "Sunnyvale, United States",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Sunnyvale, United States"
+          }
+        ],
+        "final_approved_count": 2
       },
       "demoted_false_positives": [],
       "conclusions": "",

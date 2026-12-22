@@ -18,7 +18,8 @@
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-05T12:52:30.926212",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
-    "referral_type": "הגשה ישירה"
+    "referral_type": "הגשה ישירה",
+    "closed_at": "2026-12-22T17:01:39.505996+00:00"
   },
   {
     "company": "Earnix",
@@ -28,7 +29,8 @@
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-05T12:52:31.322124",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
-    "referral_type": "הגשה ישירה"
+    "referral_type": "הגשה ישירה",
+    "closed_at": "2026-12-22T17:01:39.747019+00:00"
   },
   {
     "company": "AllJobs",
@@ -141,7 +143,8 @@
     "location": "Tel-Aviv, IL",
     "url": "https://monday.com/careers/077675a8-bfb6-47f4-a466-347561c26258",
     "experience": "AI Engineer (TypeScript and Python)",
-    "discovered_at": "2026-11-07T15:04:55.903642"
+    "discovered_at": "2026-11-07T15:04:55.903642",
+    "closed_at": "2026-12-22T17:01:41.194737+00:00"
   },
   {
     "company": "Aman Group",
@@ -236,7 +239,8 @@
     "location": "Ramat Gan",
     "url": "https://earnix.com/career/e5.470/full-stack-developer-maternity-leave-replacement-8-months/",
     "experience": "1-2 years of hands-on software development experience",
-    "discovered_at": "2026-11-07T15:05:27.589504"
+    "discovered_at": "2026-11-07T15:05:27.589504",
+    "closed_at": "2026-12-22T17:01:41.194737+00:00"
   },
   {
     "company": "Earnix",
@@ -246,7 +250,8 @@
     "location": "Ramat Gan",
     "url": "https://earnix.com/career/b7.372/junior-automation-and-frontend-developer-maternity-leave-replacement-6-months/",
     "experience": "1+ years of proven experience",
-    "discovered_at": "2026-11-07T15:05:27.589509"
+    "discovered_at": "2026-11-07T15:05:27.589509",
+    "closed_at": "2026-12-22T17:01:41.194737+00:00"
   },
   {
     "company": "Comblack",
@@ -1878,8 +1883,7 @@
     "discovered_at": "2026-12-08T18:28:55.806123+00:00",
     "skills": [],
     "min_yoe": null,
-    "seniority": "student",
-    "closed_at": "2026-12-17T08:33:27.142872+00:00"
+    "seniority": "student"
   },
   {
     "company": "Mobileye",
@@ -2279,7 +2283,8 @@
     "min_yoe": null,
     "seniority": null,
     "skills": [],
-    "discovered_at": "2026-12-12T22:55:53.828066+00:00"
+    "discovered_at": "2026-12-12T22:55:53.828066+00:00",
+    "closed_at": "2026-12-22T17:01:54.892558+00:00"
   },
   {
     "company": "Aman Group",
@@ -2309,7 +2314,8 @@
     "skills": [
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:55:53.828066+00:00"
+    "discovered_at": "2026-12-12T22:55:53.828066+00:00",
+    "closed_at": "2026-12-22T17:01:54.892558+00:00"
   },
   {
     "company": "AppsFlyer",
@@ -6817,7 +6823,8 @@
       "Kubernetes",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:00.469481+00:00"
+    "discovered_at": "2026-12-12T22:56:00.469481+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Cadence Israel",
@@ -7557,7 +7564,8 @@
       "Snowflake",
       "Linux"
     ],
-    "discovered_at": "2026-12-12T22:56:01.555550+00:00"
+    "discovered_at": "2026-12-12T22:56:01.555550+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Gong",
@@ -7965,7 +7973,8 @@
       "Kubernetes",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:02.584960+00:00"
+    "discovered_at": "2026-12-12T22:56:02.584960+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Island",
@@ -8424,7 +8433,8 @@
     "min_yoe": 7,
     "seniority": "lead",
     "skills": [],
-    "discovered_at": "2026-12-12T22:56:04.016092+00:00"
+    "discovered_at": "2026-12-12T22:56:04.016092+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Lumenis",
@@ -8921,7 +8931,8 @@
       "Python",
       "SQL"
     ],
-    "discovered_at": "2026-12-12T22:56:04.770790+00:00"
+    "discovered_at": "2026-12-12T22:56:04.770790+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Logica-it",
@@ -8937,7 +8948,8 @@
       "SQL",
       "Selenium"
     ],
-    "discovered_at": "2026-12-12T22:56:04.770790+00:00"
+    "discovered_at": "2026-12-12T22:56:04.770790+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Logica-it",
@@ -8989,7 +9001,8 @@
       "LLM",
       "Git"
     ],
-    "discovered_at": "2026-12-12T22:56:04.778043+00:00"
+    "discovered_at": "2026-12-12T22:56:04.778043+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Logica-it",
@@ -9021,7 +9034,8 @@
     "min_yoe": null,
     "seniority": "lead",
     "skills": [],
-    "discovered_at": "2026-12-12T22:56:04.909099+00:00"
+    "discovered_at": "2026-12-12T22:56:04.909099+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Logica-it",
@@ -9439,7 +9453,7 @@
       "LLM",
       "Computer Vision"
     ],
-    "discovered_at": "2026-12-12T22:56:05.662132+00:00"
+    "discovered_at": "2026-12-22T17:05:59.450292+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9459,7 +9473,7 @@
       "LLM",
       "Computer Vision"
     ],
-    "discovered_at": "2026-12-12T22:56:05.666159+00:00"
+    "discovered_at": "2026-12-22T17:05:59.456061+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9486,7 +9500,7 @@
       "Machine Learning",
       "Computer Vision"
     ],
-    "discovered_at": "2026-12-12T22:56:05.668149+00:00"
+    "discovered_at": "2026-12-22T17:05:59.458214+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9504,7 +9518,7 @@
       "Linux",
       "Embedded"
     ],
-    "discovered_at": "2026-12-12T22:56:05.671147+00:00"
+    "discovered_at": "2026-12-22T17:05:59.460365+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9521,7 +9535,7 @@
       "Computer Vision",
       "Embedded"
     ],
-    "discovered_at": "2026-12-12T22:56:05.674681+00:00"
+    "discovered_at": "2026-12-22T17:05:59.464755+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9564,7 +9578,7 @@
       "Machine Learning",
       "Computer Vision"
     ],
-    "discovered_at": "2026-12-12T22:56:05.855699+00:00"
+    "discovered_at": "2026-12-22T17:05:59.470664+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9584,7 +9598,7 @@
       "Computer Vision",
       "Embedded"
     ],
-    "discovered_at": "2026-12-12T22:56:05.860205+00:00"
+    "discovered_at": "2026-12-22T17:05:59.589211+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9605,7 +9619,7 @@
       "Linux",
       "Embedded"
     ],
-    "discovered_at": "2026-12-12T22:56:05.862167+00:00"
+    "discovered_at": "2026-12-22T17:05:59.591357+00:00"
   },
   {
     "company": "Mentee Robotics",
@@ -9625,7 +9639,7 @@
       "Linux",
       "Embedded"
     ],
-    "discovered_at": "2026-12-12T22:56:05.864201+00:00"
+    "discovered_at": "2026-12-22T17:05:59.595927+00:00"
   },
   {
     "company": "Next Insurance",
@@ -11081,7 +11095,8 @@
       "Snowflake",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:09.072517+00:00"
+    "discovered_at": "2026-12-12T22:56:09.072517+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Pentera",
@@ -13747,7 +13762,8 @@
       "Computer Vision",
       "Linux"
     ],
-    "discovered_at": "2026-12-12T22:56:14.466236+00:00"
+    "discovered_at": "2026-12-12T22:56:14.466236+00:00",
+    "closed_at": "2026-12-22T17:02:07.603764+00:00"
   },
   {
     "company": "Applied Materials",
@@ -19078,7 +19094,8 @@
       "Kafka",
       "Machine Learning"
     ],
-    "discovered_at": "2026-12-12T22:56:26.488622+00:00"
+    "discovered_at": "2026-12-12T22:56:26.488622+00:00",
+    "closed_at": "2026-12-22T17:02:13.796970+00:00"
   },
   {
     "company": "RealSense",
@@ -20326,7 +20343,8 @@
     "min_yoe": null,
     "seniority": null,
     "skills": [],
-    "discovered_at": "2026-12-15T01:55:06.023703+00:00"
+    "discovered_at": "2026-12-15T01:55:06.023703+00:00",
+    "closed_at": "2026-12-22T17:02:16.365251+00:00"
   },
   {
     "company": "Zenity",
@@ -20623,7 +20641,8 @@
       "Linux",
       "Git"
     ],
-    "discovered_at": "2026-12-16T02:32:50.150359+00:00"
+    "discovered_at": "2026-12-16T02:32:50.150359+00:00",
+    "closed_at": "2026-12-22T17:02:19.351258+00:00"
   },
   {
     "company": "Logica-it",
@@ -21349,7 +21368,8 @@
       "SQL",
       "Git"
     ],
-    "discovered_at": "2026-12-17T13:18:24.499426+00:00"
+    "discovered_at": "2026-12-17T13:18:24.499426+00:00",
+    "closed_at": "2026-12-22T17:02:20.153031+00:00"
   },
   {
     "company": "Logica-it",
@@ -21580,7 +21600,7 @@
       "Machine Learning",
       "Computer Vision"
     ],
-    "discovered_at": "2026-12-17T19:10:33.876393+00:00"
+    "discovered_at": "2026-12-22T17:05:59.469546+00:00"
   },
   {
     "company": "Pagaya",
@@ -21753,5 +21773,3685 @@
       "LLM"
     ],
     "discovered_at": "2026-12-22T08:30:57.957189+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "Developer Relations (DevRel) Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.abra-it.com/en/career/bi-data/developer-relations-devrel-specialist/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-22T17:05:53.848611+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "Wireless Communications Integration Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.abra-it.com/en/career/rd/wireless-communications-integration-engineer/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:53.851852+00:00"
+  },
+  {
+    "company": "Aman Group",
+    "title": "דרוש/ה מפתח/ת Siebel CRM",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-siebel-crm/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:53.853369+00:00"
+  },
+  {
+    "company": "Axonius",
+    "title": "Senior FinOps Engineer ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8239838003",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.041020+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Pre-Silicon Verification Engineer, Nitro Annapurna ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10634204/pre-silicon-verification-engineer-nitro-annapurna",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.045875+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Embedded Software Engineer, SRD Annapurna Labs",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "AWS",
+      "Elasticsearch",
+      "Machine Learning",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.051087+00:00"
+  },
+  {
+    "company": "Classiq.io",
+    "title": "Data Engineer – Scientific & Business Data",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/classiq/F7.008/dataengineerscientificbusinessdata/49.674",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Terraform",
+      "Spark"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.276983+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Forward Deployed Engineer (FDE)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/forward-deployed-engineer-fde/B5.778",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.395136+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Network Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/network-engineer/22.774",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.514313+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Senior Forward Deployed Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/senior-forward-deployed-engineer/B5.77A",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Machine Learning",
+      "NLP"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.521380+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Senior Network Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/senior-network-specialist/22.775",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.524699+00:00"
+  },
+  {
+    "company": "commit",
+    "title": "Senior System Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Petah Tikva, Israel",
+    "url": "https://www.comeet.com/jobs/comm-it/76.008/senior-system-analyst/0B.373",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "Machine Learning",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.528600+00:00"
+  },
+  {
+    "company": "Cyera",
+    "title": "Security Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/cyera/17.008/security-researcher/CD.766",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.665983+00:00"
+  },
+  {
+    "company": "Earnix",
+    "title": "Senior Performance Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/earnix/93.00B/senior-performance-engineer/71.77E",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Excel"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.669753+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer - Airborne EW",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21294",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "LLM",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.762849+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Backend Team Leader- OriginAI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan",
+    "url": "https://elbitsystemscareer.com/job/?jid=21332",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "NoSQL",
+      "Django",
+      "AWS",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Elasticsearch",
+      "LLM",
+      "NLP"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.764888+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Visual Intelligence Integration Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21254",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.769241+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Visual Intelligence Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21253",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.772266+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "R&D Student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "מודיעין",
+    "url": "https://elbitsystemscareer.com/job/?jid=21333",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.919611+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Software Student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Karmiel",
+    "url": "https://elbitsystemscareer.com/job/?jid=21344",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.923570+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Student Software Engineer - C2 Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21339",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Java",
+      "JavaScript",
+      "C++",
+      "C#",
+      "React",
+      "Angular",
+      "Docker"
+    ],
+    "discovered_at": "2026-12-22T17:05:54.928922+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electro-Optical Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20978",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.936062+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20783",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.943652+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "NPI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Karmiel",
+    "url": "https://elbitsystemscareer.com/job/?jid=20834",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:54.948728+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electro-Optical Systems Engineering – Student position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21156",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.085780+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Chief Systems Engineer . System Architec",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21147",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.093991+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Integration Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21077",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.096288+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Integration Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21088",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.100323+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior CMS Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21271",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.106921+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=21216",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.113989+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=21208",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.232733+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19548",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.240320+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Center, Israel",
+    "url": "https://elbitsystemscareer.com/job/?jid=20835",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.243565+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "סטודנט.ית מיישם.ת הגנת הסייבר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19023",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.252011+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Software Engineer Student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20996",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "C++",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.256179+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "DIRCM System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21320",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.375596+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20126",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.378281+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Radar Algorithm Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be'er Sheva",
+    "url": "https://elbitsystemscareer.com/job/?jid=21312",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.381209+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electro-Optics Development Manager - Aerial Imaging Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21279",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.389161+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Signal Processing & Estimation Algorithms Team Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21159",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.393494+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Production Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "North, Israel",
+    "url": "https://elbitsystemscareer.com/job/?jid=18487",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.522796+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "AI and Signal Processing Research- Student Position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=21104",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "Deep Learning"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.531858+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Hasharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21231",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.536749+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21097",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.654956+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "מהנדס.ת ולידציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yavne",
+    "url": "https://elbitsystemscareer.com/job/?jid=20867",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "C#",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.654956+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "מהנדס.ת פיתוח חומרה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=20751",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.659482+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electronics Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21274",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.769708+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "FPGA engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20199",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.774736+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Experienced Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21091",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.777020+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior System Engineer (Optical Communications)- Relocation",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Relocation, Israel",
+    "url": "https://elbitsystemscareer.com/job/?jid=19290",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.780153+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Control & Navigation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21269",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Angular",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.787128+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "מהנדס.ת מערכת תוכנה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21184",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.904596+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Flight Control Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20232",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "C++"
+    ],
+    "discovered_at": "2026-12-22T17:05:55.905203+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer - Naval Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20636",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.915673+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "EMI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20734",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.918663+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20733",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:55.921725+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Integration Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20168",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.036976+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=21190",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.046787+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Student Naval Operational Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21275",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.054522+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21273",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.057807+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Systems Engineering Student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20743",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "student",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.060925+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior Data Scientist- Audio And Speech (Multimodal AI)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=20555",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.062443+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "FPGA Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "South, Israel",
+    "url": "https://elbitsystemscareer.com/job/?jid=21260",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.155025+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Analysis Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramla",
+    "url": "https://elbitsystemscareer.com/job/?jid=20776",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.157766+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer for Cyber Defense",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21229",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.161291+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "מהנדס.ת תוכנה Real Time Embedded מנוסה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Jerusalem",
+    "url": "https://elbitsystemscareer.com/job/?jid=19703",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.164763+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21035",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.165360+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electro-Optics Development Manager",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=19325",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.168909+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Production Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=20201",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.244299+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=19458",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.247824+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "FPGA Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=21014",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.248384+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=20338",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.248384+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=19550",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.248384+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Hasharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20862",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.254527+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Control and Algorithmics Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=19915",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.332382+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "FPGA Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=20034",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.332914+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Control and Servo Student Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=19721",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.335060+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Development Manager",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20166",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.337196+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Embedded Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21262",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Git",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.337801+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "RF Production Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19602",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.424822+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Development Production Planning Coordinator for a temporary position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21256",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.429223+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior Radar system engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20579",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.434426+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Guidance Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20247",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.436101+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Computer Vision Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21247",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "TensorFlow",
+      "Computer Vision",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.439743+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Analog Hardware Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21245",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.535389+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Network Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=21240",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Go",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.537565+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Internship Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://elbitsystemscareer.com/job/?jid=21202",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.542019+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20947",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.544130+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=19684",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.546267+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20974",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.665120+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Ground Hardware Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21030",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.669113+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Test Systems Development Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=19867",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.670234+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Control and Navigation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19545",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.674540+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Junior Control & Navigation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20267",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "junior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.677839+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Test Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Airport City",
+    "url": "https://elbitsystemscareer.com/job/?jid=19997",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.800187+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electronics Development Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Airport City",
+    "url": "https://elbitsystemscareer.com/job/?jid=19656",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.803222+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware and Software System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20029",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.805933+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=20651",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.808666+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Navigation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20729",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "C++",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.919579+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior Computer Vision & Spatial AI Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=21204",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.925384+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Reinforcement Learning Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=21089",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.928004+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Satellite Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20127",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.933238+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20165",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:56.936529+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electro-Optics Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20723",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.939757+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20915",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "senior",
+    "skills": [
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:56.940337+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Computer Vision Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokneam",
+    "url": "https://elbitsystemscareer.com/job/?jid=21185",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.040587+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineering Student – Algorithms Team",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20928",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.044222+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rosh HaAyin",
+    "url": "https://elbitsystemscareer.com/job/?jid=20576",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.050525+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Algorithms Student in the fields of Comp",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21093",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.053979+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Space Cameras Development Manager",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=20033",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.157943+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "DIRCM System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=19390",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.162898+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "IT and Security Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Hasharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21186",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Docker",
+      "LLM",
+      "Linux",
+      "Git"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.164883+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Lead System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=19608",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.165304+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Senior Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Modi'in",
+    "url": "https://elbitsystemscareer.com/job/?jid=20976",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.277647+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Integration and Testing Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://elbitsystemscareer.com/job/?jid=19357",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.280217+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Radar System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21009",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.281899+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "מהנדס.ת חומרה לצבדים",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Karmiel",
+    "url": "https://elbitsystemscareer.com/job/?jid=20515",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.282482+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Board Design Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Karmiel",
+    "url": "https://elbitsystemscareer.com/job/?jid=20612",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.376884+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Software Engineering student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20527",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "student",
+    "skills": [
+      "C++",
+      "C#",
+      "Linux",
+      "Git"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.376884+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Experienced System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Modiin",
+    "url": "https://elbitsystemscareer.com/job/?jid=20477",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.382600+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Experienced System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Modiin",
+    "url": "https://elbitsystemscareer.com/job/?jid=20476",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.387398+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Software Embedded Manager",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20011",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "C++",
+      "Deep Learning",
+      "LLM",
+      "Computer Vision",
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.491616+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Flight Software and Embedded Systems Lea",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21142",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "C++",
+      "Linux",
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.575395+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Naval ESM System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=19614",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.581415+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Electronics Avionics and Embedded Hardw",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21144",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.583487+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Development Project Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20643",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Excel"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.585667+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "AI & Software Engineer - AI Data Platforms",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21166",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "LLM",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.590225+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Integration and Testing Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21163",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C#",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.679970+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19363",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.684599+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "RT Embedded Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot",
+    "url": "https://elbitsystemscareer.com/job/?jid=19541",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "C++",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.686124+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21117",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.802081+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Software Engineer Robotics And Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rosh HaAyin",
+    "url": "https://elbitsystemscareer.com/job/?jid=19882",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Docker",
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.804335+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Student for the Control & Servo domain",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=21092",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.807707+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat HaSharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=19022",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.809850+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "system Engineer for Advanced System Development",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Hasharon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20771",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.812001+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "רמלה",
+    "url": "https://elbitsystemscareer.com/job/?jid=20777",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.930814+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "AI and Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://elbitsystemscareer.com/job/?jid=20240",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Azure",
+      "LLM",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.934112+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Hardware Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20493",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:57.935183+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Spark",
+      "Airflow",
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.938484+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "AI Data Engineer Data Science Tel Aviv Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.fetcherr.io/careers/position-16_773",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Spark",
+      "Airflow",
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.941294+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "Senior Software AI Engineer AI Tel Aviv Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.fetcherr.io/careers/position-69_670-9d_50a",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Azure",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:57.946032+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "Software Developer Intern",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168553579",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "C++",
+      "C#"
+    ],
+    "discovered_at": "2026-12-22T17:05:58.110078+00:00"
+  },
+  {
+    "company": "Gong",
+    "title": "Senior AI Backend Engineer ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/gongio/jobs/4668007006",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-22T17:05:58.116973+00:00"
+  },
+  {
+    "company": "Kaltura",
+    "title": "AI Professional Services Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Bnei Brak, Israel",
+    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/ai-professional-services-engineer/96.37A",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Node.js",
+      "LLM",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:58.406191+00:00"
+  },
+  {
+    "company": "Kaltura",
+    "title": "Backend Team Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Bnei Brak, Israel",
+    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/backend-team-lead/D7.37E",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "C++",
+      "PHP",
+      "SQL",
+      "NoSQL",
+      "React",
+      "AWS",
+      "Redis"
+    ],
+    "discovered_at": "2026-12-22T17:05:58.410576+00:00"
+  },
+  {
+    "company": "Kaltura",
+    "title": "Video Editor & AI Video Creator",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Bnei Brak, Israel",
+    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/video-editor--ai-video-creator/C4.57C",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:58.559251+00:00"
+  },
+  {
+    "company": "Lumenis",
+    "title": "Product Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokne'am Illit, Israel",
+    "url": "https://www.comeet.com/jobs/lumenis/A1.00C/product-engineer/A5.776",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:59.123171+00:00"
+  },
+  {
+    "company": "Lumenis",
+    "title": "Quality Data & Trend Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Yokne'am Illit, Israel",
+    "url": "https://www.comeet.com/jobs/lumenis/A1.00C/quality-data--trend-analyst/E5.77F",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Tableau",
+      "Excel"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.126305+00:00"
+  },
+  {
+    "company": "Lendbuzz",
+    "title": "SecOps Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://jobs.lever.co/lendbuzz/4fee3813-cfe2-4eda-8c09-84ac47998198",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "AWS",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.128968+00:00"
+  },
+  {
+    "company": "Ironsource (Unity)",
+    "title": "Senior Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-Tel Aviv, Israel",
+    "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Tel-Aviv-Israel/Senior-Software-Engineer_JOBREQ-2616836",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "Scala",
+      "SQL",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Kafka",
+      "Spark",
+      "Airflow",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.139159+00:00"
+  },
+  {
+    "company": "Melio",
+    "title": "IT Specialist  ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "IL: Tel Aviv (HaArba'a St 28)",
+    "url": "https://jobs.ashbyhq.com/Melio-payments/cc552433-47af-4e6c-a1ac-2567e99ba53e",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "AWS",
+      "GCP"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.141498+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22351/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      "Docker",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.234974+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת תוכנה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "מודיעין עילית, Israel",
+    "url": "https://logica-it.com/jobs/22350/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "C#",
+      "SQL",
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.235567+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת Senior Backend ו-AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "פתח תקווה, Israel",
+    "url": "https://logica-it.com/jobs/22348/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "NoSQL",
+      "React",
+      "Angular"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.237676+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת COBOL",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "רמת גן, Israel",
+    "url": "https://logica-it.com/jobs/22148309/",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.239895+00:00"
+  },
+  {
+    "company": "Mentee Robotics",
+    "title": "System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Israel",
+    "url": "https://www.comeet.com/jobs/mentee_robotics/6A.002/system-engineer/42.77C",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.601652+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת מערכות פנים ארגוניות",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43869",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.603805+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת Full Stack מנוסה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים והסביבה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43465",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "JavaScript",
+      "C++",
+      "C#"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.605966+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת תוכנה למשרד ממשלתי",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השפלה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43581",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      ".NET",
+      "SQL",
+      "React",
+      "Angular",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.606606+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "ארכיטקט/ית AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43725",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.709025+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת הדרכה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43636",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:05:59.710036+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "דרוש/ה Cloud Security Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים",
+    "url": "https://www.ness-tech.co.il/careers/job/43806",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.710549+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/42260",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL",
+      "GCP",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.711680+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת אוטומציה בסייבר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "הרצליה",
+    "url": "https://www.ness-tech.co.il/careers/job/41065",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "C#"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.712695+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "Python Automation Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "הרצליה",
+    "url": "https://www.ness-tech.co.il/careers/job/41063",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      "Kafka",
+      "Spark",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.713689+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "Data Quality Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "רעננה",
+    "url": "https://www.ness-tech.co.il/careers/job/43523",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "GCP",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.797306+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מוביל/ה מוצר ופתרונות AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השפלה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43689",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.799982+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "AI Technology Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43358",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Azure",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.800623+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מנהל/ת פרויקטים ומנתח/ת מערכות AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "בני ברק",
+    "url": "https://www.ness-tech.co.il/careers/job/43865",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "lead",
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.800623+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "AI Agent Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השפלה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43582",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Azure",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.800623+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת FS מנוסה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ישראל",
+    "url": "https://www.ness-tech.co.il/careers/job/43485",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Java",
+      "React",
+      "Node.js",
+      "Docker"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.803696+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת Android & Flutter",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43848",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Android"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.804278+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת דיגיטל",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43341",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "C#",
+      "React",
+      "React Native",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.893306+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת Full Stack בטכנולוגיות AI וענן",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43830",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      ".NET",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.895106+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח אוטומציה רמה ג'",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43821",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Java",
+      "C#",
+      "Elasticsearch",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.895885+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח אוטומציה רמה ב'",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43820",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Java",
+      "C#",
+      "Elasticsearch",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.897148+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "Data Engineer Team Leader",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43461",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "GCP",
+      "Snowflake",
+      "Git"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.898774+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת אוטומציה למערכות מולטידיסציפלינריות",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "הרצליה",
+    "url": "https://www.ness-tech.co.il/careers/job/42914",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "Linux",
+      "Git",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:05:59.900282+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת הדרכה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43220",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.185666+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מחפש/ת את דריסת הרגל הראשונה בעולם ההייטק? סטודנט/ית להנדסת חומרה?",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור הצפון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43378",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.187311+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת הדרכה ומדריך/ה מערכות מידע",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43574",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.188392+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "הרצליה",
+    "url": "https://www.ness-tech.co.il/careers/job/42831",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      "Kafka",
+      "Spark",
+      "Selenium"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.188964+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת אוטומציה JAVA",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השפלה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43614",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Java"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.188964+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת Full Stack בכיר/ה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השרון, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43787",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      ".NET",
+      "Angular",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.190482+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת Backend",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ראשון לציון",
+    "url": "https://www.ness-tech.co.il/careers/job/43785",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "Spring",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.192536+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת אוטומציה UiPath",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43722",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "C#",
+      "SQL",
+      "AWS",
+      "Azure"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.194813+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מפתח/ת תוכנה לפיתוח פתרונות AI ואפליקציות ארגוניות",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור השפלה, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43773",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Django",
+      "Spark"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.331080+00:00"
+  },
+  {
+    "company": "nilus",
+    "title": "Product Forward Deployed Engineer (FDE) Tel Aviv, Israel Full-Time →",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://nilus.bamboohr.com/careers/77",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "TypeScript",
+      "SQL",
+      "Node.js"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.334257+00:00"
+  },
+  {
+    "company": "Payoneer",
+    "title": "AI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "url": "https://www.payoneer.com/careers/position/8497705/?gh_jid=8497705",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "TypeScript",
+      "NoSQL",
+      "Node.js",
+      "AWS",
+      "Kubernetes",
+      "Kafka"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.444385+00:00"
+  },
+  {
+    "company": "Plus500",
+    "title": "Customer Onboarding Operator - Student Position",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.comeet.com/jobs/plus500/A1.00F/customer-onboarding-operator---student-position/92.77F",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.585236+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Senior User Experience Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Caesarea, Haifa, Israel",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-User-Experience-Engineer_R82832-1",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.591273+00:00"
+  },
+  {
+    "company": "Marvell Israel",
+    "title": "AI engineer intern",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "IL - Petah Tikva, Israel",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "Git"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.760188+00:00"
+  },
+  {
+    "company": "philips",
+    "title": "Experienced System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Haifa/Board-Design-Engineer_585359-1",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:00.764543+00:00"
+  },
+  {
+    "company": "Sweet Security",
+    "title": "Security Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel-Aviv, Israel",
+    "url": "https://job-boards.eu.greenhouse.io/sweetsecurity/jobs/5085378101",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "Go",
+      "Rust",
+      "Kubernetes",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.898409+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/data-engineer/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.900629+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "FinOps Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/finops-engineer/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "AWS",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.902837+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "מנתח/ת מערכות- אינטגרציה, API ו-AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%90%d7%99%d7%a0%d7%98%d7%92%d7%a8%d7%a6%d7%99%d7%94-api-%d7%95-ai/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "SQL",
+      "Azure",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:00.905010+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "מפתח/ת Android & Flutter",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-android-flutter/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Git",
+      "Android",
+      "Figma"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.043146+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "Infrastructure Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/infrastructure-engineer/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Java",
+      "Spring",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.045811+00:00"
+  },
+  {
+    "company": "Shavit Software",
+    "title": "Senior Backend Tech Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://shavit-soft.co.il/jobs/infrastructure-engineer-2/",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "lead",
+    "skills": [
+      "Java",
+      "Spring",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.047935+00:00"
+  },
+  {
+    "company": "Synopsys Israel",
+    "title": "Senior Technical Applications Engineer - Power and Signal Integrity",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ra’anana, Israel",
+    "url": "https://careers.synopsys.com/job/raanana/senior-technical-applications-engineer-power-and-signal-integrity/44408/101703888480",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Node.js"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.056104+00:00"
+  },
+  {
+    "company": "Synopsys Israel",
+    "title": "Staff Applications Engineer - Timing Signoff & Power Integrity",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ra’anana, Israel",
+    "url": "https://careers.synopsys.com/job/raanana/staff-applications-engineer-timing-signoff-and-power-integrity/44408/101703888496",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.065842+00:00"
+  },
+  {
+    "company": "Synopsys Israel",
+    "title": "Applications Engineering, Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://careers.synopsys.com/job/haifa/applications-engineering-engineer/44408/104760151424",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:01.072372+00:00"
+  },
+  {
+    "company": "Synopsys Israel",
+    "title": "Applications Engineering, Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ra’anana, Israel",
+    "url": "https://careers.synopsys.com/job/raanana/applications-engineering-engineer/44408/102771667712",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.078671+00:00"
+  },
+  {
+    "company": "TSG IT Advanced Systems",
+    "title": "R&D & Engineering #2142 מפתח/ת Java מרכז More Details",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אור יהודה",
+    "url": "https://www.tsg.tech/careers/java-2142/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Java"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.210701+00:00"
+  },
+  {
+    "company": "wolt",
+    "title": "Restaurant Development Manager - North",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://job-boards.greenhouse.io/wolt/jobs/8495124",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Excel"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.501705+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "Senior Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/senior-software-engineer/95/104919926032",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.671818+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "Image Processing Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/image-processing-software-engineer/95/104879369952",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.678779+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "Computing HW Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/computing-hw-engineer/95/104879368912",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.687024+00:00"
+  },
+  {
+    "company": "Cisco",
+    "title": "Software Engineering Technical Leader",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Software-Engineering-Technical-Leader_2035276",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "AWS",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.689210+00:00"
+  },
+  {
+    "company": "Cisco",
+    "title": "Analog Design Student - Israel - ETR",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Caesarea, Israel",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Analog-Design-Student---Israel---ETR_2035273",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:01.845894+00:00"
+  },
+  {
+    "company": "Nebius",
+    "title": "Security Analyst - Tier 1",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://careers.nebius.com/?gh_jid=5085810101",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.849936+00:00"
+  },
+  {
+    "company": "Nebius",
+    "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://careers.nebius.com/?gh_jid=4990886101",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Node.js",
+      "PyTorch",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:01.862841+00:00"
+  },
+  {
+    "company": "Materialspace",
+    "title": "Staff AI Engineer R&D Israel Senior View role",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.materialspace.io/careers/staff-ai-engineer",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.105790+00:00"
+  },
+  {
+    "company": "Team8",
+    "title": "Team8 Stealth Cyber Startup - Applied AI/ Research Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/team8/61.003/team8-stealth-cyber-startup---applied-ai-research-engineer/42.77F",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "LLM",
+      "NLP"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.106344+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "Experienced Electrical Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Kiryat-Gat",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Experienced-Electrical-Engineer_JR0290157",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:02.240886+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "Gas Engineer - Kiryat Gat",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR - Qiryat Gat, Israel",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:02.243408+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Software-Engineer--CORTEX---AI-SOC-Agents-_JR-025611",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "lead",
+    "skills": [
+      "Snowflake",
+      "Elasticsearch",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.420225+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Senior Staff Data Scientist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Petach Tikva",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Staff-Data-Scientist_JR-025719",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.428602+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior SW Engineer for Tools and AI Automation, Program Management",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Engineer--Tools--Automation-and-AI_JR2026683",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.577202+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Software Architect, GPU Networking",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Tel Aviv",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Software-Architect--GPU-Networking_JR2032349-1",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "lead",
+    "skills": [
+      "Kubernetes",
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.581712+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Firmware Engineer - NVLink Switch",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Tel Aviv",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Firmware-Engineer---NVLink-Switch_JR2016514",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.584953+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "AI Workload and Networking Research Architect",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/AI-Workload-and-Networking-Research-Architect_JR2018707",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.589425+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Software Engineer, Chip Design",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Engineer--Chip-Design_JR2025270",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.715588+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior AI Systems Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-AI-Systems-Engineer_JR2025271-1",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.717314+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Hardware Network Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Hardware-Network-Engineer_JR2024832-1",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.721288+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior Full Chip Layout Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Full-Chip-Layout-Engineer_JR2025790",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Linux"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.726131+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Senior DFT Verification Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Yokneam",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-DFT-Verification-Engineer_JR2025937",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [],
+    "discovered_at": "2026-12-22T17:06:02.727269+00:00"
+  },
+  {
+    "company": "Nvidia",
+    "title": "Software Engineer, NVLink",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel, Raanana",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Engineer--NVLink_JR2025935",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "Linux",
+      "Git",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.846223+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "מפתח תוכנה Real Time Embedded – יוסי",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/246722",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Linux",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.850770+00:00"
+  },
+  {
+    "company": "IBM",
+    "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be'Er Sheva",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "LLM"
+    ],
+    "discovered_at": "2026-12-22T17:06:02.935490+00:00"
   }
 ]

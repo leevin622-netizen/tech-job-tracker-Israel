@@ -1,6 +1,7 @@
-"""Crawl from this computer only the companies that failed in the last GitHub run, and publish the jobs.
+"""Crawl from this computer the companies that failed in the last GitHub run, and publish the jobs.
 
-Some career sites block GitHub's servers but answer a home connection. Run daily by Windows Task Scheduler.
+Some career sites block GitHub's servers but answer a home connection. GitHub also skips scheduled runs, sometimes
+for days: when its last run is over a day old, every company is crawled from here. Run daily by Windows Task Scheduler.
 """
 import json
 import os
@@ -8,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from datetime import datetime, timedelta, timezone
 
 if sys.stdout is None:  # started by pythonw, which has no console
     log_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "local_crawl.log")
@@ -80,9 +82,18 @@ def publish(crawled, tmp):
     raise RuntimeError("Could not publish the jobs")
 
 
+def select_companies(companies, last_run, now):
+    if now - datetime.fromisoformat(last_run["timestamp"]) > timedelta(days=1):
+        print("[!] No GitHub crawl in the last day: crawling every company from here.")
+        return companies
+    failed = {c["name"] for c in last_run["companies"]["failed"]}
+    return [c for c in companies if c["name"] in failed]
+
+
 def main():
-    failed = {c["name"] for c in load_data("audit_report.json")["last_run"]["companies"]["failed"]}
-    companies = [c for c in jc.load_json(jc.MASTER_FILE, []) if c["name"] in failed]
+    last_run = load_data("audit_report.json")["last_run"]
+    companies = select_companies(jc.load_json(jc.MASTER_FILE, []), last_run, datetime.now(timezone.utc))
+    names = {c["name"] for c in companies}
     if not companies:
         print("[*] No failed companies to crawl.")
         return
@@ -90,10 +101,10 @@ def main():
         for setting in ("MASTER_FILE", "SEEN_JOBS_FILE", "AUDIT_REPORT_FILE", "CHECKPOINT_FILE", "OUTPUT_EXCEL"):
             setattr(jc, setting, os.path.join(tmp, os.path.basename(getattr(jc, setting))))
         jc.save_json(jc.MASTER_FILE, companies)
-        jc.save_json(jc.SEEN_JOBS_FILE, [j for j in load_data("seen_jobs.json") if j["company"] in failed])
+        jc.save_json(jc.SEEN_JOBS_FILE, [j for j in load_data("seen_jobs.json") if j["company"] in names])
         jc.main()
         still_failed = jc.load_json(jc.AUDIT_REPORT_FILE, {})["last_run"]["companies"]["failed"]
-        print(f"[*] Crawled {len(companies) - len(still_failed)} of {len(companies)} companies that GitHub could not.")
+        print(f"[*] Crawled {len(companies) - len(still_failed)} of {len(companies)} companies.")
         print("[*] Still failing:", ", ".join(f"{c['name']} ({c['reason']})" for c in still_failed))
         publish(jc.load_json(jc.SEEN_JOBS_FILE, []), tmp)
 

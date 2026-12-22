@@ -20,11 +20,6 @@
     "category": "Core Tech / R&D"
   },
   {
-    "name": "Akamai",
-    "career_url": "https://jobs.akamai.com/",
-    "category": "Core Tech / R&D"
-  },
-  {
     "name": "Akamai Technologies",
     "career_url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
     "category": "Core Tech / R&D"
@@ -109,11 +104,6 @@
   {
     "name": "arplus (Startup)",
     "career_url": "https://www.arpalus.com/careers/",
-    "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Astrix Security",
-    "career_url": "https://astrix.security/careers/",
     "category": "Core Tech / R&D"
   },
   {
@@ -261,7 +251,8 @@
   {
     "name": "Check Point",
     "career_url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2"
   },
   {
     "name": "checkmarx",
@@ -431,7 +422,7 @@
   },
   {
     "name": "Elad Software Systems",
-    "career_url": "https://www.elad.co.il/careers/",
+    "career_url": "https://careers.eladsoft.com/",
     "category": "Core Tech / R&D"
   },
   {
@@ -499,7 +490,8 @@
   {
     "name": "Fiverr",
     "career_url": "https://www.fiverr.com/jobs/teams",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.com/jobs/fiverr/60.002"
   },
   {
     "name": "FLEX",
@@ -563,11 +555,6 @@
     "name": "GotFriends",
     "career_url": "https://www.gotfriends.co.il/jobslobby/",
     "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Granulate (Intel)",
-    "career_url": "https://granulate.io/careers/",
-    "category": "Performance AI"
   },
   {
     "name": "group 19",
@@ -741,7 +728,8 @@
   {
     "name": "Kaltura",
     "career_url": "https://corp.kaltura.com/company/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.com/jobs/kaltura/E2.00D"
   },
   {
     "name": "Kendago",
@@ -852,7 +840,7 @@
   },
   {
     "name": "Marketeam",
-    "career_url": "https://marketeam.io/careers/",
+    "career_url": "https://www.marketeam.ai/careers",
     "category": "Core Tech / R&D"
   },
   {
@@ -945,7 +933,8 @@
   {
     "name": "Morphisec",
     "career_url": "https://www.linkedin.com/company/morphisec/jobs/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.com/jobs/morphisec/65.00C"
   },
   {
     "name": "Moveo group",
@@ -986,7 +975,8 @@
   {
     "name": "Nayax",
     "career_url": "https://www.nayax.com/careers/",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.com/jobs/nayax/13.009"
   },
   {
     "name": "Ness",
@@ -1027,11 +1017,6 @@
     "name": "Nisha Group",
     "career_url": "https://www.nisha.co.il/job_cat/high-tech/",
     "category": "Core Tech / R&D"
-  },
-  {
-    "name": "Noname Security",
-    "career_url": "https://nonamesecurity.com/careers/",
-    "category": "Cybersecurity"
   },
   {
     "name": "Novu",
@@ -1133,7 +1118,8 @@
   {
     "name": "Papaya Global",
     "career_url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz",
-    "category": "Core Tech / R&D"
+    "category": "Core Tech / R&D",
+    "official_scrape_url": "https://www.comeet.com/jobs/papayaglobal/16.005"
   },
   {
     "name": "Partner company",
@@ -1216,7 +1202,8 @@
   {
     "name": "Qualcomm Israel",
     "career_url": "https://qualcomm.wd5.myworkdayjobs.com/External",
-    "category": "Semiconductors / Wireless"
+    "category": "Semiconductors / Wireless",
+    "official_scrape_url": "https://careers.qualcomm.com/careers"
   },
   {
     "name": "Qualitest",
@@ -1418,7 +1405,8 @@
   {
     "name": "Synopsys Israel",
     "career_url": "https://synopsys.wd1.myworkdayjobs.com/Synopsys_Careers",
-    "category": "EDA & Semiconductor IP"
+    "category": "EDA & Semiconductor IP",
+    "official_scrape_url": "https://careers.synopsys.com/search-jobs/Israel"
   },
   {
     "name": "Taboola",
@@ -1779,7 +1767,7 @@
   },
   {
     "name": "Materialspace",
-    "career_url": "https://materialspace.io/careers",
+    "career_url": "https://www.materialspace.io/careers",
     "category": "Core Tech / R&D"
   },
   {

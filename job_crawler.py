@@ -1083,7 +1083,90 @@ def try_ats_api_scrape(company_info, url):
         except (requests.RequestException, ValueError):
             pass
 
+    # 10. Career sites that load their whole list from one public JSON address
+    reader = SITE_JSON_READERS.get(host)
+    if reader:
+        try:
+            return True, [
+                _ats_candidate(company_info, title, job_url, loc, text)
+                for title, job_url, loc, text in reader()
+                if is_title_candidate(title, job_url)
+                and not (IS_ISRAEL_TARGET and FOREIGN_LOCATION_REGEX.search(loc) and not ISRAEL_LOCATION_REGEX.search(loc))
+            ]
+        except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as exc:
+            print(f"  [!] {name}: job list could not be read ({type(exc).__name__})")
+
     return False, []
+
+
+def _get_json(url, **params):
+    r = requests.get(url, params=params, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    return r.json()
+
+
+def _site_location(area, text):
+    """These sites list jobs in Israel and often name only a region; the city is in the description."""
+    area = (area or "").strip()
+    if FOREIGN_LOCATION_REGEX.search(area) and not ISRAEL_LOCATION_REGEX.search(area):
+        return area
+    city = extract_explicit_target_location(text)
+    return city if city != "Unspecified" else ", ".join(x for x in (area, "Israel") if x)
+
+
+def _read_elbit():
+    for j in _get_json("https://elbitsystemscareer.com/cron/jobs.json"):
+        text = "\n".join(_html_to_text(html.unescape(j.get(k) or "")) for k in ("description", "requirements"))
+        yield j["jobTitle"].strip(), f"https://elbitsystemscareer.com/job/?jid={j['jobId']}", _site_location(j.get("area"), text), text
+
+
+def _read_ness():
+    for j in _get_json("https://www.ness-tech.co.il/careers/api/Careers/GetAllItems")["allOrderDetailsList"]:
+        text = _html_to_text(j.get("posDescription"))
+        yield j["title"].strip(), f"https://www.ness-tech.co.il/careers/job/{j['index']}", _site_location(j.get("posLocation"), text), text
+
+
+def _read_haat():
+    api = "https://hub-backend.haat.delivery/api/v1/careers/public"
+    for department in _get_json(f"{api}/departments"):
+        if not department["numOfJobs"]:
+            continue
+        for j in _get_json(f"{api}/jobs/getByDepartment/{department['departmentID']}"):
+            if not j["isActive"]:
+                continue
+            text = "\n".join(j.get(k) or "" for k in ("jobDesc", "responsibilities", "requirements"))
+            # the site has no page per job; the fragment only keeps the addresses distinct
+            url = f"https://careers.haat.delivery/open-positions?departmetID={department['departmentID']}#job-{j['jobID']}"
+            yield j["jobName"].strip(), url, _site_location(j.get("location"), text), text
+
+
+def _read_qualcomm():
+    api, start = "https://careers.qualcomm.com/api/pcsx", 0
+    while True:
+        time.sleep(1.5)  # answers 429 to faster callers
+        data = _get_json(f"{api}/search", domain="qualcomm.com", location="Israel", start=start)["data"]
+        for j in data["positions"]:
+            loc = "; ".join(j["locations"])
+            url = f"https://careers.qualcomm.com{j['positionUrl']}"
+            if not ISRAEL_LOCATION_REGEX.search(loc) or not is_title_candidate(j["name"], url):
+                continue
+            time.sleep(1.5)
+            try:
+                detail = _get_json(f"{api}/position_details", position_id=j["id"], domain="qualcomm.com", hl="en")["data"]
+            except (requests.RequestException, ValueError):
+                detail = {}  # the job is listed; its page is read in the details stage
+            yield j["name"].strip(), url, loc, _html_to_text(detail.get("jobDescription"))
+        start += len(data["positions"])
+        if not data["positions"] or start >= data["count"]:
+            return
+
+
+SITE_JSON_READERS = {
+    "elbitsystemscareer.com": _read_elbit,
+    "www.ness-tech.co.il": _read_ness,
+    "careers.haat.delivery": _read_haat,
+    "careers.qualcomm.com": _read_qualcomm,
+}
 
 
 def _html_to_text(markup):
@@ -1231,6 +1314,9 @@ def extract_candidates_from_soup(soup, base_url, company_info):
             continue
 
         title = raw_title
+        heading_in_link = a.find(["h2", "h3", "h4"])
+        if heading_in_link and re.search(r"\b(?:Category|Posted|Job ID):", raw_title):
+            title = heading_in_link.get_text(separator=" ", strip=True)
         parent_context = a.parent.get_text(separator=" ", strip=True) if a.parent else ""
         page_location = "Unspecified"
 
@@ -1327,6 +1413,8 @@ def scrape_single_company(company_info):
     ats_handled, ats_candidates = try_ats_api_scrape(company_info, url)
     if ats_handled:
         return name, True, ats_candidates, "ATS API scrape successful", company_info, "ats_api"
+    if urlparse(url).netloc in SITE_JSON_READERS:
+        return name, False, [], "Job list could not be read", company_info, "unknown"  # the page itself holds no jobs
 
     try:
         resp = requests.get(url, headers=HEADERS, timeout=8)
@@ -1769,7 +1857,8 @@ def batch_verify_jobs_with_ai(jobs_batch):
 NON_SOFTWARE_TITLE_REGEX = re.compile(
     r"\b(?:mechanical|mechatronics?|hydraulic|civil|chemical|process engineer|manufacturing|maintenance|industrial|actuarial|tax|legal|"
     r"accountant|accounting|bookkeep\w*|payroll|economist|treasury|kyc|fraud analyst|credit|buyer|purchasing|planner|warehouse|technician|"
-    r"customer experience|account manager|project manager|product manager|product specialist|office)\b|"
+    r"customer experience|aerodynamics?|aeromechanics|structural|physicist|physics|materials|ndi|environmental|flight test|"
+    r"power supply|electrical design|(?<!software )quality engineer|account manager|project manager|product manager|product specialist|office)\b|"
     r"בניין|אזרחי|תהליך|אחזקה|מכונות|מכאני|טכנאי|כלכלן|חשב|שיווק|רכש|ייצור",
     re.IGNORECASE,
 )
@@ -1907,6 +1996,8 @@ def is_job_closed(url):
 def update_known_jobs(seen_jobs, candidates):
     """Set closed_at on postings that disappeared; reopen and complete the ones still listed."""
     listed = {compute_job_hash(c["company"], c["title"], c["url"]): c for c in candidates}
+    # these sites answer 200 for a removed job too, but their list is complete: not listed means closed
+    fully_listed = {urlparse(c["url"]).netloc for c in candidates} & set(SITE_JSON_READERS)
     to_check = []
     for job in seen_jobs:
         candidate = listed.get(compute_job_hash(job["company"], job["title"], job["url"]))
@@ -1919,7 +2010,10 @@ def update_known_jobs(seen_jobs, candidates):
                     job["min_yoe"] = extract_min_years(text)
                 job["seniority"] = job.get("seniority") or classify_seniority(job["title"], job["min_yoe"])
         elif not job.get("closed_at"):
-            to_check.append(job)
+            if urlparse(job["url"]).netloc in fully_listed:
+                job["closed_at"] = datetime.now(timezone.utc).isoformat()
+            else:
+                to_check.append(job)
     with ThreadPoolExecutor(max_workers=12) as executor:
         for job, closed in zip(to_check, executor.map(lambda j: is_job_closed(j["url"]), to_check)):
             if closed:

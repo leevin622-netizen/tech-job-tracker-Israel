@@ -104,6 +104,31 @@ job = lambda company, title, **extra: {"company": company, "title": title, "url"
 latest = [job("a", "t1"), job("b", "t2")]
 crawled = [job("a", "t1", closed_at="2026-01-01"), job("a", "t2"), job("a", "t3")]
 assert local_crawl.merge(latest, crawled) == [crawled[0], latest[1], crawled[2]]
+
+last_run = {"timestamp": "2026-01-01T00:00:00+00:00", "companies": {"failed": [{"name": "b"}]}}
+both = [{"name": "a"}, {"name": "b"}]
+at = local_crawl.datetime.fromisoformat
+assert local_crawl.select_companies(both, last_run, at("2026-01-01T12:00:00+00:00")) == [both[1]]
+assert local_crawl.select_companies(both, last_run, at("2026-01-03T00:00:00+00:00")) == both
+
+# --- sites with a JSON list: inactive and foreign jobs are dropped, an unreadable list is a failure, unlisted means closed
+haat = {"departments": [{"departmentID": 3, "numOfJobs": 1}], "3": [
+    {"jobID": 1, "isActive": 1, "jobName": "Backend Engineer", "location": "", "jobDesc": "d"},
+    {"jobID": 2, "isActive": 0, "jobName": "Data Engineer", "location": "", "jobDesc": "d"},
+    {"jobID": 3, "isActive": 1, "jobName": "Backend Developer", "location": "India ", "jobDesc": "d"}]}
+with mock.patch.object(jc, "_get_json", lambda url: haat[url.rsplit("/", 1)[1]]):
+    ok, cands = jc.try_ats_api_scrape({"name": "Haat"}, "https://careers.haat.delivery/open-positions")
+assert ok and [(c["title"], c["page_location"]) for c in cands] == [("Backend Engineer", "Israel")], cands
+with mock.patch.object(jc, "_get_json", side_effect=jc.requests.ConnectionError()):
+    assert jc.scrape_single_company({"name": "Haat", "career_url": "https://careers.haat.delivery/open-positions"})[1] is False
+seen = [{"company": "Haat", "title": "Gone", "url": "https://careers.haat.delivery/open-positions?departmetID=3#job-9"}]
+jc.update_known_jobs(seen, cands)
+assert seen[0].get("closed_at")
+
+card = '<a href="/job/1"><h2>Software Engineer</h2><span>Haifa, Israel</span> Category: Engineering Posted: 1/1/2026</a>'
+assert jc.extract_candidates_from_soup(jc.BeautifulSoup(card, "html.parser"), "https://x.com", {"name": "x"})[0]["title"] == "Software Engineer"
+for title, software in (("Software Quality Engineer", True), ("Quality Engineer", False), ("Aerodynamics Engineer", False)):
+    assert jc.is_software_title(title, []) is software, title
 print("offline: OK")
 
 if "--live" in sys.argv:

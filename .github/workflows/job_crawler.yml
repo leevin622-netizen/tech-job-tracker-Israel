@@ -2,9 +2,9 @@ name: Daily Israeli Tech Job Crawler
 
 on:
   schedule:
-    # Primary + backup off-peak triggers per window (UTC 06, 10, 14, 18 -> IL ~08, 12, 16, 20)
+    # Primary + backup off-peak triggers per window (UTC 06, 14 -> IL ~08, 16); GitHub can disable forks that use a lot of compute
     # Avoids :00 queue congestion; backup runs only if the primary trigger was dropped
-    - cron: '17,52 6,10,14,18 * * *'
+    - cron: '17,52 6,14 * * *'
   workflow_dispatch: # Allows manual run at any time from GitHub UI
   push: # Re-crawl when the crawler, its settings or the company list change
     branches: [main]

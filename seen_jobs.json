@@ -25453,5 +25453,81 @@
       "LLM"
     ],
     "discovered_at": "2026-12-22T17:06:02.935490+00:00"
+  },
+  {
+    "company": "Haat",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://careers.haat.delivery/open-positions?departmetID=2#job-236",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-22T17:11:35.515197+00:00"
+  },
+  {
+    "company": "Haat",
+    "title": "Data Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://careers.haat.delivery/open-positions?departmetID=2#job-234",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Embedded",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-22T17:11:35.517200+00:00"
+  },
+  {
+    "company": "Haat",
+    "title": "Kotlin/Android Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://careers.haat.delivery/open-positions?departmetID=3#job-269",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Kotlin",
+      "Swift",
+      "Git",
+      "Android",
+      "iOS"
+    ],
+    "discovered_at": "2026-12-22T17:11:35.522331+00:00"
+  },
+  {
+    "company": "Haat",
+    "title": "Senior Backend Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://careers.haat.delivery/open-positions?departmetID=3#job-223",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "C#",
+      ".NET",
+      "SQL",
+      "NoSQL",
+      "Azure",
+      "GCP",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-22T17:11:35.523402+00:00"
   }
 ]

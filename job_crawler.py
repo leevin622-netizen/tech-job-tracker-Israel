@@ -1085,7 +1085,7 @@ def try_ats_api_scrape(company_info, url):
 
     # 10. Career sites that load their whole list from one public JSON address
     reader = SITE_JSON_READERS.get(host)
-    if reader:
+    for attempt in range(2 if reader else 0):
         try:
             return True, [
                 _ats_candidate(company_info, title, job_url, loc, text)
@@ -1094,7 +1094,9 @@ def try_ats_api_scrape(company_info, url):
                 and not (IS_ISRAEL_TARGET and FOREIGN_LOCATION_REGEX.search(loc) and not ISRAEL_LOCATION_REGEX.search(loc))
             ]
         except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as exc:
-            print(f"  [!] {name}: job list could not be read ({type(exc).__name__})")
+            print(f"  [!] {name}: job list could not be read ({type(exc).__name__}: {exc})")
+            if attempt == 0:
+                time.sleep(60)  # a timeout or a rate limit usually passes within a minute
 
     return False, []
 
@@ -1141,24 +1143,24 @@ def _read_haat():
 
 
 def _read_qualcomm():
-    api, start = "https://careers.qualcomm.com/api/pcsx", 0
-    while True:
+    api, positions = "https://careers.qualcomm.com/api/pcsx", []
+    while True:  # the whole list first: the details below can use up the site's request limit
+        data = _get_json(f"{api}/search", domain="qualcomm.com", location="Israel", start=len(positions))["data"]
+        positions += data["positions"]
+        if not data["positions"] or len(positions) >= data["count"]:
+            break
         time.sleep(1.5)  # answers 429 to faster callers
-        data = _get_json(f"{api}/search", domain="qualcomm.com", location="Israel", start=start)["data"]
-        for j in data["positions"]:
-            loc = "; ".join(j["locations"])
-            url = f"https://careers.qualcomm.com{j['positionUrl']}"
-            if not ISRAEL_LOCATION_REGEX.search(loc) or not is_title_candidate(j["name"], url):
-                continue
-            time.sleep(1.5)
-            try:
-                detail = _get_json(f"{api}/position_details", position_id=j["id"], domain="qualcomm.com", hl="en")["data"]
-            except (requests.RequestException, ValueError):
-                detail = {}  # the job is listed; its page is read in the details stage
-            yield j["name"].strip(), url, loc, _html_to_text(detail.get("jobDescription"))
-        start += len(data["positions"])
-        if not data["positions"] or start >= data["count"]:
-            return
+    for j in positions:
+        loc = "; ".join(j["locations"])
+        url = f"https://careers.qualcomm.com{j['positionUrl']}"
+        if not ISRAEL_LOCATION_REGEX.search(loc) or not is_title_candidate(j["name"], url):
+            continue
+        time.sleep(1.5)
+        try:
+            detail = _get_json(f"{api}/position_details", position_id=j["id"], domain="qualcomm.com", hl="en")["data"]
+        except (requests.RequestException, ValueError):
+            detail = {}  # the job is listed; its page is read in the details stage
+        yield j["name"].strip(), url, loc, _html_to_text(detail.get("jobDescription"))
 
 
 SITE_JSON_READERS = {

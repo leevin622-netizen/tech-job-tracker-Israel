@@ -119,8 +119,9 @@ haat = {"departments": [{"departmentID": 3, "numOfJobs": 1}], "3": [
 with mock.patch.object(jc, "_get_json", lambda url: haat[url.rsplit("/", 1)[1]]):
     ok, cands = jc.try_ats_api_scrape({"name": "Haat"}, "https://careers.haat.delivery/open-positions")
 assert ok and [(c["title"], c["page_location"]) for c in cands] == [("Backend Engineer", "Israel")], cands
-with mock.patch.object(jc, "_get_json", side_effect=jc.requests.ConnectionError()):
+with mock.patch.object(jc, "_get_json", side_effect=jc.requests.ConnectionError()), mock.patch.object(jc.time, "sleep") as sleep:
     assert jc.scrape_single_company({"name": "Haat", "career_url": "https://careers.haat.delivery/open-positions"})[1] is False
+    assert sleep.call_args_list == [mock.call(60)]  # tried twice
 seen = [{"company": "Haat", "title": "Gone", "url": "https://careers.haat.delivery/open-positions?departmetID=3#job-9"}]
 jc.update_known_jobs(seen, cands)
 assert seen[0].get("closed_at")

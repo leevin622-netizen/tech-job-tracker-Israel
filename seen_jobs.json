@@ -20069,7 +20069,8 @@
       "Elasticsearch",
       "Linux"
     ],
-    "discovered_at": "2026-12-15T01:55:05.492354+00:00"
+    "discovered_at": "2026-12-15T01:55:05.492354+00:00",
+    "closed_at": "2026-12-23T08:32:16.374071+00:00"
   },
   {
     "company": "upwind",
@@ -20196,7 +20197,8 @@
       "Java",
       "Go"
     ],
-    "discovered_at": "2026-12-15T01:55:05.600222+00:00"
+    "discovered_at": "2026-12-15T01:55:05.600222+00:00",
+    "closed_at": "2026-12-23T08:32:18.624801+00:00"
   },
   {
     "company": "upwind",
@@ -25967,5 +25969,50 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-22T18:21:01.115047+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Applied Scientist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/upwind/49.004/applied-scientist/19.57C",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T08:32:26.380378+00:00"
+  },
+  {
+    "company": "upwind",
+    "title": "Junior Software Engineer, Platforms",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/upwind/49.004/junior-software-engineer-platforms/1F.574",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Terraform",
+      "Redis",
+      "Elasticsearch",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T08:32:26.396202+00:00"
   }
 ]

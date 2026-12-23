@@ -1562,7 +1562,8 @@
     "location": "Jerusalem, Israel",
     "url": "https://jobs.eu.lever.co/mobileye/fddc1e14-fb29-4181-9228-2a0e12d299bc/apply",
     "experience": "No explicit minimum years requirement stated for this Embedded Software Application Engineer role.",
-    "discovered_at": "2026-12-02T11:00:27.546621+00:00"
+    "discovered_at": "2026-12-02T11:00:27.546621+00:00",
+    "closed_at": "2026-12-23T14:02:02.420686+00:00"
   },
   {
     "company": "Mobileye",
@@ -1698,7 +1699,8 @@
     "location": "Ramat Gan, Israel",
     "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd/apply",
     "experience": "Control Algorithms Engineer role without senior title or minimum experience requirement.",
-    "discovered_at": "2026-12-03T06:36:46.054376+00:00"
+    "discovered_at": "2026-12-03T06:36:46.054376+00:00",
+    "closed_at": "2026-12-23T14:02:02.420726+00:00"
   },
   {
     "company": "Mobileye",
@@ -8980,7 +8982,8 @@
     "min_yoe": 4,
     "seniority": "mid",
     "skills": [],
-    "discovered_at": "2026-12-12T22:56:04.770790+00:00"
+    "discovered_at": "2026-12-12T22:56:04.770790+00:00",
+    "closed_at": "2026-12-23T14:02:10.660575+00:00"
   },
   {
     "company": "Logica-it",
@@ -14391,7 +14394,8 @@
       "LLM",
       "Excel"
     ],
-    "discovered_at": "2026-12-12T22:56:15.729575+00:00"
+    "discovered_at": "2026-12-12T22:56:15.729575+00:00",
+    "closed_at": "2026-12-23T14:02:16.494458+00:00"
   },
   {
     "company": "Nebius",
@@ -21021,7 +21025,8 @@
     "skills": [
       "SQL"
     ],
-    "discovered_at": "2026-12-16T17:24:17.970435+00:00"
+    "discovered_at": "2026-12-16T17:24:17.970435+00:00",
+    "closed_at": "2026-12-23T14:03:24.090974+00:00"
   },
   {
     "company": "Amazon",
@@ -22821,7 +22826,8 @@
     "min_yoe": 5,
     "seniority": "senior",
     "skills": [],
-    "discovered_at": "2026-12-22T17:05:56.244299+00:00"
+    "discovered_at": "2026-12-22T17:05:56.244299+00:00",
+    "closed_at": "2026-12-23T14:01:55.545856+00:00"
   },
   {
     "company": "Elbit Systems Ltd",
@@ -24417,7 +24423,8 @@
     "skills": [
       "SQL"
     ],
-    "discovered_at": "2026-12-22T17:05:59.800623+00:00"
+    "discovered_at": "2026-12-22T17:05:59.800623+00:00",
+    "closed_at": "2026-12-23T14:01:55.546050+00:00"
   },
   {
     "company": "Ness",
@@ -25033,7 +25040,8 @@
     "skills": [
       "Java"
     ],
-    "discovered_at": "2026-12-22T17:06:01.210701+00:00"
+    "discovered_at": "2026-12-22T17:06:01.210701+00:00",
+    "closed_at": "2026-12-23T14:03:24.091022+00:00"
   },
   {
     "company": "wolt",
@@ -25142,7 +25150,8 @@
       "Machine Learning",
       "Linux"
     ],
-    "discovered_at": "2026-12-22T17:06:01.849936+00:00"
+    "discovered_at": "2026-12-22T17:06:01.849936+00:00",
+    "closed_at": "2026-12-23T14:03:24.091029+00:00"
   },
   {
     "company": "Nebius",
@@ -26014,5 +26023,245 @@
       "LLM"
     ],
     "discovered_at": "2026-12-23T08:32:26.396202+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Junior SI/PI and Packaging Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "junior",
+    "skills": [],
+    "discovered_at": "2026-12-23T14:06:28.395676+00:00"
+  },
+  {
+    "company": "Claroty",
+    "title": "AI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/Claroty/F2.004/ai-engineer/2E.57C",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T14:06:28.580352+00:00"
+  },
+  {
+    "company": "Claroty",
+    "title": "Network Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.comeet.com/jobs/Claroty/F2.004/network-researcher/46.773",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T14:06:28.587051+00:00"
+  },
+  {
+    "company": "Gong",
+    "title": "Senior Cyber Defense Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/gongio/jobs/4738126006",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Snowflake",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.201471+00:00"
+  },
+  {
+    "company": "hiBob",
+    "title": "Backend Engineer Permanent | Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/efaa7830-c038-4fd1-aa96-fe5836a010a2",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.291858+00:00"
+  },
+  {
+    "company": "hiBob",
+    "title": "Senior Backend Engineer – Lisbon Permanent | Portugal",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/4caf466c-f8a8-437c-87cd-21cbc58863b6",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.299220+00:00"
+  },
+  {
+    "company": "Island",
+    "title": "Senior AppSec Engineer Tel Aviv",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.island.io/positions/position-c5_771",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.374730+00:00"
+  },
+  {
+    "company": "KPMG",
+    "title": "AI/ML Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/somekhchaikin/F3.007/aiml-developer/86.77F",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Elasticsearch",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.750059+00:00"
+  },
+  {
+    "company": "Pagaya",
+    "title": "BI Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/pagayais/jobs/8242442003",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "SQL",
+      "Azure",
+      "Airflow",
+      "Snowflake",
+      "Machine Learning",
+      "LLM",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-23T14:06:29.997278+00:00"
+  },
+  {
+    "company": "Pagaya",
+    "title": "Production Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Tableau"
+    ],
+    "discovered_at": "2026-12-23T14:06:30.011328+00:00"
+  },
+  {
+    "company": "wolt",
+    "title": "Retail Development Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://job-boards.greenhouse.io/wolt/jobs/8506693",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "junior",
+    "skills": [
+      "Excel"
+    ],
+    "discovered_at": "2026-12-23T14:06:30.351297+00:00"
+  },
+  {
+    "company": "Zenity",
+    "title": "Member of Technical Staff, AI Agent Security (Endpoint)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Jaffa, Israel",
+    "url": "https://www.comeet.com/jobs/zenity/19.000/member-of-technical-staff-ai-agent-security-endpoint/D1.C6F",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "LLM"
+    ],
+    "discovered_at": "2026-12-23T14:06:30.480019+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "מהנדס/ת תוכנה Embedded לינוקס – דני",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/246767",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "C++",
+      "Linux",
+      "Git",
+      "Embedded"
+    ],
+    "discovered_at": "2026-12-23T14:06:30.736892+00:00"
+  },
+  {
+    "company": "RealSense",
+    "title": "Experienced System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://realsense.bamboohr.com/careers/90",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Computer Vision"
+    ],
+    "discovered_at": "2026-12-23T14:06:30.803808+00:00"
   }
 ]

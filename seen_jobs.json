@@ -600,7 +600,8 @@
     "location": "Netanya",
     "url": "https://www.fetcherr.io/careers/position-b5_079",
     "experience": "Data Scientist / Pricing algorithms",
-    "discovered_at": "2026-11-09T14:31:40.604389"
+    "discovered_at": "2026-11-09T14:31:40.604389",
+    "closed_at": "2026-12-23T20:04:28.487776+00:00"
   },
   {
     "company": "Komodor",
@@ -1573,7 +1574,8 @@
     "location": "Jerusalem, Israel",
     "url": "https://jobs.eu.lever.co/mobileye/2c8dbb83-2f6d-4e2a-a393-770d2a27e679/apply",
     "experience": "No explicit minimum years requirement stated for this Embedded System Engineer role.",
-    "discovered_at": "2026-12-02T11:00:27.546627+00:00"
+    "discovered_at": "2026-12-02T11:00:27.546627+00:00",
+    "closed_at": "2026-12-23T20:04:31.464769+00:00"
   },
   {
     "company": "Mobileye",
@@ -7226,7 +7228,8 @@
       "Airflow",
       "Snowflake"
     ],
-    "discovered_at": "2026-12-12T22:56:01.122210+00:00"
+    "discovered_at": "2026-12-12T22:56:01.122210+00:00",
+    "closed_at": "2026-12-23T20:04:41.217778+00:00"
   },
   {
     "company": "Fetcherr",
@@ -14373,7 +14376,8 @@
       "Terraform",
       "Excel"
     ],
-    "discovered_at": "2026-12-12T22:56:15.720275+00:00"
+    "discovered_at": "2026-12-12T22:56:15.720275+00:00",
+    "closed_at": "2026-12-23T20:04:48.913465+00:00"
   },
   {
     "company": "Datarails",
@@ -21338,7 +21342,8 @@
       "Linux",
       "Git"
     ],
-    "discovered_at": "2026-12-17T13:18:24.495616+00:00"
+    "discovered_at": "2026-12-17T13:18:24.495616+00:00",
+    "closed_at": "2026-12-23T20:05:55.478849+00:00"
   },
   {
     "company": "Logica-it",
@@ -24134,7 +24139,8 @@
       "Docker",
       "Selenium"
     ],
-    "discovered_at": "2026-12-22T17:05:59.234974+00:00"
+    "discovered_at": "2026-12-22T17:05:59.234974+00:00",
+    "closed_at": "2026-12-23T20:05:57.484174+00:00"
   },
   {
     "company": "Logica-it",
@@ -24153,7 +24159,8 @@
       "Node.js",
       "Git"
     ],
-    "discovered_at": "2026-12-22T17:05:59.235567+00:00"
+    "discovered_at": "2026-12-22T17:05:59.235567+00:00",
+    "closed_at": "2026-12-23T20:05:57.484189+00:00"
   },
   {
     "company": "Logica-it",
@@ -26263,5 +26270,102 @@
       "Computer Vision"
     ],
     "discovered_at": "2026-12-23T14:06:30.803808+00:00"
+  },
+  {
+    "company": "abra",
+    "title": "Data Communications Specialist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.abra-it.com/en/career/infrastructure-it/data-communications-specialist/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-23T20:08:35.319528+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "Data Engineer Engineering Tel Aviv Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.fetcherr.io/careers/position-6d_473",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Spark",
+      "Airflow",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-23T20:08:35.518963+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "senior system engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21351",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Embedded",
+      "FPGA"
+    ],
+    "discovered_at": "2026-12-23T20:08:35.521430+00:00"
+  },
+  {
+    "company": "Nisha Group",
+    "title": "CPU Architecture Researcher JD-354",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ישראל",
+    "url": "https://www.nisha.co.il/job/13038/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "PHP",
+      "NoSQL",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "discovered_at": "2026-12-23T20:08:36.601967+00:00"
+  },
+  {
+    "company": "Pinecone",
+    "title": "Site Reliability Engineer II",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://jobs.ashbyhq.com/pinecone/2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Rust",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-23T20:08:36.729759+00:00"
   }
 ]

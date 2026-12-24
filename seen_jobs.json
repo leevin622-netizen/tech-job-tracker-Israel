@@ -26873,5 +26873,84 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-24T14:09:56.118236+00:00"
+  },
+  {
+    "company": "Buildots",
+    "title": "Data Research Analyst Full Time Tel-Aviv Read more",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel-Aviv, Israel",
+    "url": "https://buildots.com/careers/96.77E/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Django"
+    ],
+    "discovered_at": "2026-12-24T20:10:32.293573+00:00"
+  },
+  {
+    "company": "KPMG",
+    "title": "Full-Stack Developer - AI & Financial Systems",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/somekhchaikin/F3.007/full-stack-developer---ai--financial-systems/D6.770",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "React",
+      "Angular",
+      "Django",
+      "LLM",
+      "Git"
+    ],
+    "discovered_at": "2026-12-24T20:10:33.051450+00:00"
+  },
+  {
+    "company": "Payoneer",
+    "title": "DevSecOps Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "url": "https://www.payoneer.com/careers/position/8508791/?gh_jid=8508791",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Kafka",
+      "Linux",
+      "Git"
+    ],
+    "discovered_at": "2026-12-24T20:10:33.194892+00:00"
+  },
+  {
+    "company": "Synopsys Israel",
+    "title": "Application Engineering Internship",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ra’anana, Israel",
+    "url": "https://careers.synopsys.com/job/raanana/application-engineering-internship/44408/105012317232",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-24T20:10:33.255624+00:00"
   }
 ]

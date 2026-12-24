@@ -7606,7 +7606,8 @@
       "Azure",
       "Snowflake"
     ],
-    "discovered_at": "2026-12-12T22:56:01.578315+00:00"
+    "discovered_at": "2026-12-12T22:56:01.578315+00:00",
+    "closed_at": "2026-12-24T14:04:41.011814+00:00"
   },
   {
     "company": "Fiverr",
@@ -8388,7 +8389,8 @@
       "Machine Learning",
       "LLM"
     ],
-    "discovered_at": "2026-12-12T22:56:04.002904+00:00"
+    "discovered_at": "2026-12-12T22:56:04.002904+00:00",
+    "closed_at": "2026-12-24T14:04:41.866182+00:00"
   },
   {
     "company": "Lemonade",
@@ -24327,7 +24329,8 @@
       "GCP",
       "Snowflake"
     ],
-    "discovered_at": "2026-12-22T17:05:59.711680+00:00"
+    "discovered_at": "2026-12-22T17:05:59.711680+00:00",
+    "closed_at": "2026-12-24T14:04:22.714619+00:00"
   },
   {
     "company": "Ness",
@@ -26666,5 +26669,209 @@
     "seniority": "junior",
     "skills": [],
     "discovered_at": "2026-12-24T08:13:11.136103+00:00"
+  },
+  {
+    "company": "Cato Networks",
+    "title": "Support Enablement Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv District, Israel",
+    "url": "https://www.catonetworks.com/careers/careers-post/4961284101?gh_jid=4961284101",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [],
+    "discovered_at": "2026-12-24T14:09:54.848675+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "AI Cybersecurity Researcher",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168880930",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Machine Learning",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-24T14:09:54.972667+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "Senior Software Engineer - Threat Exposure Management (TEM)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168869821",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "TypeScript",
+      "SQL",
+      "NoSQL",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Kafka",
+      "Redis",
+      "LLM"
+    ],
+    "discovered_at": "2026-12-24T14:09:54.975972+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Quality Engineering Student",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Karmiel",
+    "url": "https://elbitsystemscareer.com/job/?jid=21367",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "student",
+    "skills": [],
+    "discovered_at": "2026-12-24T14:09:55.040808+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Simulation and Algorithms System Engineer (ITB)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=20654",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Azure"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.042094+00:00"
+  },
+  {
+    "company": "Gong",
+    "title": "Senior Detection & Response Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/gongio/jobs/4737629006",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Snowflake"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.375498+00:00"
+  },
+  {
+    "company": "Island",
+    "title": "Senior Agentic Identity Researcher Tel Aviv",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.island.io/positions/position-67_776",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.421813+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת תוכנה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22395/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "C#",
+      ".NET",
+      "SQL",
+      "Angular",
+      "AWS"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.637838+00:00"
+  },
+  {
+    "company": "Morphisec",
+    "title": "Junior Backend Developer, Beer7, IL",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be'er Sheva, Israel",
+    "url": "https://www.comeet.com/jobs/morphisec/65.00C/junior-backend-developer-beer7-il/37.772",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "SQL",
+      "Spring",
+      "AWS",
+      "Docker",
+      "Kafka",
+      "Snowflake",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.659333+00:00"
+  },
+  {
+    "company": "Next Insurance",
+    "title": "IT Identity Engineer, Trust & Access Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Kfar Saba, Israel",
+    "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8241487003",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Terraform"
+    ],
+    "discovered_at": "2026-12-24T14:09:55.686440+00:00"
+  },
+  {
+    "company": "Payoneer",
+    "title": "Senior AI Transformation Lead",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "url": "https://www.payoneer.com/careers/position/8382528/?gh_jid=8382528",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "discovered_at": "2026-12-24T14:09:55.756744+00:00"
+  },
+  {
+    "company": "Salesforce",
+    "title": "Lead / Senior AI Automation Offensive Security",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel - Tel Aviv",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "lead",
+    "skills": [
+      "Machine Learning"
+    ],
+    "discovered_at": "2026-12-24T14:09:56.118236+00:00"
   }
 ]

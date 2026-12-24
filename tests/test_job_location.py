@@ -102,6 +102,25 @@ class JobLocationTests(unittest.TestCase):
         self.assertEqual(diagnostics["location_rejected_sample"][0]["page_location"], "US")
         self.assertEqual(diagnostics["yoe_rejected_sample"][0]["matched_phrase"], "3+ years")
 
+    def test_rendered_site_fails_only_when_no_postings_are_visible(self):
+        pages = {
+            "https://filtered.co/careers": '<a href="/careers/5B.470"><h3>Controller</h3></a>',
+            "https://cta.co/careers": '<h3>Accountant</h3><a href="https://x.co/apply/abc">Apply</a>',
+            "https://unread.co/careers": '<a href="/careers/benefits">Benefits</a><p>108 jobs</p>',
+        }
+        failed = [{"name": url, "link": url, "reason": "Client-side rendered SPA"} for url in pages]
+        page = MagicMock()
+        page.content.side_effect = list(pages.values())
+        with patch.object(job_crawler, "sync_playwright"), \
+             patch.object(job_crawler, "PLAYWRIGHT_AVAILABLE", True), \
+             patch.object(job_crawler, "_setup_fast_playwright_page", return_value=page), \
+             patch.object(job_crawler, "try_embedded_ats", return_value=[]):
+            jobs, still_failed = job_crawler.scrape_spa_with_playwright(failed, {})
+
+        self.assertEqual(jobs, [])
+        self.assertEqual([f["name"] for f in still_failed], ["https://unread.co/careers"])
+        self.assertIn("no job links found", still_failed[0]["reason"])
+
     def test_stage_one_retries_http_429_once_with_rotated_user_agent(self):
         rate_limited = type("Response", (), {"status_code": 429})()
         ok_response = type(

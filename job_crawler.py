@@ -450,6 +450,14 @@ GENERIC_CTA_REGEX = re.compile(
     re.IGNORECASE
 )
 
+JOB_CTA_REGEX = re.compile(
+    r"^(apply now|apply|view job|לפירוט המשרה|לפרטי המשרה|צפה במשרה|הגש מועמדות|למשרה)$",
+    re.IGNORECASE
+)
+
+# a posting has an id; pages like /careers/benefits do not
+JOB_POSTING_URL_REGEX = re.compile(r"/(?:jobs?|careers?|positions?|openings?|vacancies)/[^?#]*\d", re.IGNORECASE)
+
 ROLE_NOUN_REGEX = re.compile(
     r"\b(developer|engineer|scientist|analyst|programmer|architect|specialist|researcher|"
     r"intern\b|internship|student|graduate|grad\b|מפתח|מפתחת|מתכנת|מתכנתת|מהנדס|מהנדסת|סטודנט|סטודנטית|בוגר|בוגרת)\b",
@@ -1455,6 +1463,14 @@ def scrape_single_company(company_info):
         return name, False, [], f"Network exception: {type(e).__name__}", company_info, "unknown"
 
 
+def has_job_postings(soup):
+    """True when the page links to postings, so finding no candidates means they were all filtered out."""
+    return any(
+        JOB_CTA_REGEX.match(a.get_text(" ", strip=True)) or JOB_POSTING_URL_REGEX.search(a["href"])
+        for a in soup.find_all("a", href=True)
+    )
+
+
 def _setup_fast_playwright_page(context):
     page = context.new_page()
     # Block heavy assets (images, stylesheets, fonts, media) for 4x faster rendering
@@ -1509,14 +1525,15 @@ def scrape_spa_with_playwright(failed_list, companies_by_name, diagnostics=None)
                         pass
                     page.wait_for_timeout(3500)
                     html = page.content()
-                    cands = try_embedded_ats(c_info, html) or extract_candidates_from_soup(
-                        BeautifulSoup(html, "html.parser"), url, c_info
-                    )
+                    soup = BeautifulSoup(html, "html.parser")
+                    cands = try_embedded_ats(c_info, html) or extract_candidates_from_soup(soup, url, c_info)
                     if cands:
                         recovered_candidates.extend(cands)
                         print(f"  [+] Playwright recovered {len(cands)} candidates from {c_name}")
+                    elif has_job_postings(soup):
+                        print(f"  [+] Playwright read {c_name}: no matching jobs")
                     else:
-                        still_failed.append(item)
+                        still_failed.append({**item, "reason": "SPA opened in a browser, but no job links found"})
                         record_spa_failure(diagnostics, c_name, url, "No job links found after rendering")
                 except Exception as exc:
                     still_failed.append(item)
@@ -2293,9 +2310,17 @@ def main():
             companies_by_name,
             diagnostics=diagnostics,
         )
-        if recovered:
+        still_failed = {item["name"]: item["reason"] for item in failed_companies}
+        for company_name, reason in still_failed.items():
+            if company_name in company_results:
+                company_results[company_name]["reason"] = reason
+        read_in_browser = {job["company"] for job in recovered} | {
+            name for name, result in company_results.items()
+            if not result["success"] and name not in still_failed
+        }
+        if read_in_browser:
             direct_candidates.extend(recovered)
-            for company_name in {job["company"] for job in recovered}:
+            for company_name in read_in_browser:
                 previous = company_results.get(company_name, {})
                 company_results[company_name] = {
                     **previous,

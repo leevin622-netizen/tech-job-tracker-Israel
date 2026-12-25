@@ -20666,7 +20666,8 @@
     "min_yoe": 4,
     "seniority": "lead",
     "skills": [],
-    "discovered_at": "2026-12-16T02:32:50.164670+00:00"
+    "discovered_at": "2026-12-16T02:32:50.164670+00:00",
+    "closed_at": "2026-12-25T14:04:08.100265+00:00"
   },
   {
     "company": "Logica-it",
@@ -26952,5 +26953,37 @@
       "Linux"
     ],
     "discovered_at": "2026-12-24T20:10:33.255624+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "New Product Mfg Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/new-product-mfg-engineer/95/105041963648",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-25T14:08:13.685319+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Distinguished Security Researcher (Cortex)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv, Israel",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Distinguished-Security-Researcher--Cortex-_JR-025521",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "senior",
+    "skills": [
+      "C++",
+      "Rust",
+      "Machine Learning",
+      "LLM",
+      "Linux"
+    ],
+    "discovered_at": "2026-12-25T14:08:14.046542+00:00"
   }
 ]

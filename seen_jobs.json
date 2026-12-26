@@ -26997,5 +26997,30 @@
     "seniority": null,
     "skills": [],
     "discovered_at": "2026-12-26T13:26:53.948815+00:00"
+  },
+  {
+    "company": "Morphisec",
+    "title": "Junior Backend Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Be'er Sheva, Israel",
+    "url": "https://www.comeet.com/jobs/morphisec/65.00C/junior-backend-developer/37.772",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "junior",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "SQL",
+      "Spring",
+      "AWS",
+      "Docker",
+      "Kafka",
+      "Snowflake",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "discovered_at": "2026-12-26T19:04:48.967339+00:00"
   }
 ]

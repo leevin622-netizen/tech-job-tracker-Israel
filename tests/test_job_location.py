@@ -126,7 +126,7 @@ class JobLocationTests(unittest.TestCase):
         ok_response = type(
             "Response",
             (),
-            {"status_code": 200, "text": f"<html><body>{'Career information. ' * 40}</body></html>"},
+            {"status_code": 200, "encoding": "utf-8", "text": f"<html><body>{'Career information. ' * 40}</body></html>"},
         )()
         with (
             patch("job_crawler.try_ats_api_scrape", return_value=(False, [])),

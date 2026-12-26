@@ -130,6 +130,29 @@ card = '<a href="/job/1"><h2>Software Engineer</h2><span>Haifa, Israel</span> Ca
 assert jc.extract_candidates_from_soup(jc.BeautifulSoup(card, "html.parser"), "https://x.com", {"name": "x"})[0]["title"] == "Software Engineer"
 for title, software in (("Software Quality Engineer", True), ("Quality Engineer", False), ("Aerodynamics Engineer", False)):
     assert jc.is_software_title(title, []) is software, title
+# --- data and BI roles are kept, look-alikes are not
+link = "https://x.com/careers/1"
+for title in ("DBA", "BI Manager", "Business Analyst", "Data Platform Engineer", "Data Warehouse Developer", "Head of BI & Analytics", "אנליסט/ית דאטה", "ראש צוות BI", "מפתח/ת BI"):
+    assert jc.is_title_candidate(title, link) and jc.is_software_title(title, []), title
+for title in ("Data Center Technician Manager", "Data Entry Specialist", "Data Protection Counsel", "Marketing Analyst", "You will build data pipelines with our engineers every day."):
+    assert not (jc.is_title_candidate(title, link) and jc.is_software_title(title, [])), title
+
+# --- the summary holds the requirements section only; known jobs get it, and a renamed title is not a new job
+posting = "\n".join(["Menu", "We build a data platform that serves thousands of analysts, and we need someone to own the warehouse.", "What you'll do", "Build ETL",
+                     "Requirements:", "5+ years of experience in SQL", "Power BI - an advantage", "Benefits", "Free lunch"])
+assert jc.job_summary(posting)["requirements"] == "5+ years of experience in SQL\nPower BI - an advantage"
+assert jc.job_summary(posting)["about"].startswith("We build")
+known = [{"company": "x", "title": "Data Engineer Tel Aviv Apply Now", "url": link, "min_yoe": None}]
+jc.update_known_jobs(known, [{"company": "x", "title": "Data Engineer", "url": link, "requirements_text": posting + " " * 5}])
+assert (known[0]["title"], known[0]["min_yoe"], known[0]["skills"]) == ("Data Engineer", 5, ["SQL", "Power BI", "ETL"]), known
+assert jc.job_summary("We are hiring\n– שליטה ב-SQL ברמה גבוהה\n– שנתיים ניסיון")["requirements"].count("\n") == 1  # no heading
+assert len(jc.job_summary("Qualifications\n" + "SQL " * 400)["requirements"]) > 800  # one very long line is cut, not lost
+page = "<ul class='jobsmenu'><li>RT Embedded</li></ul><select><option>Android</option></select><p>" + posting.replace("\n", "</p><p>") + "x" * 500 + "</p><h2>משרות נוספות:</h2><p>Java developer</p>"
+assert jc.extract_skills(jc.extract_clean_text_from_soup(jc.BeautifulSoup(page, "html.parser"))[0]) == ["SQL", "Power BI", "ETL"]
+for title in ("אנליסט/ית סייבר SOC", "אנליסט.ית אשראי מומחה.ית", "Data Center Engineer"):
+    assert not jc.is_data_title(title), title
+for text, years in (("– שנתיים ניסיון כאנליסט/ית", 2), ("– ניסיון של שנה בפיתוח BI", 1), ("At least three years of experience", 3), ("לפחות חמש שנות ניסיון", 5), ("השנה גייסנו 40 עובדים", None)):
+    assert jc.extract_min_years(text) == years, (text, jc.extract_min_years(text))
 print("offline: OK")
 
 if "--live" in sys.argv:

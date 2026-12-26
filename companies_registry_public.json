@@ -98,13 +98,8 @@
   },
   {
     "name": "Armis",
-    "career_url": "https://www.armis.com/careers/",
+    "career_url": "https://careers.servicenow.com/jobs/?search=armis&origin=global",
     "category": "Cybersecurity"
-  },
-  {
-    "name": "arplus (Startup)",
-    "career_url": "https://www.arpalus.com/careers/",
-    "category": "Core Tech / R&D"
   },
   {
     "name": "AT&T",
@@ -716,11 +711,6 @@
     "category": "Core Tech / R&D"
   },
   {
-    "name": "Jit",
-    "career_url": "https://www.jit.io/careers",
-    "category": "DevSecOps Orchestration"
-  },
-  {
     "name": "jobmaster",
     "career_url": "https://www.jobmaster.co.il/",
     "category": "Core Tech / R&D"
@@ -913,6 +903,7 @@
   {
     "name": "Mobileye",
     "career_url": "https://careers.mobileye.com/jobs",
+    "official_scrape_url": "https://jobs.eu.lever.co/mobileye",
     "category": "Core Tech / R&D"
   },
   {

@@ -62,6 +62,9 @@ label.ck{font-size:13px;display:flex;gap:4px;align-items:center;white-space:nowr
 .card.noise{opacity:.6;border-style:dashed}
 .card.unseen{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
 .card h3{margin:0;font-size:16px;line-height:1.35;text-align:start;word-break:break-word;cursor:pointer}
+@media (hover:none){.keys{display:none}}
+.snip{margin:0;font-size:13px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:start}
+.desc{margin:6px 0;font-size:14px;line-height:1.6;text-align:start}ul.desc{padding-inline-start:20px}
 .card h3:hover{color:var(--accent)}
 .meta{display:flex;flex-wrap:wrap;gap:6px;color:var(--muted);font-size:13px;align-items:center}
 .tag{border-radius:6px;padding:1px 8px;font-size:12px;font-weight:500;background:var(--surface2);color:var(--muted)}
@@ -391,11 +394,13 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
       </div>
       <div class="panel"><h3>📍 מיקומים מועדפים</h3><p class="hint">אפשר לבחור עיר או אזור שלם (למשל "השרון" או "גוש דן"). משרות במיקומים האלה יקבלו בונוס בציון, ואפשר גם לסנן רק אותן.</p>
         <div class="tagsin" id="cityTags"></div><input id="cityIn" list="placeList" placeholder="הקלד/י עיר או אזור ולחץ/י Enter" style="width:100%">
+        <label class="ck" style="margin-top:8px"><input type="checkbox" id="pOnlyPlaces"> להסתיר משרות מחוץ לאזורים האלה</label>
       </div>
-      <div class="panel"><h3>🚫 מילים חוסמות</h3><p class="hint">משרות שהכותרת שלהן מכילה אחת מהמילים יוסתרו (למשל: Senior, Team Lead, C++).</p>
+      <div class="panel"><h3>🚫 מילים חוסמות</h3><p class="hint">משרות שהכותרת שלהן מכילה אחת מהמילים יוסתרו (למשל: <bdi>Senior</bdi>, <bdi>Team Lead</bdi>, <bdi>C++</bdi>).</p>
         <div class="tagsin" id="blockTags"></div><input id="blockIn" placeholder="מילה להסתרה" style="width:100%">
       </div>
-      <div class="panel"><h3>🎯 תחומים מועדפים</h3><p class="hint">התחומים שמעניינים אותך. משרות בתחומים האלה יקבלו בונוס.</p><div class="chips" id="roleTags"></div></div>
+      <div class="panel"><h3>🎯 תחומים מועדפים</h3><p class="hint">התחומים שמעניינים אותך. משרות בתחומים האלה יקבלו בונוס.</p><div class="chips" id="roleTags"></div>
+        <label class="ck" style="margin-top:8px"><input type="checkbox" id="pOnlyRoles"> להסתיר משרות מתחומים אחרים</label></div>
     </div>
   </section>
 </main>
@@ -431,14 +436,22 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
 
 <div class="modal" id="dataModal"><div class="box">
   <h3 style="margin-top:0">💾 גיבוי ושחזור</h3>
-  <p style="color:var(--muted);font-size:14px">כל הסטטוסים, ההערות, המשימות, הפרופיל והתבניות נשמרים בדפדפן הזה בלבד. כדאי להוריד גיבוי מדי פעם ולהעביר אותו למחשב או לטלפון אחר.</p>
+  <p style="color:var(--muted);font-size:14px">כל הסטטוסים, ההערות, המשימות, הפרופיל והתבניות נשמרים בדפדפן הזה. בלי סנכרון כדאי להוריד גיבוי מדי פעם ולהעביר אותו למחשב או לטלפון אחר.</p>
   <p id="backupAge" style="font-size:14px"></p>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn pri" id="backup">הורדת גיבוי</button>
     <label class="btn">שחזור מגיבוי<input type="file" accept=".json" id="restore" hidden></label>
     <div class="sp"></div><button class="btn" data-close>סגירה</button>
   </div>
-  <p style="font-size:13px;color:var(--muted);margin-bottom:0">קיצורי מקלדת: <kbd>/</kbd> חיפוש · <kbd>1</kbd>–<kbd>7</kbd> מעבר בין לשוניות · <kbd>n</kbd> הוספת משרה · <kbd>Esc</kbd> סגירת חלון</p>
+  <h3 style="margin:18px 0 4px">🔄 סנכרון בין הטלפון למחשב</h3>
+  <p style="color:var(--muted);font-size:14px;margin:0 0 8px">הסטטוסים, ההערות והפרופיל יישמרו ב-Gist סודי בחשבון ה-GitHub שלך. סודי פירושו שהוא לא מופיע בחיפוש, אבל מי שמחזיק בקישור המדויק אליו יכול לקרוא אותו.</p>
+  <div id="syOff">
+    <ol style="font-size:14px;padding-inline-start:20px;margin:0 0 8px"><li><a href="https://github.com/settings/tokens/new?scopes=gist&description=job-search-sync" target="_blank" rel="noopener">יצירת מפתח ב-GitHub</a> עם ההרשאה gist בלבד (כבר מסומנת בקישור).</li><li>להדביק אותו כאן, בכל מכשיר. המפתח נשמר רק בדפדפן.</li></ol>
+    <div style="display:flex;gap:8px"><input type="password" id="syToken" autocomplete="off" placeholder="ghp_…" dir="ltr" aria-label="מפתח גישה" style="flex:1;min-width:0"><button class="btn pri" id="syOn">חיבור</button></div>
+  </div>
+  <div id="syOnBox" class="hide" style="display:flex;gap:8px"><button class="btn" id="syNow">סנכרון עכשיו</button><button class="btn danger" id="syStop">ניתוק המכשיר</button></div>
+  <p id="syStatus" role="status" style="font-size:14px"></p>
+  <p class="keys" style="font-size:13px;color:var(--muted);margin-bottom:0">קיצורי מקלדת: <kbd>/</kbd> חיפוש · <kbd>1</kbd>–<kbd>7</kbd> מעבר בין לשוניות · <kbd>n</kbd> הוספת משרה · <kbd>Esc</kbd> סגירת חלון</p>
 </div></div>
 
 <div id="toast"></div>
@@ -453,7 +466,7 @@ const SL=k=>STATUSES.find(s=>s.k===k)||STATUSES[0];
 const ACTIVE_PIPE=['applied','interview','offer'];
 const ROLES=[
   ['בינה מלאכותית',/\b(ai|ml|machine learning|deep learning|llm|nlp|computer vision|genai|prompt)\b|בינה מלאכותית/i],
-  ['דאטה',/\b(data|analyst|bi|etl|sql)\b|דאטה|נתונים/i],
+  ['דאטה',{test:t=>isData(t)}],
   ['אלגוריתמים',/algorithm|אלגורית/i],
   ['פולסטאק',/full[\s-]?stack|פולסטאק|פול סטאק/i],
   ['פרונטאנד',/front[\s-]?end|react|angular|vue|ui developer|פרונט/i],
@@ -464,10 +477,14 @@ const ROLES=[
   ['סייבר',/cyber|security|סייבר|אבטחת/i],
   ['ענן ותשתיות',/devops|sre|cloud|mlops|platform/i],
 ];
+// תפקידי דאטה ו-BI לפי הכותרת בלבד, בלי דומים כמו Data Center (אותם כללים כמו בסורק)
+const DATA_RE=/\b(data|databases?|bi|business intelligence|dwh|etl|elt|sql|dba|analytics|tableau|qlik\w*|power\s?bi|talend|ssis|informatica|(business|product|systems?) analyst)\b|business-analyst|דאטה|נתונים|מערכות מידע|אנליסט/i;
+const NOT_DATA_RE=/\bdata[\s-]*(cent(er|re)s?|entry|path|plane|protection|privacy|security|communications?)\b|\b(counsel|sales|account|soc|osint|credit|video analytics|devops|site reliability)\b|סייבר|אשראי|תקציב|שוק ההון/i;
+const isData=t=>DATA_RE.test(t)&&!NOT_DATA_RE.test(t);
 const LEVELS=[['סטודנט',/student|intern|סטודנט|internship|התמחות/i],['בוגר',/graduate|grad\b|new grad|בוגר|upnext/i],['ג׳וניור',/junior|entry|ג'וניור|גוניור|jr\.?/i],
   ['מיד',/\bmid\b|mid-level|intermediate|\bII\b|מנוסה/i],['בכיר',/\b(senior|sr\.?|lead|principal|staff|architect|head of)\b|בכיר|ראש צוות/i]];
 const JUNIOR_LV=['סטודנט','בוגר','ג׳וניור'];
-const YOE_OPTS=[[0,1,'ללא ניסיון / סטודנט'],[0,2,'0–2 שנים (ג׳וניור)'],[1,3,'1–3 שנים'],[2,5,'2–5 שנים'],[3,6,'3–6 שנים'],[5,8,'5–8 שנים (בכיר)'],[8,40,'8+ שנים']];
+const YOE_OPTS=[[0,1,'ללא ניסיון / סטודנט'],[0,2,'0–2 שנים (ג׳וניור)'],[1,3,'1–3 שנים'],[2,5,'2–5 שנים'],[3,6,'3–6 שנים'],[3,7,'3–7 שנים'],[5,8,'5–8 שנים (בכיר)'],[8,40,'8+ שנים']];
 // [שם, אזור, מילים נוספות לזיהוי (אנגלית / כתיב חלופי)]
 const REGIONS=['גוש דן','השרון','השפלה','ירושלים והסביבה','חיפה והקריות','הצפון','הדרום','יהודה ושומרון','עבודה מרחוק','חו"ל'];
 const CITY_DATA=[
@@ -492,6 +509,8 @@ const REGION_HINTS=[['גוש דן','גוש דן|gush dan|center district|central
 const CITIES=CITY_DATA.map(([he,reg,alt])=>{const parts=alt.split('|'),en=parts.filter(p=>/[a-z]/i.test(p)),hb=[he,...parts.filter(p=>!/[a-z]/i.test(p))].map(reEscStr);
   return[he,reg,new RegExp(hb.join('|')+(en.length?'|\\b(?:'+en.join('|')+')\\b':''),'i')]});
 function reEscStr(s){return s.replace(/[.*+?^${}()[\]\\]/g,'\\$&')}
+// a city at the end of a title is shown separately
+const TITLE_TAIL=new RegExp('[\\s,·|⋅:-]+(?:'+CITY_DATA.filter(c=>!['עבודה מרחוק','חו"ל'].includes(c[1])).flatMap(c=>[c[0],...c[2].split('|')]).map(reEscStr).join('|')+')(?:[\\s-]yafo)?(?:,\\s*tel aviv district)?(?:,?\\s*(?:israel|il))?\\s*$|[\\s,·|⋅-]+israel\\s*$','i');
 const CITY_REGION=Object.fromEntries(CITY_DATA.map(([he,reg])=>[he,reg]));
 const NOISE=/^(developer zone|entry-level roles|students?\s*&?\s*internship|careers?|jobs?|ai לתחום.*|.*מדריך.*|דרושים .*)$/i;
 const NON_TECH=/customer success|supply operation|sales|marketing|support engineer|\bhr\b|recruit/i;
@@ -499,18 +518,77 @@ const DEFAULT_TPL=[
   {n:'בקשת רפרל',b:'היי {איש_קשר}, מה שלומך?\nראיתי שב-{חברה} מחפשים {תפקיד} ונראה לי שזה מתאים לי מאוד.\nתוכל/י להעביר את קורות החיים שלי בתור רפרל? אשמח לשלוח אותם.\n{קישור}\nתודה רבה! {שם}'},
   {n:'פולואפ אחרי הגשה',b:'שלום,\nהגשתי לפני כשבוע מועמדות למשרת {תפקיד} ב-{חברה} ורציתי לוודא שהיא הגיעה.\nאני עדיין מאוד מעוניין/ת בתפקיד ואשמח לשמוע לגבי ההמשך.\nתודה, {שם}'},
   {n:'תודה אחרי ראיון',b:'שלום {איש_קשר},\nתודה רבה על הראיון היום לתפקיד {תפקיד}. נהניתי מאוד מהשיחה ומלשמוע על הצוות ב-{חברה}.\nאשמח להמשיך בתהליך.\nבברכה, {שם}'},
-  {n:'פנייה ישירה בלינקדאין',b:'היי {איש_קשר}, אני {שם}, מפתח/ת ג׳וניור בתחילת הדרך.\nראיתי את משרת {תפקיד} ב-{חברה} והיא מאוד מעניינת אותי. אשמח לשמוע קצת על הצוות ואם יש מקום להגיש דרכך.\nתודה!'}
+  {n:'פנייה ישירה בלינקדאין',b:'היי {איש_קשר}, אני {שם}.\nראיתי את משרת {תפקיד} ב-{חברה} והיא מאוד מעניינת אותי. אשמח לשמוע קצת על הצוות ואם יש מקום להגיש דרכך.\nתודה!'}
 ];
 
 let jobs=[],companies=[],refMap={};
 let st=load();
 let prevVisit=st.lastVisit||0;
+
+/* ---------- SYNC (GitHub Gist) ---------- */
+const SY_FILE='job-search-sync.json';
+var sy,syT,syBusy=false; // var: save() can run before this line
+try{sy=JSON.parse(localStorage.getItem('jt2_sync')||'{}')}catch(e){sy={}}
+const canon=v=>Array.isArray(v)?'['+v.map(canon)+']':v&&typeof v==='object'?'{'+Object.keys(v).filter(k=>v[k]!==undefined).sort().map(k=>JSON.stringify(k)+':'+canon(v[k]))+'}':String(JSON.stringify(v));
+const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
+// Three-way merge: a side that did not change since the last sync takes the other side's value; if both changed, this device wins
+function merge3(base,mine,theirs){
+  if(isObj(mine)&&isObj(theirs)){const out={};
+    for(const k of new Set([...Object.keys(mine),...Object.keys(theirs)])){const v=merge3(isObj(base)?base[k]:undefined,mine[k],theirs[k]);if(v!==undefined)out[k]=v}
+    return out}
+  return canon(mine)===canon(base)?theirs:mine;
+}
+const syncData=()=>JSON.parse(JSON.stringify({jobs:st.jobs,favs:st.favs,profile:st.profile,tpl:st.tpl,custom:Object.fromEntries(st.custom.map(c=>[c.id,c])),refs:refMap}));
+function applySync(d){
+  Object.assign(st,{jobs:d.jobs||{},favs:d.favs||{},tpl:d.tpl&&d.tpl.length?d.tpl:st.tpl,custom:Object.values(d.custom||{})});st.profile=Object.assign(defaults().profile,d.profile);refMap=d.refs||{};
+  localStorage.setItem(LS,JSON.stringify(st));localStorage.setItem('jt2_refs',JSON.stringify(refMap));
+  rebuild();setup();const a=document.activeElement;if(!(a&&a.matches('main input,main textarea,.modal input,.modal textarea')))renderAll();
+}
+async function gh(path,method,body){
+  const r=await fetch('https://api.github.com'+path,{method:method||'GET',cache:'no-store',headers:{Authorization:'Bearer '+sy.token,Accept:'application/vnd.github+json'},body:body&&JSON.stringify(body)});
+  if(r.ok)return r.json();
+  throw Object.assign(new Error(r.status===401?'המפתח לא תקין או שפג תוקפו':r.status===403||r.status===404?'אין למפתח הרשאת gist, או שהקובץ נמחק':'שגיאה '+r.status+' מ-GitHub'),{status:r.status});
+}
+const saveSy=()=>localStorage.setItem('jt2_sync',JSON.stringify(sy));
+function queueSync(){if(sy&&sy.token){clearTimeout(syT);syT=setTimeout(syncNow,3000)}}
+// shortcut: two devices saving within the same second can overwrite each other in the gist, use a real backend if several people share it
+async function syncNow(){
+  if(!sy.token)return;if(syBusy){queueSync();return}syBusy=true;syStatus('מסנכרן…');
+  try{
+    if(!sy.gist){const g=(await gh('/gists?per_page=100')).find(g=>g.files[SY_FILE]);if(g)sy.gist=g.id}
+    let remote=null;
+    if(sy.gist){const f=(await gh('/gists/'+sy.gist)).files[SY_FILE];if(!f||f.truncated)throw new Error('קובץ הסנכרון חסר או גדול מדי');remote=JSON.parse(f.content)}
+    if(!sy.token)return;
+    const mine=syncData(),merged=remote?merge3(sy.base||{profile:defaults().profile,tpl:defaults().tpl},mine,remote):mine;
+    if(canon(merged)!==canon(mine))applySync(JSON.parse(JSON.stringify(merged)));
+    const files={[SY_FILE]:{content:JSON.stringify(merged)}};
+    if(!remote)sy.gist=(await gh('/gists','POST',{description:'סנכרון מנהל חיפוש עבודה',public:false,files})).id;
+    else if(canon(merged)!==canon(remote))await gh('/gists/'+sy.gist,'PATCH',{files});
+    if(!sy.token)return;
+    sy.base=merged;sy.at=Date.now();saveSy();syStatus();
+  }catch(e){if(e.status===404)delete sy.gist;syStatus('⚠️ הסנכרון נכשל: '+(e instanceof TypeError?'אין חיבור לאינטרנט':e.message))}
+  finally{syBusy=false}
+}
+function syStatus(msg){
+  $('#syOff').classList.toggle('hide',!!sy.token);$('#syOnBox').classList.toggle('hide',!sy.token);
+  $('#syStatus').textContent=msg||(sy.token?'✅ מסונכרן'+(sy.at?' · '+fmtDate(sy.at):''):'');
+}
+/* a link that fills the profile (#p=…): the details stay in the link and the browser, never in the public repo */
+function applySetupLink(){
+  const m=location.hash.match(/^#p=([\w-]+)$/);if(!m)return;history.replaceState(null,'',location.pathname);
+  try{const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));
+    const words=(a,ok)=>Array.isArray(a)?a.filter(x=>typeof x==='string'&&ok(x)).slice(0,60):[],p={
+      skills:words(d.skills,()=>true),cities:words(d.cities,x=>REGIONS.includes(x)||CITY_REGION[x]),roles:words(d.roles,x=>ROLES.some(r=>r[0]===x))};
+    if(Number.isInteger(d.yoeMin)&&Number.isInteger(d.yoeMax)){p.yoeMin=d.yoeMin;p.yoeMax=d.yoeMax}
+    if(confirm('לטעון לפרופיל את ההגדרות מהקישור? הכישורים, האזורים, התחומים ושנות הניסיון יוחלפו. ההגשות וההערות לא ישתנו.')){Object.assign(st.profile,p);save()}
+  }catch(e){alert('הקישור אינו תקין')}
+}
 function defaults(){return{jobs:{},favs:{},theme:null,custom:[],lastVisit:0,lastBackup:0,
-  profile:{name:'',goal:10,follow:7,skills:[],cities:[],block:[],roles:[],yoeMin:0,yoeMax:2},tpl:DEFAULT_TPL.map(t=>({...t}))}}
-function load(){let s;try{s=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){s={}}const d=defaults();const o=Object.assign(d,s);o.profile=Object.assign(defaults().profile,s.profile||{});if(!Array.isArray(o.tpl)||!o.tpl.length)o.tpl=d.tpl;return o}
-function save(){try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
+  profile:{name:'',goal:10,follow:7,skills:[],cities:[],block:[],roles:[],yoeMin:0,yoeMax:2,onlyRoles:true,onlyPlaces:true},tpl:DEFAULT_TPL.map(t=>({...t}))}}
+function load(){let s;try{s=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){s={}}const d=defaults();const o=Object.assign(d,s);o.profile=Object.assign(defaults().profile,s.profile||{});if(!Array.isArray(o.tpl)||!o.tpl.length)o.tpl=d.tpl;o.tpl.forEach(t=>t.b=String(t.b||'').replace(', מפתח/ת ג׳וניור בתחילת הדרך',''));return o}
+function save(){try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}queueSync()}
 try{refMap=JSON.parse(localStorage.getItem('jt2_refs')||'{}')}catch(e){}
-function saveRefs(){try{localStorage.setItem('jt2_refs',JSON.stringify(refMap))}catch(e){}}
+function saveRefs(){try{localStorage.setItem('jt2_refs',JSON.stringify(refMap))}catch(e){}queueSync()}
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -522,22 +600,24 @@ function fixMojibake(s){
 }
 function cleanTitle(t){
   t=fixMojibake(String(t||'')).replace(/\s+/g,' ').trim();
-  t=t.replace(/\s*(read more|apply now|לפרטים ←|\(opens in a new tab\)|full-time)\s*/gi,' ').replace(/^apply for /i,'');
+  t=t.replace(/\s*(read more|apply now|לפרטים ←|\(opens in a new tab\)|more details|(?:permanent \| )?(?:full|part)[- ]time|\((?:hybrid|remote)\)|⋅)\s*/gi,' ').replace(/^(apply for |\*)/i,'').replace(/ permanent \| israel$/i,'').trim();
   t=t.replace(/([a-z\)])([A-Z][a-z]+(?: [A-Z][a-z]+)?, (?:Israel|Thailand|IL))/g,'$1 · $2');
+  const cut=t.replace(TITLE_TAIL,'');if(cut.length>=6)t=cut;
+  t=t.replace(/\b(engineer|scientist|analyst|developer) engineering$/i,'$1');
   return t.replace(/\s+/g,' ').trim();
 }
 // only http(s) links are ever rendered (scraped data could contain javascript: URLs)
 const safeUrl=u=>{u=String(u||'').trim();return/^https?:\/\//i.test(u)?u:''};
 function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return 'j'+(h>>>0).toString(36)}
-function dedupKey(j){return(j.company+'|'+j.title).toLowerCase().replace(/[^a-z0-9֐-׿]/g,'')}
+function dedupKey(j){return(j.company+'|'+j.title+'|'+(j.city||'')).toLowerCase().replace(/[^a-z0-9֐-׿]/g,'')}
 const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function wordRe(w){return new RegExp('(^|[^a-z0-9א-ת])'+reEsc(w.toLowerCase())+'($|[^a-z0-9א-ת])','i')}
 
 function enrichOne(r,custom){
   const title=cleanTitle(r.title),j={...r,title,custom:!!custom,url:safeUrl(r.url)};
-  const text=title+' '+(r.url||'')+' '+(r.location&&!/^israel$/i.test(r.location)?r.location:'');
+  const text=fixMojibake(String(r.title||''))+' '+(r.url||'')+' '+(r.location&&!/^israel$/i.test(r.location)?r.location:'');
   j.id=r.id||hash(r.url||dedupKey(j));
-  j.roles=ROLES.filter(([,re])=>re.test(text)).map(([n])=>n);
+  j.roles=ROLES.filter(([n,re])=>re.test(n==='דאטה'?title:text)).map(([n])=>n);
   j.skills=Array.isArray(r.skills)?r.skills.map(String):[];
   j.levels=LEVELS.filter(([,re])=>re.test(text)).map(([n])=>n);
   const SEN={student:'סטודנט',junior:'ג׳וניור',mid:'מיד',senior:'בכיר',lead:'בכיר'};
@@ -548,8 +628,9 @@ function enrichOne(r,custom){
   if(!j.city)j.city=j.region||'לא צוין';
   j.date=new Date(r.discovered_at||0);
   const ym=title.match(/(\d{1,2})\s*\+?\s*(?:-\s*\d+\s*)?(?:years|yrs|שנות|שנים)/i);j.yoe=Number.isInteger(r.min_yoe)?r.min_yoe:ym?+ym[1]:null;
-  j.baseNoise=!custom&&(NOISE.test(title)||title.length<6||NON_TECH.test(title)||j.region==='חו"ל');
-  j.baseWhy=j.region==='חו"ל'?'מחוץ לישראל':NON_TECH.test(title)?'תפקיד לא טכני':'נראה כמו דף כללי';
+  const sentence=/[.?!]$/.test(title)&&title.split(' ').length>=7;
+  j.baseNoise=!custom&&(sentence||NOISE.test(title)||(title.length<6&&!isData(title))||(NON_TECH.test(title)&&!isData(title))||j.region==='חו"ל');
+  j.baseWhy=j.region==='חו"ל'?'מחוץ לישראל':!isData(title)&&NON_TECH.test(title)?'תפקיד לא טכני':'נראה כמו דף כללי';
   return j;
 }
 function enrich(raw){
@@ -560,7 +641,7 @@ function enrich(raw){
     const same=(byUrl.get(j.url)||[]);
     // same link + same title (one with a city suffix, one without) = the same job listed twice
     const twin=same.find(o=>{const a=norm(o.title),b=norm(j.title);return a&&b&&(a.startsWith(b)||b.startsWith(a))});
-    if(twin){if(twin.city==='לא צוין'&&j.city!=='לא צוין'){twin.city=j.city;twin.region=j.region}continue}
+    if(twin){if(norm(j.title).length<norm(twin.title).length)twin.title=j.title;if(twin.city==='לא צוין'&&j.city!=='לא צוין'){twin.city=j.city;twin.region=j.region}continue}
     // one link shared by different jobs (e.g. a single application form): give each its own id
     if(ids.has(j.id))j.id=hash((j.url||'')+'|'+j.title);
     ids.add(j.id);same.push(j);if(j.url)byUrl.set(j.url,same);seen.set(k,j)}
@@ -572,14 +653,17 @@ function rebuild(){jobs=enrich(rawJobs);scoreAll()}
 // התאמת רמת הניסיון של המשרה לטווח שהמשתמש בחר
 function levelFit(j,mn,mx){
   const L=j.levels,jr=L.some(l=>JUNIOR_LV.includes(l)),mid=L.includes('מיד'),sr=L.includes('בכיר'),stu=L.includes('סטודנט');
-  if(j.yoe!=null){if(j.yoe>mx+1)return{d:-30,mismatch:true,why:`דורשת ${j.yoe}+ שנות ניסיון`};if(j.yoe>=mn)return{d:25,why:`דורשת ${j.yoe} שנות ניסיון, בטווח שלך`};return{d:5,why:`דורשת ${j.yoe} שנות ניסיון`}}
+  if(j.yoe!=null){if(j.yoe>mx+(mn<3?1:0))return{d:-30,mismatch:true,why:`דורשת ${j.yoe}+ שנות ניסיון`};if(j.yoe>=mn)return{d:25,why:`דורשת ${j.yoe} שנות ניסיון, בטווח שלך`};return{d:mn>=3?-15:5,mismatch:mn>=3,why:`דורשת רק ${j.yoe} שנות ניסיון`}}
   if(mx<=2){if(sr&&!jr)return{d:-30,mismatch:true,why:'נראית כמשרה בכירה'};if(jr)return{d:20,why:'מתאים לרמה: '+L.filter(l=>JUNIOR_LV.includes(l)).join(', ')};return{d:0}}
-  if(mn>=5){if(stu||(jr&&!sr))return{d:-30,mismatch:true,why:'משרה לג׳וניורים'};if(sr)return{d:20,why:'משרה בכירה'};if(mid)return{d:10};return{d:5}}
+  if(mn>=3&&(stu||(jr&&!sr)))return{d:-30,mismatch:true,why:'משרה לג׳וניורים'};
+  if(mn>=5){if(sr)return{d:20,why:'משרה בכירה'};if(mid)return{d:10};return{d:5}}
   if(stu&&mn>=1)return{d:-25,mismatch:true,why:'משרת סטודנט'};
   if(mid)return{d:20,why:'משרה ברמת ביניים'};if(sr)return{d:mx>=5?10:-15,why:'משרה בכירה'};if(jr)return{d:mn<=1?15:0};return{d:10};
 }
 const placeMatch=(j,pl)=>pl===j.city||pl===j.region;
 const inMyPlaces=j=>st.profile.cities.some(pl=>placeMatch(j,pl));
+// בלי עיר ידועה המשרה נשארת, עם סימון. אזור כללי מתאים אם נבחרה בו עיר כלשהי
+const farAway=j=>j.city!=='לא צוין'&&!inMyPlaces(j)&&!(j.city===j.region&&st.profile.cities.some(c=>CITY_REGION[c]===j.region));
 const yoeLabel=()=>{const p=st.profile,o=YOE_OPTS.find(([a,b])=>a===p.yoeMin&&b===p.yoeMax);return o?o[2]:`${p.yoeMin}–${p.yoeMax} שנים`};
 function scoreAll(){
   const p=st.profile,skillRes=p.skills.map(s=>[s,wordRe(s)]);
@@ -587,11 +671,13 @@ function scoreAll(){
     const t=j.title+' '+j.url+' '+j.skills.join(' , ');
     let sc=30,why=[];
     const lv=levelFit(j,p.yoeMin,p.yoeMax);sc+=lv.d;if(lv.why)why.push(lv.why);
-    j.noise=j.baseNoise||(!j.custom&&!!lv.mismatch);j.noiseWhy=j.baseNoise?j.baseWhy:lv.why;
+    const rh=j.roles.filter(r=>p.roles.includes(r));
+    // רק משרות שעוד לא טופלו מוסתרות: מה ששמרת או הגשת נשאר תמיד
+    j.noiseWhy=stOf(j)!=='new'||j.custom?'':j.baseNoise?j.baseWhy:lv.mismatch?lv.why:p.onlyRoles&&p.roles.length&&!rh.length?'מחוץ לתחומים שבחרת':p.onlyPlaces&&p.cities.length&&farAway(j)?'מחוץ לאזורים שבחרת':'';
+    j.noise=!!j.noiseWhy;
     j.gone=!j.noise&&!!j.closed_at&&stOf(j)==='new';if(j.gone){j.noise=true;j.noiseWhy='המשרה נסגרה'}
     const hit=skillRes.filter(([,re])=>re.test(t)).map(([s])=>s);j.hit=hit;
     if(hit.length){sc+=Math.min(30,hit.length*15);why.push('כישורים: '+hit.join(', '))}
-    const rh=j.roles.filter(r=>p.roles.includes(r));
     if(rh.length){sc+=15;why.push('תחום מועדף: '+rh.join(', '))}
     else if(p.roles.length&&j.roles.length)sc-=10;
     if(inMyPlaces(j)){sc+=10;why.push('מיקום מועדף')}
@@ -607,7 +693,7 @@ const stOf=j=>(st.jobs[j.id]||{}).s||'new';
 function setStatus(id,s){
   const o=rec(id);if(o.s===s)return;o.s=s;o.t=Date.now();(o.h||(o.h=[])).push([s,o.t]);
   if(s==='applied'&&!o.applied)o.applied=today();
-  if((jobs.find(j=>j.id===id)||{}).closed_at)scoreAll();
+  scoreAll();
   if(s==='applied'&&!o.next){o.next=addDays(today(),st.profile.follow);o.nextText='פולואפ על ההגשה'}
   save();
 }
@@ -624,6 +710,7 @@ function ago(d){const h=(Date.now()-d)/36e5;if(h<1)return'לפני פחות מש
 function relDay(ds){const n=daysTo(ds);return n===0?'היום':n===1?'מחר':n===-1?'אתמול':n<0?`לפני ${-n} ימים`:`בעוד ${n} ימים`}
 
 async function init(){
+  applySetupLink();
   if(st.theme)document.documentElement.dataset.theme=st.theme;
   const gh=location.hostname.match(/^([^.]+)\.github\.io$/i),repo=location.pathname.split('/')[1];
   for(const u of[gh&&repo&&`https://raw.githubusercontent.com/${gh[1]}/${repo}/data/seen_jobs.json`,'seen_jobs.json'].filter(Boolean)){
@@ -635,7 +722,7 @@ async function init(){
     if(n){$('#welcome').innerHTML=`👋 ברוך שובך! נוספו <b>${n}</b> משרות חדשות מאז הביקור הקודם (${ago(prevVisit)}). <button class="btn sm" id="showSince">הצג רק אותן</button>`;$('#welcome').classList.remove('hide')}}
   else{$('#welcome').innerHTML='👋 ברוך הבא! כדאי להתחיל בלשונית <b>⚙️ הפרופיל שלי</b> ולבחור את <b>שנות הניסיון</b> שלך ולהוסיף כישורים, מיקומים ותחומים, כדי שהמשרות ימוינו לפי ההתאמה אליך.';$('#welcome').classList.remove('hide')}
   st.lastVisit=Date.now();save();
-  renderAll();
+  renderAll();syncNow();
 }
 function setup(){
   const fill=(sel,arr)=>{const el=$(sel);const cur=el.value;el.length=1;arr.forEach(v=>el.add(new Option(v,v)));el.value=cur};
@@ -711,9 +798,10 @@ function card(j){
       ${isUnseen(j)?'<span class="tag t-new">חדש מאז הביקור</span>':isFresh(j)?'<span class="tag t-new">חדש!</span>':''}${j.custom?'<span class="tag">נוספה ידנית</span>':''}<span title="${fmtDate(j.date)}">${ago(j.date)}</span></div>
     <h3 data-a="open" dir="auto">${esc(j.title)}</h3>
     <div class="meta"><span class="match ${matchCls(j.score)}" title="${esc(j.why.join(' · ')||'הוסף כישורים בפרופיל לשיפור הדיוק')}">התאמה ${j.score}%</span>
-      ${j.levels.map(l=>`<span class="tag t-lvl">${l}</span>`).join('')}${j.roles.map(r=>`<span class="tag t-role">${esc(r)}</span>`).join('')}
+      ${j.yoe!=null?`<span class="tag t-lvl">${j.yoe}+ שנים</span>`:''}${j.levels.map(l=>`<span class="tag t-lvl">${l}</span>`).join('')}${j.yoe==null&&!j.custom?'<span class="tag t-warn">ניסיון לא צוין</span>':''}${j.city==='לא צוין'?'<span class="tag t-warn">מיקום לא צוין</span>':''}${j.roles.map(r=>`<span class="tag t-role">${esc(r)}</span>`).join('')}
       ${j.noise?`<span class="tag t-bad">⚠ ${esc(j.noiseWhy)}</span>`:j.closed_at?'<span class="tag t-bad">🔒 המשרה נסגרה</span>':''}</div>
     ${j.skills.length?`<div class="meta">${skillTags(j,6)}</div>`:''}
+    ${j.requirements?`<p class="snip" dir="auto">${esc(j.requirements)}</p>`:''}
     ${ref||o.contact?`<div class="meta"><span class="tag t-warn">👥 ${esc(o.contact||ref.referral_contact)}${ref&&ref.referral_type&&!o.contact?' ('+esc(ref.referral_type)+')':''}</span></div>`:''}
     ${o.next&&!['rejected','dismissed','offer'].includes(s)?`<div class="meta"><span class="tag ${daysTo(o.next)<0?'t-bad':daysTo(o.next)===0?'t-warn':''}">⏰ ${esc(o.nextText||'צעד הבא')}: ${relDay(o.next)}</span></div>`:''}
     ${o.n?`<div class="meta" style="color:var(--text)">📝 ${esc(o.n.slice(0,120))}${o.n.length>120?'…':''}</div>`:''}
@@ -748,6 +836,8 @@ function openJob(id){
     ${j.closed_at?`<div class="alert" style="margin:8px 0">🔒 המשרה כבר לא מופיעה באתר החברה (זוהה ב-${fmtDate(j.closed_at)})</div>`:''}
     ${j.skills.length?`<div class="meta" style="margin-bottom:6px">${skillTags(j,99)}</div>`:''}
     ${j.experience&&/[א-ת]/.test(j.experience)?`<div class="meta" style="margin-bottom:6px">🎓 ${esc(j.experience)}</div>`:''}
+    ${j.about?`<p class="desc" dir="auto">${esc(j.about)}</p>`:''}
+    ${j.requirements?`<b style="font-size:14px">📋 דרישות</b><ul class="desc" dir="auto">${j.requirements.split('\n').map(x=>`<li>${esc(x.replace(/^[•·*\-–]\s*/,''))}</li>`).join('')}</ul>`:j.custom?'':'<p class="hint">הדרישות לא נקראו מאתר החברה. הן מופיעות בקישור למשרה.</p>'}
     ${ref?`<div class="alert" style="margin:8px 0">👥 רפרל מהרשימה: <b>${esc(ref.referral_contact)}</b> ${esc(ref.referral_type||'')}</div>`:''}
     <div class="form" style="margin-top:10px">
       <label>סטטוס<select data-f="s">${STATUSES.map(x=>`<option value="${x.k}" ${x.k===stOf(j)?'selected':''}>${x.e} ${x.l}</option>`).join('')}</select></label>
@@ -847,7 +937,7 @@ function renderTasks(){
   const hi=jobs.filter(j=>!j.noise&&!j.blocked&&stOf(j)==='new'&&j.score>=70);
   if(hi.length)sug.push(`🎯 <b>${hi.length}</b> משרות עם התאמה גבוהה שעדיין לא טיפלת בהן. <a href="#" data-goto="match">להציג</a>`);
   if(!st.profile.skills.length)sug.push('🧠 עוד לא הגדרת כישורים בפרופיל. בלי זה ציון ההתאמה פחות מדויק. <a href="#" data-goto="profile">לפרופיל</a>');
-  if(Date.now()-(st.lastBackup||0)>14*DAY&&Object.keys(st.jobs).length>3)sug.push('💾 לא גיבית יותר משבועיים. כדאי להוריד גיבוי כדי לא לאבד את המעקב.');
+  if(!sy.token&&Date.now()-(st.lastBackup||0)>14*DAY&&Object.keys(st.jobs).length>3)sug.push('💾 לא גיבית יותר משבועיים. כדאי להוריד גיבוי כדי לא לאבד את המעקב.');
   $('#suggest').innerHTML=sug.length?sug.map(s=>`<p style="margin:0 0 10px">${s}</p>`).join(''):'<p style="color:var(--muted);margin:0">הכל מסודר 👌</p>';
   const ivs=t.filter(x=>x.iv);
   $('#interviews').innerHTML=ivs.length?ivs.map(x=>`<div class="task"><div class="when">${relDay(x.date)}</div><div><b>${esc(x.j.company)}</b><small>${esc(x.text)} · ${esc(x.j.title)}</small></div></div>`).join(''):'<p style="color:var(--muted);margin:0">אין ראיונות מתוכננים. תאריך ראיון מגדירים בפרטי המשרה.</p>';
@@ -1076,11 +1166,12 @@ function renderProfile(){
   const p=st.profile;$('#pName').value=p.name;
   const yi=YOE_OPTS.findIndex(([a,b])=>a===p.yoeMin&&b===p.yoeMax);
   $('#pYoe').innerHTML=YOE_OPTS.map((o,i)=>`<option value="${i}">${o[2]}</option>`).join('')+(yi<0?'<option value="" selected>טווח מותאם</option>':'');if(yi>=0)$('#pYoe').value=yi;
-  $('#pYoeMin').value=p.yoeMin;$('#pYoeMax').value=p.yoeMax;$('#pGoal').value=p.goal;$('#pFollow').value=p.follow;
+  $('#pYoeMin').value=p.yoeMin;$('#pYoeMax').value=p.yoeMax;$('#pGoal').value=p.goal;$('#pFollow').value=p.follow;$('#pOnlyRoles').checked=p.onlyRoles;$('#pOnlyPlaces').checked=p.onlyPlaces;
   const tags=(el,arr,key)=>$(el).innerHTML=arr.map((x,i)=>`<span data-k="${key}" data-i="${i}" title="הסרה">${esc(x)} ✕</span>`).join('')||'<small style="color:var(--muted)">עדיין ריק</small>';
   tags('#skillsTags',p.skills,'skills');tags('#cityTags',p.cities,'cities');tags('#blockTags',p.block,'block');
   $('#roleTags').innerHTML=ROLES.map(r=>`<button class="chip ${p.roles.includes(r[0])?'on':''}" data-role="${esc(r[0])}">${esc(r[0])}</button>`).join('');
 }
+['Roles','Places'].forEach(k=>$('#pOnly'+k).onchange=e=>{st.profile['only'+k]=e.target.checked;profChanged()});
 function syncYoeSelect(){const p=st.profile,yi=YOE_OPTS.findIndex(([a,b])=>a===p.yoeMin&&b===p.yoeMax);
   $('#fYoe').innerHTML=YOE_OPTS.map((o,i)=>`<option value="${i}">🎓 ניסיון: ${o[2]}</option>`).join('')+(yi<0?`<option value="" selected>🎓 ניסיון: ${p.yoeMin}–${p.yoeMax} שנים</option>`:'');if(yi>=0)$('#fYoe').value=yi}
 function profChanged(){save();scoreAll();if(view==='profile')renderProfile();$('#yoeBadge').textContent=yoeLabel();syncYoeSelect()}
@@ -1160,14 +1251,18 @@ $('#aSave').onclick=()=>{
 // modals
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m||e.target.matches('[data-close]')){m.classList.remove('on');if(m.id==='jobModal'){openId=null;renderAll()}}}));
 $('#refBtn').onclick=()=>{refStatus();$('#refModal').classList.add('on')};
-$('#dataBtn').onclick=()=>{$('#backupAge').textContent=st.lastBackup?'הגיבוי האחרון: '+fmtDate(st.lastBackup):'עדיין לא בוצע גיבוי';$('#dataModal').classList.add('on')};
+$('#syOn').onclick=()=>{const t=$('#syToken').value.trim();if(!t)return;sy={token:t};saveSy();$('#syToken').value='';syncNow()};
+$('#syNow').onclick=syncNow;
+$('#syStop').onclick=()=>{sy={};localStorage.removeItem('jt2_sync');syStatus('המכשיר נותק. הנתונים נשארו כאן וגם ב-Gist.')};
+document.addEventListener('visibilitychange',syncNow); // coming back: get the other device's changes; leaving: send ours
+$('#dataBtn').onclick=()=>{syStatus();$('#backupAge').textContent=st.lastBackup?'הגיבוי האחרון: '+fmtDate(st.lastBackup):'עדיין לא בוצע גיבוי';$('#dataModal').classList.add('on')};
 function refStatus(){const n=Object.keys(refMap).length;$('#refStatus').textContent=n?`✅ נטענו ${n} חברות עם רפרל`:'לא נטענו רפרלים'}
 $('#refFile').onchange=e=>readFile(e.target,d=>{refMap={};(Array.isArray(d)?d:[]).forEach(x=>x&&x.name&&(refMap[x.name.toLowerCase()]=x));saveRefs();scoreAll();refStatus();renderAll();toast('הרפרלים נטענו')});
-$('#refClear').onclick=()=>{if(!confirm('למחוק את רשימת הרפרלים?'))return;refMap={};try{localStorage.removeItem('jt2_refs')}catch(e){}scoreAll();refStatus();renderAll()};
+$('#refClear').onclick=()=>{if(!confirm('למחוק את רשימת הרפרלים?'))return;refMap={};saveRefs();scoreAll();refStatus();renderAll()};
 $('#backup').onclick=()=>{st.lastBackup=Date.now();save();download(JSON.stringify({state:st,refs:refMap},null,1),`job-search-backup-${today()}.json`,'application/json');$('#backupAge').textContent='הגיבוי האחרון: עכשיו'};
 $('#restore').onchange=e=>readFile(e.target,d=>{if(!d.state){toast('זה לא קובץ גיבוי');return}
   if(!confirm('השחזור יחליף את כל הנתונים הנוכחיים בדפדפן. להמשיך?'))return;
-  localStorage.setItem(LS,JSON.stringify(d.state));st=load();refMap=d.refs||{};saveRefs();rebuild();setup();renderAll();toast('שוחזר בהצלחה')});
+  localStorage.setItem(LS,JSON.stringify(d.state));st=load();refMap=d.refs||{};saveRefs();rebuild();setup();renderAll();queueSync();toast('שוחזר בהצלחה')});
 $('#themeBtn').onclick=()=>{const dark=matchMedia('(prefers-color-scheme: dark)').matches;const cur=document.documentElement.dataset.theme||(dark?'dark':'light');st.theme=cur==='dark'?'light':'dark';document.documentElement.dataset.theme=st.theme;save()};
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){document.querySelectorAll('.modal.on').forEach(m=>m.classList.remove('on'));if(openId){openId=null;renderAll()}return}

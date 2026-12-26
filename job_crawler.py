@@ -424,6 +424,8 @@ JOB_URL_HINT_REGEX = re.compile(
 AGENCY_CATEGORY_REGEX = re.compile(
     r"(dialog\.co\.il/high-tech/jobs/|"  # career articles per role, not vacancies
     r"gotfriends\.co\.il/jobslobby/|"
+    r"comblack\.co\.il/categories/|"
+    r"aman(?:-global\.com|\.co\.il)/careers/[a-z0-9\-]+/?$|"
     r"nisha\.co\.il/positions/[a-z\-]+/?$|"
     r"alljobs\.co\.il/search|"
     r"experis\.co\.il/search)",
@@ -509,6 +511,31 @@ NON_TECH_ANALYST_TITLE_REGEX = re.compile(
     r"\b(?:performance|decision|business|product|marketing|financial|sales)\s+analyst\b",
     re.IGNORECASE,
 )
+
+# Data and BI roles pass even when a general rule below would drop them ("Data Platform Engineer", "BI Manager", "DBA")
+DATA_WORD_REGEX = re.compile(
+    r"\b(?:data|databases?|bi|business intelligence|dwh|etl|elt|sql|analytics|tableau|qlik\w*|power\s?bi|talend|ssis|informatica)\b|"
+    r"דאטה|נתונים|מערכות מידע",
+    re.IGNORECASE,
+)
+DATA_ROLE_NOUN_REGEX = re.compile(
+    r"\b(?:developer|engineer|architect|administrator|specialist|consultant|expert|manager|director|lead|leader|head|analyst|scientist|modeler)\b|"
+    r"מפתח|מתכנת|תוכנית|מהנדס|מנהל|ראש צוות|ראשת צוות|מיישם|מיישמ|מומחה|מומחית|יועץ|יועצת|אנליסט|מנתח",
+    re.IGNORECASE,
+)
+DATA_TITLE_REGEX = re.compile(r"\bdba\b|\b(?:business|product|systems?)\s+analyst\b|אנליסט", re.IGNORECASE)
+NOT_DATA_TITLE_REGEX = re.compile(
+    r"\bdata[\s-]*(?:cent(?:er|re)s?|entry|path|plane|protection|privacy|security|communications?)\b|\b(?:counsel|sales|account|marketing manager|recruit\w*|soc|osint|credit|video analytics)\b|סייבר|אשראי|תקציב|שוק ההון",
+    re.IGNORECASE,
+)
+
+
+def is_data_title(title):
+    title = str(title or "")
+    if NOT_DATA_TITLE_REGEX.search(title):
+        return False
+    return bool(DATA_TITLE_REGEX.search(title) or (DATA_WORD_REGEX.search(title) and DATA_ROLE_NOUN_REGEX.search(title)))
+
 
 NON_ENGINEERING_POLICY_TITLE_REGEX = re.compile(
     r"\bpolicy\s+researcher\b|\btechnical\s+policy\b",
@@ -954,9 +981,9 @@ def try_ats_api_scrape(company_info, url):
             pass
 
     # 4. Lever API
-    if "jobs.lever.co" in host and path_parts:
+    if host in ("jobs.lever.co", "jobs.eu.lever.co") and path_parts:
         slug = path_parts[0]
-        api_url = f"https://api.lever.co/v0/postings/{slug}?mode=json"
+        api_url = f"https://{host.replace('jobs.', 'api.', 1)}/v0/postings/{slug}?mode=json"
         try:
             r = requests.get(api_url, timeout=10)
             if r.status_code == 200:
@@ -1245,7 +1272,7 @@ def find_embedded_ats_urls(html):
     for match in EMBEDDED_ATS_REGEX.findall(text):
         url = re.sub(r"embed/job_board(?:/js)?\?for=", "", match)
         url = url.replace("boards-api.greenhouse.io/v1/boards/", "boards.greenhouse.io/")
-        url = url.replace("api.lever.co/v0/postings/", "jobs.lever.co/")
+        url = url.replace("api.lever.co/v0/postings/", "jobs.lever.co/").replace("api.eu.lever.co/v0/postings/", "jobs.eu.lever.co/")
         url = url.replace("api.ashbyhq.com/posting-api/job-board/", "jobs.ashbyhq.com/")
         if url.lower() not in (u.lower() for u in found):
             found.append(url)
@@ -1280,16 +1307,21 @@ def try_embedded_ats(company_info, html):
 
 def is_title_candidate(title, url=""):
     t = title.strip()
-    if len(t) < 4 or len(t) > 130:
+    if (len(t) < 4 and t.upper() != "DBA") or len(t) > 130:
         return False
     if NAV_EXCLUDE_REGEX.match(t):
         return False
-    if MARKETING_TITLE_REGEX.search(t):
+    if t[-1] in ".?!" and len(t.split()) >= 7:
+        return False  # a sentence from the description, not a title
+    is_data = is_data_title(t)
+    if MARKETING_TITLE_REGEX.search(t) and not is_data:
         return False
     if NON_JOB_URL_PATTERNS.search(url):
         return False
     if AGENCY_CATEGORY_REGEX.search(url):
         return False
+    if is_data:
+        return not is_seniority_title(t)
     if NON_TECH_ANALYST_TITLE_REGEX.search(t):
         return False
     if NON_ENGINEERING_POLICY_TITLE_REGEX.search(t):
@@ -1325,8 +1357,10 @@ def extract_candidates_from_soup(soup, base_url, company_info):
 
         title = raw_title
         heading_in_link = a.find(["h2", "h3", "h4"])
-        if heading_in_link and re.search(r"\b(?:Category|Posted|Job ID):", raw_title):
-            title = heading_in_link.get_text(separator=" ", strip=True)
+        if heading_in_link:  # the rest of the card is the department, city and button
+            heading = heading_in_link.get_text(separator=" ", strip=True)
+            if re.search(r"\b(?:Category|Posted|Job ID):", raw_title) or is_title_candidate(heading, urljoin(base_url, href)):
+                title = heading
         parent_context = a.parent.get_text(separator=" ", strip=True) if a.parent else ""
         page_location = "Unspecified"
 
@@ -1404,6 +1438,12 @@ def extract_candidates_from_soup(soup, base_url, company_info):
     return found_candidates
 
 
+def fix_encoding(resp):
+    """Without a declared charset requests assumes Latin-1, which garbles Hebrew pages."""
+    if resp.encoding == "ISO-8859-1":
+        resp.encoding = resp.apparent_encoding
+
+
 def scrape_single_company(company_info):
     name = company_info["name"]
     url = (
@@ -1443,6 +1483,7 @@ def scrape_single_company(company_info):
             return name, False, [], f"Blocked by server (HTTP {resp.status_code})", company_info, "unknown"
         if resp.status_code != 200:
             return name, False, [], f"HTTP error {resp.status_code}", company_info, "unknown"
+        fix_encoding(resp)
         if "challenge-running" in resp.text or "cf-browser-verification" in resp.text:
             return name, False, [], "Cloudflare bot challenge detected", company_info, "unknown"
 
@@ -1554,6 +1595,9 @@ def scrape_spa_with_playwright(failed_list, companies_by_name, diagnostics=None)
     return recovered_candidates, still_failed
 
 
+OTHER_JOBS_REGEX = re.compile(r"^(?:משרות נוספות|משרות דומות|(?:similar|related|other|more) (?:jobs|positions|openings))\b.{0,30}$", re.IGNORECASE)
+
+
 def extract_clean_text_from_soup(soup):
     extracted_text = ""
     detected_loc = "Unspecified"
@@ -1600,6 +1644,8 @@ def extract_clean_text_from_soup(soup):
                 desc = js_data.get("description", "")
                 if desc:
                     clean_desc = BeautifulSoup(desc, "html.parser").get_text(separator="\n", strip=True)
+                    if re.search(r"</?(?:li|ul|p|br)\b", clean_desc):  # HTML that was escaped twice
+                        clean_desc = BeautifulSoup(clean_desc, "html.parser").get_text(separator="\n", strip=True)
                     if len(clean_desc) > 200:
                         extracted_text = clean_desc[:6000]
                         break
@@ -1623,10 +1669,13 @@ def extract_clean_text_from_soup(soup):
             detected_loc = " / ".join(loc_candidates[:2])
 
     if not extracted_text:
-        for elem in soup(["script", "style", "nav", "footer", "noscript", "svg"]):
+        for elem in soup(["script", "style", "nav", "footer", "noscript", "svg", "select"]) + soup.find_all("ul", class_=re.compile("menu", re.I)):
             elem.decompose()
         body_text = soup.get_text(separator="\n", strip=True)
         lines = [line.strip() for line in body_text.splitlines() if len(line.strip()) > 3]
+        # other vacancies below the posting would add their skills and years to it
+        other = next((i for i, line in enumerate(lines) if OTHER_JOBS_REGEX.match(line) and len("".join(lines[:i])) > 500), None)
+        lines = lines[:other]
         extracted_text = "\n".join(lines)[:6000]
 
     return extracted_text, detected_loc
@@ -1664,6 +1713,7 @@ def fetch_job_details(job):
     try:
         r = requests.get(url, headers=HEADERS, timeout=8)
         if r.status_code == 200:
+            fix_encoding(r)
             soup = BeautifulSoup(r.text, "html.parser")
             extracted_text, extracted_loc = extract_clean_text_from_soup(soup)
             if extracted_loc != "Unspecified":
@@ -1877,7 +1927,7 @@ NON_SOFTWARE_TITLE_REGEX = re.compile(
     r"\b(?:mechanical|mechatronics?|hydraulic|civil|chemical|process engineer|manufacturing|maintenance|industrial|actuarial|tax|legal|"
     r"accountant|accounting|bookkeep\w*|payroll|economist|treasury|kyc|fraud analyst|credit|buyer|purchasing|planner|warehouse|technician|"
     r"customer experience|aerodynamics?|aeromechanics|structural|physicist|physics|materials|ndi|environmental|flight test|"
-    r"power supply|electrical design|(?<!software )quality engineer|account manager|project manager|product manager|product specialist|office)\b|"
+    r"power supply|electrical design|(?<!software )quality engineer|account manager|project manager|product manager|product specialist|office|data entry|counsel)\b|"
     r"בניין|אזרחי|תהליך|אחזקה|מכונות|מכאני|טכנאי|כלכלן|חשב|שיווק|רכש|ייצור",
     re.IGNORECASE,
 )
@@ -1894,9 +1944,12 @@ SKILLS = {
     "AWS": r"aws", "Azure": r"azure", "GCP": r"gcp|google cloud", "Docker": r"docker", "Kubernetes": r"kubernetes|k8s", "Terraform": r"terraform",
     "Kafka": r"kafka", "Spark": r"spark|databricks", "Airflow": r"airflow", "Snowflake": r"snowflake|bigquery", "Redis": r"redis", "Elasticsearch": r"elastic(?:search)?",
     "PyTorch": r"pytorch", "TensorFlow": r"tensorflow", "Machine Learning": r"machine learning|ml", "Deep Learning": r"deep learning", "LLM": r"llms?|genai|generative ai",
-    "NLP": r"nlp", "Computer Vision": r"computer vision", "Linux": r"linux", "Git": r"git", "Embedded": r"embedded|rtos|firmware", "FPGA": r"fpga|verilog|vhdl",
-    "Selenium": r"selenium|playwright|cypress", "Android": r"android", "iOS": r"ios", "Figma": r"figma", "Tableau": r"tableau|power\s?bi|looker", "Excel": r"excel",
+    "NLP": r"nlp", "Computer Vision": r"computer vision", "Linux": r"linux", "Git": r"git", "Embedded": r"embedded\b(?! (?:analytics|in|within|into|with)\b)|rtos|firmware", "FPGA": r"fpga|verilog|vhdl",
+    "Selenium": r"selenium|playwright|cypress", "Android": r"android", "iOS": r"ios", "Figma": r"figma", "Excel": r"excel",
+    "Power BI": r"power\s?bi", "Tableau": r"tableau", "Qlik": r"qlik\w*", "Looker": r"looker", "SSIS": r"ssis", "SSRS": r"ssrs", "Talend": r"talend", "Informatica": r"informatica",
+    "ETL": r"etl|elt", "DWH": r"dwh|data\s?warehous\w*|מחסן נתונים|מחסני נתונים", "dbt": r"dbt", "Oracle": r"oracle|pl/sql", "SQL Server": r"sql server|mssql|t-sql",
 }
+REPORTING_TOOLS = {"Excel", "Power BI", "Tableau", "Qlik", "Looker"}  # common in non-technical postings too
 SKILL_REGEXES = {name: re.compile(rf"(?<![\w.])(?:{pattern})(?![\w+#])", re.IGNORECASE) for name, pattern in SKILLS.items()}
 
 
@@ -1905,20 +1958,71 @@ HEBREW_TECH_TITLE_REGEX = re.compile(r"מפתח|מתכנת|תוכנה|אלגור
 
 def is_software_title(title, skills):
     """Titles with only a generic noun (analyst, specialist) also need a technical description."""
+    if is_data_title(title):
+        return True
     if NON_SOFTWARE_TITLE_REGEX.search(title):
         return False
-    return bool(CANDIDATE_TITLE_REGEX.search(title) or HEBREW_TECH_TITLE_REGEX.search(title)) or len(set(skills) - {"Excel", "Tableau"}) >= 3
+    return bool(CANDIDATE_TITLE_REGEX.search(title) or HEBREW_TECH_TITLE_REGEX.search(title)) or len(set(skills) - REPORTING_TOOLS) >= 3
 
 
 def extract_skills(text):
     return [name for name, regex in SKILL_REGEXES.items() if regex.search(text or "")]
 
 
+REQUIREMENTS_HEADING_REGEX = re.compile(
+    r"^\W*(?:(?:job|minimum|basic|key|main|role)?\s*(?:requirements|qualifications)|requirements\s*(?:and|&)\s*\w+|required\s+\w+|"
+    r"what\s+(?:you(?:['’]?ll|\s+will)?\s+(?:need|bring|have)|we(?:['’]re|\s+are)\s+looking\s+for|do\s+you\s+need).*|"
+    r"minimum\s+qualifications.*|.*someone\s+who\s+has|all\s+you\s+need\s+is|have\s+you\s+got\s+what\s+it\s+takes|"
+    r"who\s+(?:you\s+are|are\s+you)|about\s+you|you\s+have|(?:דרישות|מה אנחנו מחפשים|מה צריך|כישורים נדרשים|ניסיון נדרש).*)\W*$",
+    re.IGNORECASE,
+)
+SECTION_END_REGEX = re.compile(
+    r"^\W*(?:benefits|perks|what\s+we\s+offer|why\s+\w+|about\s+(?:us|the\s+company|\w+)|responsibilities|what\s+you(?:['’]?ll|\s+will)\s+do|apply|submit|"
+    r"share|equal\s+opportunity|תחומי אחריות|מה אנחנו מציעים|אודות|הגש|שליחת קורות חיים|שתף|משרות נוספות)\b.{0,40}$",
+    re.IGNORECASE,
+)
+
+
+REQUIREMENT_LINE_REGEX = re.compile(
+    r"\b(?:experience|years|degree|proficien\w+|knowledge|expertise|familiarity|fluent)\b|ניסיון|נסיון|שליטה|היכרות|ידע ב|תואר|יתרון|חובה",
+    re.IGNORECASE,
+)
+
+
+def job_summary(text):
+    """A short extract for the site: the opening sentence and the requirements section."""
+    lines = [line.strip() for line in str(text or "").splitlines() if line.strip()]
+    start = next((i for i, line in enumerate(lines) if len(line) < 60 and REQUIREMENTS_HEADING_REGEX.match(line)), None)
+    required, size = [], 0
+    for line in lines[start + 1:] if start is not None else []:
+        if SECTION_END_REGEX.match(line) or size >= 900:
+            break
+        required.append(line if size + len(line) <= 900 else line[:900 - size].rsplit(" ", 1)[0] + "…")
+        size += len(line)
+    if not required:  # no heading we know: the short lines that read like requirements, if there are a few
+        required = [line for line in lines if len(line) <= 250 and REQUIREMENT_LINE_REGEX.search(line)][:8]
+        required = required if len(required) >= 2 else []
+    about = next((line for line in lines[:start] if len(line) >= 80), "")
+    if len(about) > 300:
+        about = about[:300].rsplit(" ", 1)[0] + "…"
+    return {"about": about, "requirements": "\n".join(required)}
+
+
+YEAR_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "ten": 10,
+              "שלוש": 3, "ארבע": 4, "חמש": 5, "שש": 6, "שבע": 7}
+
+
+def digits_for_year_words(line):
+    line = re.sub(r"(ניסיון|נסיון)( של)?( לפחות)? שנה\b", r"\1\2\3 1 שנות", line)
+    line = re.sub(r"\bכ?שנתיים\b", "2 שנות", line)
+    return re.sub(r"\b(" + "|".join(YEAR_WORDS) + r")(?=\+?\s+(?:years?|שנים|שנות)\b)", lambda m: str(YEAR_WORDS[m[1].lower()]), line, flags=re.IGNORECASE)
+
+
 def extract_min_years(text):
     """Highest minimum-experience figure the posting asks for, or None when it states none."""
     found = []
     for line in str(text or "").splitlines():
-        for m in YEARS_REGEX.finditer(line):
+        for m in YEARS_REGEX.finditer(digits_for_year_words(line)):
             years = int(m["n"])
             before, after = m["before"].lower(), m["after"].lower()
             asks = m["more"] or re.search(r"at least|minimum|min\.|לפחות|מינימום", before + after) or re.search(r"experience|ניסיון|נסיון", before + after)
@@ -2012,8 +2116,42 @@ def is_job_closed(url):
         return False
 
 
+def add_job_details(job, text):
+    """Fill what an earlier crawl could not read; known values stay."""
+    job.update(job_summary(text))
+    job["skills"] = extract_skills(f"{job['title']}\n{text}")
+    if job.get("min_yoe") is None:
+        job["min_yoe"] = extract_min_years(text)
+        if job["min_yoe"]:
+            job["experience"] = f"{job['min_yoe']}+ שנות ניסיון"
+    job["seniority"] = job.get("seniority") or classify_seniority(job["title"], job["min_yoe"])
+
+
+def complete_known_jobs(seen_jobs, limit=300):
+    """Read the pages of open jobs saved before summaries existed, data roles first, some in every run."""
+    missing = [j for j in seen_jobs if not j.get("closed_at") and "requirements" not in j]
+    missing = sorted(missing, key=lambda j: not is_data_title(j["title"]))[:limit]
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        pages = list(executor.map(lambda j: fetch_job_details({"url": j["url"]}).get("requirements_text", ""), missing))
+    for job, text in zip(missing, pages):
+        if has_meaningful_job_details(text):
+            add_job_details(job, text)
+        else:
+            job["requirements"] = ""  # tried; the page does not show it without a browser
+    print(f"[*] Read details of {sum(1 for j in missing if j['requirements'])} of {len(missing)} saved jobs that had none.")
+
+
 def update_known_jobs(seen_jobs, candidates):
     """Set closed_at on postings that disappeared; reopen and complete the ones still listed."""
+    # a link that holds one job, before and now, is the same job even if its title is read differently
+    titles, saved = {}, {}
+    for c in candidates:
+        titles.setdefault((c["company"], c["url"]), set()).add(c["title"])
+    for job in seen_jobs:
+        saved.setdefault((job["company"], job["url"]), []).append(job)
+    for link, same_link in saved.items():
+        if len(same_link) == 1 and len(titles.get(link, ())) == 1:
+            same_link[0]["title"] = next(iter(titles[link]))
     listed = {compute_job_hash(c["company"], c["title"], c["url"]): c for c in candidates}
     # these sites answer 200 for a removed job too, but their list is complete: not listed means closed
     fully_listed = {urlparse(c["url"]).netloc for c in candidates} & set(SITE_JSON_READERS)
@@ -2023,11 +2161,8 @@ def update_known_jobs(seen_jobs, candidates):
         if candidate:
             job.pop("closed_at", None)
             text = candidate.get("requirements_text", "")
-            if "skills" not in job and has_meaningful_job_details(text):
-                job["skills"] = extract_skills(f"{job['title']}\n{text}")
-                if job.get("min_yoe") is None:
-                    job["min_yoe"] = extract_min_years(text)
-                job["seniority"] = job.get("seniority") or classify_seniority(job["title"], job["min_yoe"])
+            if not job.get("requirements") and has_meaningful_job_details(text):
+                add_job_details(job, text)
         elif not job.get("closed_at"):
             if urlparse(job["url"]).netloc in fully_listed:
                 job["closed_at"] = datetime.now(timezone.utc).isoformat()
@@ -2364,6 +2499,7 @@ def main():
     diagnostics["filtering"]["candidate_links_found"] = len(direct_candidates)
 
     update_known_jobs(seen_jobs, direct_candidates)
+    complete_known_jobs(seen_jobs)
 
     unique_candidates = []
     candidate_hashes = set()
@@ -2507,6 +2643,7 @@ def main():
                             "min_yoe": min_years,
                             "seniority": seniority,
                             "skills": extract_skills(f"{job['title']}\n{text}"),
+                            **job_summary(text),
                             "discovered_at": datetime.now(timezone.utc).isoformat()
                         }
                         confirmed_new_jobs.append(entry)

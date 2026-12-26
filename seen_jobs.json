@@ -25050,8 +25050,7 @@
     "skills": [
       "Java"
     ],
-    "discovered_at": "2026-12-22T17:06:01.210701+00:00",
-    "closed_at": "2026-12-23T14:03:24.091022+00:00"
+    "discovered_at": "2026-12-22T17:06:01.210701+00:00"
   },
   {
     "company": "wolt",
@@ -26985,5 +26984,18 @@
       "Linux"
     ],
     "discovered_at": "2026-12-25T14:08:14.046542+00:00"
+  },
+  {
+    "company": "FLEX",
+    "title": "DFM Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Migdal Ha-Emek, Israel, Israel",
+    "url": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/Israel-Migdal-Ha-Emek/DFM-Engineer_WD230440?source=Flex_Career_Site",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [],
+    "discovered_at": "2026-12-26T13:26:53.948815+00:00"
   }
 ]

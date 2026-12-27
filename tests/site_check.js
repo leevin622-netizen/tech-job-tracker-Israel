@@ -26,6 +26,11 @@ assert.deepEqual(J['BI Developer'].miss, []);  // an advantage is not a gap
 assert.deepEqual(J['Data Engineer'].miss, ['Python', 'AWS']);
 assert(J['BI Developer'].score > J['Data Engineer'].score + 20 && J['BI Developer'].score <= 100);
 assert(J['Data Scientist'].noise && J['BI Analyst (Temporary)'].noise && !J['Data Engineer'].noise);
+const py = (skills, req) => { api.st.profile.skills = skills; const r = api.run([job('BI Developer', ['SQL', 'Python'], req, 'Haifa, Israel', 1)])['BI Developer']; return [r.score, r.why.includes('Python חובה')]; };
+const [must, plus, none, known] = [py(['SQL'], 'SQL\nPython'), py(['SQL'], 'SQL\nPython - an advantage'), py(['SQL'], ''), py(['SQL', 'Python'], 'SQL\nPython')];
+assert.deepEqual([must[1], plus[1], none[1], known[1]], [true, false, false, false]);
+assert.equal(none[0] - must[0], 15);  // same tools; only a stated requirement costs points
+api.st.profile.skills = ['SQL', 'Power BI'];
 const K = api.run([job('BI Developer', ['SQL', 'Informatica'], 'SQL\nיתרון משמעותי\nInformatica\nהגשת מועמדות:\nטלפון', 'Haifa, Israel', 1)])['BI Developer'];
 assert.deepEqual([K.miss, K.requirements.split('\n').length], [[], 3]);  // below an "advantage" heading; the form is cut
 api.run([job('BI Developer', ['SQL', 'Power BI', 'Python'], 'SQL, Power BI, Python\nBuild dashboards', 'Haifa, Israel', 1), job('BI Lead', ['Python'], 'Python', 'Haifa, Israel', 2)]);

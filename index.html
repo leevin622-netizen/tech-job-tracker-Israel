@@ -690,7 +690,7 @@ function enrichOne(r,custom){
   // שדות של טופס ההגשה שנקראו יחד עם הדרישות
   let q=(r.requirements||'').split('\n');const form=q.findIndex(l=>/^\W*(הגשת מועמדות|מלל חופשי|טלפון|אימייל|דוא"ל|צירוף קורות|קובץ קורות)/.test(l));if(form>=0)q=q.slice(0,form);j.requirements=q.join('\n');
   const nice=q.findIndex(l=>l.length<30&&NICE_RE.test(l)&&!j.skills.some(k=>skillRe(k).test(l))); // כותרת "יתרון": כל מה שאחריה אינו חובה
-  const must=(nice>0?q.slice(0,nice):q).filter(l=>!NICE_RE.test(l)).join('\n');j.must=j.skills.filter(k=>skillRe(k).test(must));if(!j.must.length)j.must=j.skills;
+  const must=(nice>0?q.slice(0,nice):q).filter(l=>!NICE_RE.test(l)).join('\n');j.must=j.skills.filter(k=>skillRe(k).test(must));j.pyMust=j.must.includes('Python');if(!j.must.length)j.must=j.skills; // בלי דרישות כתובות לא יודעים אם Python חובה
   j.levels=LEVELS.filter(([,re])=>re.test(text)).map(([n])=>n);
   const SEN={student:'סטודנט',junior:'ג׳וניור',mid:'מיד',senior:'בכיר',lead:'בכיר'};
   if(r.seniority&&SEN[r.seniority]){j.levels=j.levels.filter(l=>l!=='מיד'&&l!=='בכיר');if(!j.levels.includes(SEN[r.seniority]))j.levels.push(SEN[r.seniority])}
@@ -741,7 +741,7 @@ function scoreAll(){
   const p=st.profile,skillRes=p.skills.map(s=>[s,wordRe(s)]);
   for(const j of jobs){
     const t=j.title+' '+j.url+' '+j.skills.join(' , ');
-    // הציון: כלים 40, סוג תפקיד 25, קרבה 15, ניסיון 10, טריות 10. חברה מועדפת או רפרל מוסיפים 10
+    // הציון: כלים 40, סוג תפקיד 25, קרבה 15, ניסיון 10, טריות 10. חברה מועדפת או רפרל מוסיפים 10, Python חובה שאין לך מוריד 15
     let sc=0,why=[];
     const lv=levelFit(j,p.yoeMin,p.yoeMax);sc+=lv.d>=20?10:lv.d>=0?5:0;if(lv.why)why.push(lv.why);
     const rh=j.roles.filter(r=>p.roles.includes(r)),data=rh.includes('דאטה'),ki=p.kinds.indexOf(j.kind);
@@ -755,6 +755,7 @@ function scoreAll(){
     j.miss=p.skills.length?j.must.filter(k=>!have(k)):[];
     // חצי נקודה לכל צד: משרה שמזכירה כלי אחד בלבד לא מקבלת ציון מלא
     if(p.skills.length)sc+=40*(j.skills.length?(sum(j.skills.filter(have))+.5)/(sum(j.skills)+1):hit.length?.6:.35);else sc+=20;
+    if(p.skills.length&&j.pyMust&&!have('Python')){sc-=15;why.push('Python חובה')}
     if(hit.length)why.push('כישורים: '+hit.join(', '));
     if(rh.length){sc+=!p.kinds.length||!data?25:ki<0?0:ki<3?25:15;why.push('תחום מועדף: '+(data?j.kind:rh.join(', ')))}else if(!p.roles.length)sc+=12;
     j.km=p.home?km(p.home,j.city):null;

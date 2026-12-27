@@ -1,29 +1,28 @@
 {
   "last_run": {
-    "timestamp": "2026-12-27T09:03:04.056960+00:00",
+    "timestamp": "2026-12-27T12:42:25.265441+00:00",
     "status": "completed",
     "companies": {
-      "total": 352,
-      "successful_scrapes": 319,
-      "failed_scrapes": 33,
+      "total": 351,
+      "successful_scrapes": 316,
+      "failed_scrapes": 35,
       "scrape_methods": {
-        "ats_api": 148,
-        "html": 164,
+        "ats_api": 151,
+        "html": 158,
         "playwright": 7,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 11,
-        "Network exception: ConnectionError": 4,
+        "403": 12,
+        "Network exception: ConnectionError": 3,
         "SPA": 3,
-        "LinkedIn": 5,
+        "LinkedIn": 4,
         "Network exception: SSLError": 2,
+        "Timeout": 2,
         "HTTP error 400": 1,
-        "429": 3,
+        "429": 6,
         "HTTP error 491": 1,
-        "Job list could not be read": 1,
-        "HTTP error 502": 1,
-        "Timeout": 1
+        "HTTP error 502": 1
       },
       "broken_404": [],
       "failed": [
@@ -55,11 +54,6 @@
         {
           "name": "Datwise",
           "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
-        },
-        {
-          "name": "Dentsu",
-          "url": "https://www.linkedin.com/company/dentsuil/about/",
           "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
@@ -103,6 +97,11 @@
           "reason": "Network exception: ConnectionError"
         },
         {
+          "name": "jobmaster",
+          "url": "https://www.jobmaster.co.il/",
+          "reason": "Network exception: ConnectTimeout"
+        },
+        {
           "name": "Meta",
           "url": "https://www.metacareers.com/",
           "reason": "HTTP error 400"
@@ -110,7 +109,7 @@
         {
           "name": "nsKnox",
           "url": "https://nsknox.net/career/",
-          "reason": "Network exception: ConnectionError"
+          "reason": "Blocked by server (HTTP 403)"
         },
         {
           "name": "Pantera",
@@ -123,18 +122,23 @@
           "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
+          "name": "Cisco",
+          "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Peax software (EMET group)",
           "url": "https://peax.co.il/career/",
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Marvell Israel",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+          "name": "Dentsu",
+          "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
-          "name": "Medtronic",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+          "name": "Mastercard",
+          "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -143,9 +147,9 @@
           "reason": "HTTP error 491"
         },
         {
-          "name": "Qualcomm Israel",
-          "url": "https://careers.qualcomm.com/careers",
-          "reason": "Job list could not be read"
+          "name": "Recruitx",
+          "url": "https://www.recruitx.co.il/jobs",
+          "reason": "Network exception: ConnectTimeout"
         },
         {
           "name": "SB0",
@@ -153,9 +157,19 @@
           "reason": "SPA opened in a browser, but no job links found"
         },
         {
+          "name": "PayPal Israel",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Sheba hospital",
           "url": "https://www.sheba.co.il/89400",
           "reason": "Blocked by server (HTTP 403)"
+        },
+        {
+          "name": "philips",
+          "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Taldor Consultants",
@@ -173,11 +187,6 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "upwind",
-          "url": "https://www.upwind.io/careers",
-          "reason": "Blocked by server (HTTP 429)"
-        },
-        {
           "name": "Zap group",
           "url": "https://zapgroup.co.il/careers/",
           "reason": "Blocked by server (HTTP 403)"
@@ -188,18 +197,18 @@
           "reason": "HTTP error 502"
         },
         {
-          "name": "SodaStream",
-          "url": "https://www.pepsicojobs.com/main/jobs?keywords=sodastream",
-          "reason": "Network exception: ConnectTimeout"
+          "name": "upwind",
+          "url": "https://www.upwind.io/careers",
+          "reason": "Blocked by server (HTTP 429)"
         }
       ]
     },
     "filtering": {
-      "candidate_links_found": 1596,
-      "unseen_candidates": 465,
+      "candidate_links_found": 1643,
+      "unseen_candidates": 508,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 10,
-      "rejected_location_gate": 168,
+      "rejected_excessive_min_yoe": 6,
+      "rejected_location_gate": 167,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -242,6 +251,12 @@
         "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
       },
       {
+        "company": "Qualcomm Israel",
+        "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
+        "matched_phrase": "12+ years of",
+        "url": "https://careers.qualcomm.com/careers/job/446719863448"
+      },
+      {
         "company": "Synopsys Israel",
         "title": "SerDes IP's Applications Engineering, Architect Engineer",
         "matched_phrase": "15+yrs of Industry",
@@ -258,12 +273,6 @@
         "title": "Software Engineering Architect",
         "matched_phrase": "12+ years of",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-      },
-      {
-        "company": "Nvidia",
-        "title": "Software Architect, Network System Validation",
-        "matched_phrase": "12+ years of experience",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705"
       }
     ],
     "spa_failures_sample": [
@@ -287,7 +296,376 @@
       "batches_sent": 0,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [],
+      "approved_jobs": [
+        {
+          "company": "abra",
+          "title": "Technology Architect",
+          "url": "https://www.abra-it.com/en/career/erp/technology-architect/",
+          "location": "Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "Technology Architect\nOpen menu\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nTechnology Architect\nCenter\nOn-site, Full-time\nתיאור התפקיד:\nabra is looking for a Technology Architect to join our team!\nabra's Microsoft Solutions division is looking for an experienced Technology Architect to design and lead technology solutions and integrations in a cloud-based enterprise ERP environment, including interfaces with in"
+        },
+        {
+          "company": "abra",
+          "title": "Systems Engineer – Command & Control",
+          "url": "https://www.abra-it.com/en/career/rd/systems-engineer-command-control/",
+          "location": "Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "Systems Engineer – Command & Control\nOpen menu\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nSystems Engineer – Command & Control\nCentral Israel\nOn-site, Full-time\nתיאור התפקיד:\nabra professional services is hiring an Systems Engineer – Command & Control (C2) Systems Development\nThe role includes\nSystem engineer for projects in the fields of command and control (C4I) systems, air defense, training, and connectivi"
+        },
+        {
+          "company": "Cato Networks",
+          "title": "Software Engineer, Data Solutions (Data Platform Group)",
+          "url": "https://www.catonetworks.com/careers/careers-post/5087768101?gh_jid=5087768101",
+          "location": "Tel Aviv District, Israel",
+          "experience": "4+ שנות ניסיון",
+          "text_snippet": "Cato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.\nJoin us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.\nWe’re looking fo"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Senior Backend Engineer",
+          "url": "https://connecteam.com/careers/6209632004",
+          "location": "Tel Aviv District, Israel",
+          "experience": "8+ שנות ניסיון",
+          "text_snippet": "Careers at Connecteam\nAll open positions\nSenior Backend Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other.\nConnecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling t"
+        },
+        {
+          "company": "CBC ISRAEL",
+          "title": "אנליסט/ית תכנון מסחרי- בני ברק",
+          "url": "https://career.adamtotal.co.il/?token=4fiBEcF763Em2UKTVQ4OPb1hiX9SxJtoMHssWX#job-18052",
+          "location": "בני ברק",
+          "experience": "1+ שנות ניסיון",
+          "text_snippet": "אנליסט/ית תכנון מסחרי- בני ברק\nמס' משרה: 18052\nתכנון מסחרי אלכוהול\nשיווק\nגוש דן |\nמשרת חבר מביא חבר\nחברת CBC ISRAEL המייצרת ומשווקת את המותגים קוקה-קולה, נביעות, פריגת, טרה ועוד מגייסת אנליסט/ית תכנון מסחרי במשרדי החברה ...\nהגשת מועמדות\nחברת CBC ISRAEL המייצרת ומשווקת את המותגים קוקה-קולה, נביעות, פריגת, טרה ועוד מגייסת אנליסט/ית תכנון מסחרי במשרדי החברה בבני ברק\nמחפש/ת תפקיד שמשלב חשיבה אנליטית, ראייה עסקית והשפעה על הפעילות המסחרית? זו ההזדמנות שלך להשתלב בתפקיד מגוון הכולל ניתוח נתונים, תכנון מכירות, ניהול תקציבים ובניית תחזיות.\nטעימה מהתפקיד:\nתכנון ובקרה של הפעילות המסחרית בערוצי המכירה הש"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "מנהל/ת פרויקטי BI",
+          "url": "https://careers.eladsoft.com/jobs/1008610/",
+          "location": "ירושלים",
+          "experience": "4+ שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - מנהל/ת פרויקטי BI   #1008610\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nמנהל/ת פרויקטי BI\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008610\nקצת על התפקיד:\n• ניהול והובלת מערך ה-BI באגף מערכות מידע, לרבות ניהול פרויקטים מקצה לקצה – מאיסוף דרישות ואפיון ועד לפיתוח, הטמעה ותחזוקה.\n• תכנון, פיתוח ותחזוקה של תהליכי ETL באמצעות SSIS ומחסני נתונים.\n• בניית מודלים אנליטיים וקוביות מידע באמצעות SSAS ו-Tabular.\n• כתיבה ואופטימיזציה של שאילתות SQL מורכבות ופיתוח דוחות ולוחות בקרה (Dashboards).\n• ניהול צוותי פיתוח ואנליזה, הגדר"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "Data Analyst",
+          "url": "https://careers.eladsoft.com/jobs/1008791/",
+          "location": "ירושלים",
+          "experience": "6+ שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה -  Data Analyst #1008791\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nData Analyst\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008791\nקצת על התפקיד:\n• שליפה, עיבוד וניתוח נתונים ממסדי נתונים גדולים באמצעות SQL, Python וכלי BI.\n• הפיכת נתונים גולמיים לתובנות עסקיות התומכות בתהליכי קבלת החלטות.\n• ניהול נתונים, לרבות יצירה, עדכון ומחיקה.\n• זיהוי וניתוח מגמות ודפוסים במאגרי נתונים גדולים באמצעות שיטות סטטיסטיות מתקדמות.\n• גיבוש המלצות ותובנות לשיפור מוצרים ותהליכים עסקיים.\n• עבודה בשיתוף פעולה עם מנהלי מוצר, צוותי פיתוח וגור"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "Senior Cloud Data Platform Engineer",
+          "url": "https://careers.eladsoft.com/jobs/1008618/",
+          "location": "חיפה",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Senior Cloud Data Platform Engineer #1008618\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nSenior Cloud Data Platform Engineer\nDevOps & Cloud\nBI & Data\nגוש דן\nהשפלה\nהשרון\nחיפה והקריות\nמשרה מס’ 1008618\nקצת על התפקיד:\n• הובלה מקצועית של תשתיות Data בענן בתפקיד Hands-On, בדגש על Azure ובאחריות גם על סביבות AWS\n• הקמה, תחזוקה ושדרוג של פלטפורמות Azure Databricks, Microsoft Fabric, Azure Data Lake Storage ו-Azure Data Factory\n• הקמה ותפעול של תשתיות Data בסביבת AWS בהתאם לצורכי הארגון\n• פיתוח אוטומציות להקמת תשתיות ולפר"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "דרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה",
+          "url": "https://careers.eladsoft.com/jobs/1008784/",
+          "location": "ירושלים",
+          "experience": "6+ שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - דרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה #1008784\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nדרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה\nAdministration & Operations\nBI & Data\nגוש דן\nירושלים יו\"ש\nהשפלה\nהשרון\nמשרה מס’ 1008784\nקצת על התפקיד:\nניהול והובלת מרכז המצוינות (COE) בעולמות הדאטה והבינה המלאכותית, תוך קידום והטמעת פתרונות Data & AI במגזר הממשלתי.\nניהול ישיר, פיתוח והנחיה מקצועית של צוות המונה שישה עובדים, בניית תוכניות עבודה שנתיות והובלת תהליכים אסטרטגיים.\nניהול מקצה לקצה של אסטרטגיות ופרויקטים מורכבים בעולמות הד"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "Junior AI & BI Developer",
+          "url": "https://careers.eladsoft.com/jobs/1008395/",
+          "location": "חיפה",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Junior AI & BI Developer #1008395\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nJunior AI & BI Developer\nBI & Data\nגוש דן\nהשרון\nחיפה והקריות\nהשפלה\nמשרה מס’ 1008395\nקצת על התפקיד:\n• פיתוח ותחזוקה של תהליכי איסוף והעברת נתונים ממערכות שונות למסד נתונים מרכזי.\n• פיתוח דוחות ודשבורדים בפלטפורמה פנימית, החל מהגדרת הצורך מול בעלי העניין ועד להצגת הנתונים.\n• מדידה וניתוח של תהליכים עסקיים והפקת תובנות התומכות בקבלת החלטות.\n• ניהול ותחזוקה של Jira ומוצרי Atlassian בסביבת Cloud, לרבות פרויקטים, שדות, Workflows ואוטומציות.\n•"
+        },
+        {
+          "company": "Elad Software Systems",
+          "title": "Junior BI Developer",
+          "url": "https://careers.eladsoft.com/jobs/1008704/",
+          "location": "ירושלים",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Junior BI Developer #1008704\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nJunior BI Developer\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008704\nקצת על התפקיד:\n• פיתוח ותחזוקה של מערכות ודוחות BI ארגוניים.\n• השתלבות במגוון צוותי BI בהתאם לצורכי הארגון, לצורך תגבור ומתן מענה מקצועי.\n• למידה והיכרות עם מערכות BI קיימות ותהליכים עסקיים, וסיוע בבניית דוחות ומודלים אנליטיים.\n• תחזוקת תהליכי נתונים קיימים, איתור וטיפול בתקלות.\n• עבודה עם בסיסי נתונים, כתיבת שאילתות SQL ואופטימיזציה של ביצועים.\nמה אנחנו מחפשים?\n• השכלה רלוונט"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "title": "System Engineer",
+          "url": "https://elbitsystemscareer.com/job/?jid=21318",
+          "location": "Rosh HaAyin",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "We are looking for\nA Senior System Engineer to join our team at the company site in Rosh HaAyin and help turn our vision into reality: building a comprehensive solution for managing autonomous aerial vehicles.\nOur work involves cutting-edge technologies and algorithms, addressing unique challenges such as autonomous navigation, mission planning, command & control frameworks, and sensor integration.\nYou will play a key role in orchestrating these multidisciplinary elements into a unified, high-performance solution — from ideation to field deployment, shaping the future of Elbit’s C4I and Cyber "
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט/ית אקטואריה ביטוח חיים",
+          "url": "https://g-stat.com/careers/#job-JB-3271",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3271\nאנליסט/ית אקטואריה ביטוח חיים\nפתח פרטים\nגוש דן · אנליסט\nתיאור התפקיד\nכשהדאטה פוגש את עולם האקטואריה אנחנו מגייסים Data Analyst! רוצה לדעת מה עומד מאחורי המספרים בעולם ביטוח החיים? איך נתונים הופכים לתובנות פיננסיות משמעותיות?\nלחברת ביטוח מובילה דרוש/ה Data Analyst לתפקיד המשלב עולמות דאטה, פיננסים ואקטואריה, עם הזדמנות להעמיק בתחום מקצועי מבוקש ולפתח מומחיות ייחודית.\nאיך ייראה היום שלך?\nניתוח ועיבוד נתונים מורכבים בתחום ביטוח החיים.\nעבודה על תהליכי מאזן ודיווח פיננסי בהתאם לתקני IFRS.\nהשתלבות בצוות אקטואריה ועבודה לצד אנליסטים נוספים.\nדרישות\nתואר ראשון רלוונטי – סטטיסטיקה, מתמטיקה, הנד"
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט/ית רומינג וקשרי מפעילים",
+          "url": "https://g-stat.com/careers/#job-JB-3264",
+          "location": "Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "JB-3264\nאנליסט/ית רומינג וקשרי מפעילים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאנחנו מגייסים אנליסט/ית רומינג וקשרי מפעילים\nהתפקיד כולל התחשבנויות קשרי מפעילים בארץ  ובחו\"ל שליפת דוחות, קבלת דוחות מהמפעילים, ביצוע השוואות ובקשת חשבוניות.\nהתחשבנות חודשית עם ספקי תוכן: הפקת דוחות וביצוע ההתחשבנות.\nדוחות רומינג שוטפים: דוחות יומיים – פילוח חבילות ומעקב עמידה ביעדים; דוחות שבועיים וחודשיים במערכת ה BI.\nניתוחי רומינג לפי צורך: ניתוחים משתנים, כולל ניתוח חו\"ל\nניתוחי קשרי מפעילים\nבניית בקרות ועבודה מול המחלקות- המשפטית, מערכות מידע והונאות.\nהמשרה ממוקמת ביקום\nדרישות\nתואר ראשון בהנדסת תעשייה וניהול, כלכלה או מנ"
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט/ית שיווק ודיגיטל",
+          "url": "https://g-stat.com/careers/#job-JB-3263",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3263\nאנליסט/ית שיווק ודיגיטל\nפתח פרטים\nאנליסט\nתיאור התפקיד\nדרוש/ה אנליסט/ית שיווק ודיגיטל! לארגון גדול ומוכר עם נוכחות בינלאומית דרוש/ה אנליסט/ית שיווק ודיגיטל לתפקיד המשלב אנליזה, דאטה והבנה עסקית, עם השפעה על פעילות השיווק והביצועים העסקיים.\nמיקום: מרכז הארץ | מודל עבודה היברידי\nמה בתפקיד?\nניתוח ביצועי קמפיינים ופעילות דיגיטלית והפקת תובנות לשיפור.\nניתוח התנהגות לקוחות, מגמות רכישה וביצועי מכירות.\nזיהוי הזדמנויות לצמיחה ולהגדלת הכנסות.\nעבודה עם GA4 וכלי אנליטיקה נוספים.\nבנייה ותחזוקה של דוחות ודשבורדים, הצלבת נתונים והצגת תובנות לגורמים עסקיים.\nדרישות\nתואר ראשון בכלכלה, מנהל עסקים, סטטיסט"
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט סיכונים לחצי משרה",
+          "url": "https://g-stat.com/careers/#job-JB-3258",
+          "location": "Israel",
+          "experience": "1+ שנות ניסיון",
+          "text_snippet": "JB-3258\nאנליסט סיכונים לחצי משרה\nפתח פרטים\nאנליסט\nתיאור התפקיד\nמחפשים את אנליסט/ית הסיכונים הבא/ה שלנו!\nאוהבים דאטה, מודלים וחשיבה אנליטית? רוצים להשתלב בעולם הפיננסי, לעבוד על תהליכים מורכבים ולהשפיע על החלטות עסקיות? זו ההזדמנות שלכם! 🚀\n🕒 חצי משרה | משרה זמנית לחצי שנה עם אופציה להמשך קבוע\n🔍 מה עושים בתפקיד?\n📈 פיתוח ותחזוקה של מודלים לניהול סיכוני אשראי בחטיבה הבנקאית.\n💻 פיתוח תהליכים אנליטיים מורכבים ועבודה עם נתונים לצורך הפקת תובנות.\n🤝 עבודה אנליטית מול לקוחות וגורמים עסקיים, כולל פגישות, אפיון צרכים ומתן פתרונות.\n🛠️ עבודה עם כלי אנליזה מתקדמים: SQL | SAS | Python.\nדרישות\n🎯 מה אנחנו מחפשי"
+        },
+        {
+          "company": "G-stat",
+          "title": "DATA ANALYST לתחום הסיכונים",
+          "url": "https://g-stat.com/careers/#job-JB-3255",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3255\nDATA ANALYST לתחום הסיכונים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nמשרת Data Analyst לתחום ניהול הסיכונים | משרה לשנה עם אופציה להארכה!לארגון גדול דרוש/ה Data Analyst בתחום ניהול סיכוני האשראי, לתפקיד הכולל אחריות על תהליכי דאטה משמעותיים בארגון.\nאיך יראה היום שלך? תחקור תוצאות ומקורות נתונים, תחזוקה ופיתוח של מודלים לניהול סיכוני אשראי, ייעול ופישוט תהליכים מורכבים, לצד תיעוד המתודולוגיה ותהליכי העבודה. העבודה מתבצעת כחלק מצוות פיתוח רחב, בשיתוף עובדי הבנק, ועוסקת בפיתוח ובהרצת מודלים בעולם ניהול הסיכונים.\nאזור המרכז | היברידי | משרה לשנה עם אופציה להארכה\nדרישות\nתואר ראשון רלוונטי: הנדסת תעשיי"
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט/ית רכש",
+          "url": "https://g-stat.com/careers/#job-JB-3251",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3251\nאנליסט/ית רכש\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאוהבים לנתח מספרים, לזהות הזדמנויות, להבין מה עומד מאחורי הצעות מחיר ולחבר בין דאטה לעולם העסקי? זו הזדמנות לקחת חלק בתהליכי רכש משמעותיים, להשפיע על מחירים, תנאי התקשרות והחלטות עסקיות!\nאנחנו מגייסים אנליסט/ית רכש לתפקיד שמשלב חשיבה אנליטית, הבנה עסקית ועבודה מול מגוון התקשרויות וספקים. 🚀\nמה עושים בתפקיד?\n📑 ניתוח הצעות מחיר והסכמים – קריאה וניתוח של הצעות, הסכמים ונספחים, פירוק רכיבי מחיר וזיהוי הגורמים המשפיעים על העלויות.\n🔎 זיהוי סעיפים מהותיים – בחינת תנאי תשלום, מנגנוני עדכון מחיר, SLA, קנסות, תקופות התקשרות ותנאי יציאה, והצפת המשמעויות "
+        },
+        {
+          "company": "G-stat",
+          "title": "אנליסט חיתום ותביעות",
+          "url": "https://g-stat.com/careers/#job-JB-3248",
+          "location": "Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "JB-3248\nאנליסט חיתום ותביעות\nפתח פרטים\nאנליסט\nתיאור התפקיד\nהזדמנות מעולה להיכנס לעולם הדאטה והאנליטיקה 📊\nלפרויקט משמעותי בעולם הביטוח, אנחנו מחפשים אנליסט/ית חיתום ותביעות (ג'וניור/ית עם ראש גדול והרבה פוטנציאל) להחלפה לחל\"ד – עם אופציה ממשית להמשך ארוך טווח\nמה מחכה לכם אצלנו:\nניתוח תהליכי חיתום ותביעות לטובת ייעול וחיסכון בעלויות\nעבודה שוטפת עם SQL, Excel\nצוות מקצועי, תומך ומשפחתי\nמיקום סופר נגיש – צמוד לתחנת הרכבת\nהיקף משרה: 80% משרה עם אופציה לעלייה ל-100% בהמשך\nדרישות\nמה אנחנו מחפשים:תואר ראשון בהנדסת תעשייה וניהול, סטטיסטיקה, מתמטיקה, כלכלה\nשליטה ב-SQL (אפשר גם מהלימודים)\nחשיבה אנליטית חד"
+        },
+        {
+          "company": "G-stat",
+          "title": "Data Product Manager",
+          "url": "https://g-stat.com/careers/#job-JB-3230",
+          "location": "Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "JB-3230\nData Product Manager\nפתח פרטים\nניהול פרויקטים\nתיאור התפקיד\nאנחנו מגייסים Data Product Manager מנוסה, עם חשיבה עסקית חדה והבנה בעולמות ה-Data והמודלים הסטטיסטיים. תפקיד משמעותי המחבר בין Business, Data וטכנולוגיה ובעלת יכולת השפעה על פתרונות אנליטיים לאתגרים עסקיים ואסטרטגיים!\nמשרה היברידית | ממוקמת על קו רכבת\nמה תעשו בתפקיד?\nהובלת מוצרים ופתרונות מבוססי דאטה מקצה לקצה– מהבנת הצרכים ועד להטמעה בתהליכים העסקיים.\nאפיון פתרונות הנשענים על מודלים אנליטיים ו-Machine Learning תוך תרגום צרכים עסקיים לדרישות דאטה.\nבניית תוכנית עבודה ו-Roadmap מוצרי.\nניהול תהליך הפיתוח בשיתוף פעולה עם Data Scien"
+        },
+        {
+          "company": "G-stat",
+          "title": "Marketing Data Analyst לצוות לקוחות פרטיים",
+          "url": "https://g-stat.com/careers/#job-JB-3223",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3223\nMarketing Data Analyst לצוות לקוחות פרטיים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאוהבים לנתח נתונים ולהבין מה באמת עובד בשיווק? 📊אנחנו מגייסים Marketing Data Analyst לצוות אנליזה של לקוחות פרטיים!\nבמסגרת התפקיד תנתחו את התנהגות הלקוחות במועדונים השונים ותמדדו את האפקטיביות של מהלכים עסקיים ושיווקיים. תפתחו דוחות, תהליכי בקרה וכלי מדידה, תבנו ותנתחו קמפיינים שיווקיים במערכת Online to Offline Marketing, ותעבדו עם נתונים ממערכות שונות כדי להפיק תובנות עסקיות ולזהות הזדמנויות לצמיחה.\nאזור המרכז | היברידי\nדרישות\nתואר ראשון בתחום ריאלי – חובה. תואר שני – יתרון.•\tלפחות שנתיים ניסיון כ- Marketing Data"
+        },
+        {
+          "company": "G-stat",
+          "title": "מפתח/ת מודלים",
+          "url": "https://g-stat.com/careers/#job-JB-3214",
+          "location": "Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "JB-3214\nמפתח/ת מודלים\nפתח פרטים\nגוש דן · Full Time · DS\nתיאור התפקיד\nאם אתם אוהבים לשלב בין ,Data טכנולוגיה, אנליזה וחשיבה עסקית — זו יכולה להיות ההזדמנות הבאה שלכם!\nעובד/ת חברה מהיום הראשון| משרה היברידית| מיקום מרכזי\nאנחנו  מגייסים אנליסט.ית מפתח\\ת מודלים להצטרף לתפקיד משמעותי הכולל פיתוח מודלי חיזוי ומודלי החלטה (20%), ניתוח תהליכים עסקיים מורכבים ועבודה עם מאגרי מידע וכלים מתקדמים.\nמה תעשו בתפקיד?\nביצוע אנליזות מורכבות לתהליכים עסקיים, הסקת מסקנות וגיבוש המלצות לשיפור\nאחריות על תהליכי ניטור ובקרת יישום מודלי חיזוי ומודלי החלטה דרך בניית מערך דוחות\nפיתוח ויישום מודלי חיזוי ומודלי החלטה תוך "
+        },
+        {
+          "company": "G-stat",
+          "title": "Lead Data Engineer",
+          "url": "https://g-stat.com/careers/#job-JB-3211",
+          "location": "Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "JB-3211\nLead Data Engineer\nפתח פרטים\nDE\nתיאור התפקיד\nרוצים להוביל ולהשפיע על תשתית הדאטה של ארגון מוביל? אנחנו מחפשים Lead Data Engineer להובלת בנייה ותחזוקה של פלטפורמת הדאטה הארגונית, הובלת מעבר הדרגתי לענן, וניהול צוות Data Engineers ו-DBA. לבעלי/ות ראייה ארכיטקטונית, ניסיון עשיר בעולמות DWH ו-ETL/ELT, ותשוקה להובלת תהליכים הנדסיים מקצה לקצה – המקום איתנו!מה כולל התפקיד?\nהובלה מקצועית וניהולית: הובלת תחום Data Engineering בארגון, כולל ניהול ישיר של צוות Data Engineers ו-DBA.\nפלטפורמת הדאטה וה-DWH: אחריות מקצה לקצה על פיתוח, תחזוקה ושיפור תהליכי ETL ו-ELT סביב סביבת Teradata ו-Informatica הק"
+        },
+        {
+          "company": "G-stat",
+          "title": "DATA SCIENTIST",
+          "url": "https://g-stat.com/careers/#job-JB-3199",
+          "location": "Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "JB-3199\nDATA SCIENTIST\nפתח פרטים\nDS\nתיאור התפקיד\nכשה-AI פוגש את עולם הבריאות - נפתחות אפשרויות חדשות.\nאנחנו מחפשים Data Scientist עם ניסיון מעשי ב-Machine Learning, NLP ו-Generative AI, להצטרפות לצוות AI & Big Data ולהובלת פתרונות מתקדמים בעלי השפעה אמיתית.\nזו הזדמנות לקחת חלק בפיתוח הדור הבא של פתרונות AI – משילוב מודלי ML קלאסיים ועד בניית Agents, ארכיטקטורות RAG ופתרונות NLP מתקדמים, תוך עבודה עם דאטה רפואי מורכב וטכנולוגיות חדשניות.\nמה מחכה לך בתפקיד?\nהובלת פרויקטי Data Science מקצה לקצה – מהגדרת הבעיה ועד העלאת הפתרון ל-Production.\nפיתוח והטמעת מודלי ML ו-NLP לעיבוד, סיווג וחילוץ מידע מטק"
+        },
+        {
+          "company": "G-stat",
+          "title": "DATA ANALYST",
+          "url": "https://g-stat.com/careers/#job-JB-3189",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3189\nDATA ANALYST\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאנחנו מגייסים Data Analyst למוקד מכירות! חי/ה ונושמ/ת דאטה? יודע/ת איך לתרגם מספרים למהלכים מנצחים בשטח? מחפש/ת תפקיד משמעותי, מאתגר ובית מקצועי ויציב לגדול בו?\nאנחנו מחפשים את ה-Data Analyst הבא/ה שלנו לניהול ואופטימיזציה של קמפיינים במוקד מכירות מוביל!\nמה כולל התפקיד\nניהול אופרטיבי מקצה לקצה: הובלת קמפיינים במוקד וביצוע אופטימיזציה שוטפת בזמן אמת בניית דאשבורדים: הקמת דוחות מדידה ובקרה מתקדמים למעקב אחר כלל הפעילויות תובנות שמזיזות מחט: ניתוח עומק של נתונים, תחקור והפקת המלצות אופרטיביות שמקדמות את היעדים העסקיים\nדרישות\nלפחות שנתיים ניסיון ב"
+        },
+        {
+          "company": "G-stat",
+          "title": "ML Engineer",
+          "url": "https://g-stat.com/careers/#job-JB-3160",
+          "location": "Israel",
+          "experience": "1+ שנות ניסיון",
+          "text_snippet": "JB-3160\nML Engineer\nפתח פרטים\nDE\nתיאור התפקיד\nמחלקת ה Data & AI שלנו ממשיכה לצמוח, ואנחנו מחפשים Machine Learning Engineer  שיצטרפו לצוות ה-Data שלנו בארגון פיננסי מוביל!\nאם אתם חיים ונושמים טכנולוגיה, אוהבים לעבוד עם Data בהיקפים גדולים ורוצים לקחת חלק בפיתוח פתרונות AI  ו-ML מתקדמים– אולי זו ה-Model Fit  שחיפשתם!\nמיקום: על קו רכבת\nמודל עבודה: היברידי\nמה תעשו ביום יום?\nפיתוח וארכיטקטורה: כתיבת קוד Python ברמה גבוהה, בדגש על ,OOP פיתוח סקריפטים מורכבים ב-Bash וכתיבת שאילתות SQL לשליפה ועיבוד של כמויות Data גדולות.\nפיתוח APIs וממשקים: עבודה עם ספריות Pandas, Streamlit Django ו- FastAPI לפיתוח, "
+        },
+        {
+          "company": "G-stat",
+          "title": "Data scientist",
+          "url": "https://g-stat.com/careers/#job-JB-3159",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "JB-3159\nData scientist\nפתח פרטים\nDS\nתיאור התפקיד\nהמודל הכי טוב בעולם לא שווה הרבה אם הוא לא פותר בעיה עסקית אמיתית.אנחנו מגייסים Data Scientist ליחידת המעבדה של חטיבת האסטרטגיה בארגון פיננסי גדול ומוביל. היחידה עוסקת בפיתוח מודלים מתקדמים לפתרון בעיות עסקיות ולקידום היעדים האסטרטגיים של הארגון.\nדרישות\n🔎 מה חשוב לנו?•\tתואר אקדמי רלוונטי (כלכלה / הנדסת תעשייה וניהול בהתמחות מערכות מידע / סטטיסטיקה).\nלפחות 2–3 שנות ניסיון כ-Data Scientist.\nשליטה גבוהה ב-SQL (עבודה מול DB, שליפות מורכבות ובניית תהליכים) וב-Python.\nניסיון בהבנת בעיה עסקית, גיבוש ופיתוח פתרון אנליטי מתאים.\nניסיון בביצוע אנליזות והצג"
+        },
+        {
+          "company": "Global-e",
+          "title": "Security Analyst - Temporary position",
+          "url": "https://www.comeet.com/jobs/global-e/62.002/security-analyst---temporary-position/D7.773",
+          "location": "Petah-Tikva, Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "Description:\nGlobal-e (Nasdaq: GLBE) is the world’s leading platform for global direct-to-consumer e-commerce, enabling brands and retailers to seamlessly sell worldwide, delivering localized experiences across markets.\nTrusted by some of the world’s most recognized brands including Adidas, Alo Yoga, Logitech, Hugo Boss, Marc Jacobs, and Victoria’s Secret, we operate on a massive global scale through dynamic teams across North America, EMEA, and APAC.\nOur technology-based end-to-end solution combines advanced localization capabilities, streamlined global operations and extensive big-data analy"
+        },
+        {
+          "company": "Harel Insurance & Finance",
+          "title": "אנליסט/ית מחקר לאגף ניהול סיכונים",
+          "url": "https://career.adamtotal.co.il/?token=6675d401-0dee-428a-a776-5d41885d16b0-harel#job-5896",
+          "location": "רמת גן",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "אנליסט/ית מחקר לאגף ניהול סיכונים\nמס' משרה: 5896\nמחלקת ניהול סיכונים תפעוליים\nגוש דן | בית הראל רמת גן\nאיך ייראה היומיום שלך?\n\nתואר ראשון בכלכלה/מנהל עסקים/משפטים/תואר דומה אחר.\nשליטה טובה ביישומי Office. \nניסיון מקצועי רלו...\nלפרטים והגשת מועמדות\nאיך ייראה היומיום שלך\n?\nתואר ראשון בכלכלה/מנהל עסקים/משפטים/תואר\nדומה אחר.\nשליטה טובה ביישומי\nOffice\n.\nניסיון מקצועי\nרלוונטי בבחינת תהליכים, בקרה, ביקורת, ניהול סיכונים\n.\nחשיבה ביקורתית\n,\nסקרנות, יכולת תחקור וזיהוי סיכונים ונקודות כשל\n.\nיכולת למידה\nעצמאית וכתיבה מקצועית ברמה גבוהה.\nניסיון בביקורת פנימית/ניהול סיכונים\nתפעוליים בחברת ביטוח – יתרון.\nמה "
+        },
+        {
+          "company": "Harel Insurance & Finance",
+          "title": "AI Engineer",
+          "url": "https://career.adamtotal.co.il/?token=6675d401-0dee-428a-a776-5d41885d16b0-harel#job-5844",
+          "location": "רמת גן",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "AI Engineer\nמס' משרה: 5844\nAI Engineering\nגוש דן | בית הראל רמת גן\nחטיבת ה-AI של הראל מובילה הקמה ופיתוח של פלטפורמות AI וכלים חכמים המשולבים ישירות בתהליכי הליבה של חברת ביטוח ופיננסים ג...\nלפרטים והגשת מועמדות\nחטיבת ה-\nAI\nשל הראל מובילה הקמה ופיתוח של\nפלטפורמות\nAI\nוכלים חכמים\nהמשולבים ישירות בתהליכי הליבה של חברת ביטוח ופיננסים גדולה.\nאנחנו מגייסים\nAI Engineer\nלתפקיד\nhands-on\n, המתמקד בבניית\nSmart Agents\n, פתרונות\nRAG\nומערכות\nLLM-based\nהמשמשות יחידות עסקיות, תפעוליות ודיגיטליות בארגון.\nהתפקיד משלב\nעבודה טכנולוגית עמוקה\nעם הבנה של תהליכים ארגוניים, רגולציה ו-\nscale\n, כחלק מצוות מרכזי שמפתח יכ"
+        },
+        {
+          "company": "Ness",
+          "title": "מנתח/ת מערכות ומנהל/ת פרויקטי דאטה ואינטגרציה",
+          "url": "https://www.ness-tech.co.il/careers/job/43609",
+          "location": "אזור המרכז, Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "לנס (NESS) דרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטי דאטה ואינטגרציה.\nהתפקיד כולל ניהול פרויקטים אסטרטגיים וחוצי ארגון וניתוח והקמת מערכות אינטגרציה מרובות ממשקים.\nבנוסף, עבודה מול משתמשים, הגדרת דרישות וכתיבת אפיונים טכניים ופונקציונליים.\nמשרה מלאה, בתל אביב.\nדרישות:\nהשכלה רלוונטית - חובה.\nניסיון של 3 שנים ומעלה בניתוח מערכות וניהול פרויקטים - חובה.\nניסיון בהקמת מערכות חדשות מרובות ממשקים - חובה.\nניסיון בניהול פרויקטי אינטגרציה בארגונים גדולים - חובה.\nניסיון בכתיבת מסמכי אפיון, כולל בניית Source to Target, ליווי פיתוח ובניית תסריטי בדיקות - חובה.\nניסיון באפיון קבצי XML ו-JSON - חובה.\nניסיון בעבודה"
+        },
+        {
+          "company": "Nisha Group",
+          "title": "Electronics Engineer",
+          "url": "https://www.nisha.co.il/job/12925/",
+          "location": "Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "דרוש/ה Electronics Engineer - 12925 - נישה השמה להייטק\nלהרשמה / התחברות\nמגייסים עובדים?\nמגייסים עובדים?\nעמוד הבית\nהייטק\nBoard Design\nElectronics Engineer\nפייסבוק\nמסנג'ר\nלינקדאין\nוואטסאפ\nמייל\nElectronics Engineer\nשפלה\nתיאור המשרה:\nדרוש/ה Electronics Engineer הצטרפות לצוות, לתכנון מעגלים אנלוגיים ומתח גבוה (דיוק גבוה, רעש נמוך), לעבודה על מערכות מתקדמות בתעשיית המוליכים למחצה.\nהתפקיד כולל הובלת פיתוח מקצה לקצה, עבודה רב-תחומית עם צוותים שונים ושימוש בטכנולוגיות מתקדמות וסימולציות.\nכפיפות לר\"צ- יש שני תקנים (סניור ומייד לבל).\nיש מודל היברדי של יום מהבית\nדרישות המשרה:\nתואר ראשון/שני/דוקטורט בהנדסת"
+        },
+        {
+          "company": "Nisha Group",
+          "title": "Software Engineer",
+          "url": "https://www.nisha.co.il/job/14095/",
+          "location": "Israel",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "דרוש/ה Software Engineer - 14095 - נישה השמה להייטק\nלהרשמה / התחברות\nמגייסים עובדים?\nמגייסים עובדים?\nעמוד הבית\nהייטק\nSoftware Engineer\nSoftware Engineer\nפייסבוק\nמסנג'ר\nלינקדאין\nוואטסאפ\nמייל\nSoftware Engineer\nשפלה\nתיאור המשרה:\nלסטארט-אפ ממודיעין שעוסקת בתחום הלייזר ליירוט רחפנים בתחום הצבאי דרוש/ה מהנדס/ת תוכנה כחלק מהתפקיד יפתח בשפות C++/C, הצטרפות למהנדסת בצוות.\nאין מודל היברדי\nדרישות המשרה:\nלפחות שנתיים נסיון ב- interfacing peripherals (UART, USB, PCIe, etc.) – חובה\nנסיון בשפות C++/C – חובה\nנסיון על מערכות Linux/Windows – חובה\nנסיון ב-GStreamer או FFmpeg – חובה\nנכונות לשעות עבודה לא שגרתיות "
+        },
+        {
+          "company": "One technologies",
+          "title": "מנהל/ת מערכות מידע",
+          "url": "https://www.one1.co.il/careers/#job-3679",
+          "location": "שפיים, Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "מנהל/ת מערכות מידע\nמשרה מלאה\nשפיים\nלפרטים\nלסגור\nתיאור התפקיד:\nלחברה בינלאומית מובילה בתחום הבריאות והטכנולוגיה הרפואית דרוש/ה מנהל/ת מערכות מידע.\nהתפקיד כולל אחריות על מערכות הליבה של הארגון, בדגש על מערכת ה-ERP, קידום והעמקת תהליכי יישום, הטמעת פתרונות חדשים ועבודה מול מגוון ממשקים ארגוניים.\nתיאור התפקיד:\nאחריות על תחזוקה, פיתוח ויישום של מערכות המידע הארגוניות מול ספקי המערכות, בדגש על מערכת ה-ERP.\nמתן תמיכה אפליקטיבית למשתמשים.\nתיאום ועבודה מול הגורמים המספקים שירותי IT ואבטחת מידע ברמת הקבוצה.\nעבודה שוטפת מול הנהלת החברה בארץ.\nייזום וקידום תהליכי העמקת יישום במערכות הקיימות.\nאחריות על הטמע"
+        },
+        {
+          "company": "One technologies",
+          "title": "מגייסת מפתח/ת תהליכי ETL משרה בלעדית בירושלים (AK 2817)",
+          "url": "https://www.one1.co.il/careers/#job-3654",
+          "location": "ירושלים",
+          "experience": "4+ שנות ניסיון",
+          "text_snippet": "מגייסת מפתח/ת תהליכי ETL משרה בלעדית בירושלים (AK 2817)\nמשרה מלאה\nירושלים\nלפרטים\nלסגור\nשם הפרויקט:\nBIG DATA כולל שלב הביניים\nתיאור הפרויקט:\nמפתח העשרה ומנתח העשרה בפרויקט ביג דאטא ובשלב הביניים\nאשכול: 2  תפקיד: 2.3 (מפתח תוכנה)  רמה: ג\nתיאור התפקיד הנדרש:\nמפתח ומנתח תהליכי ETL לאגם הנתונים ולחדר מחקר. בעל התפקיד יידרש להבין את התהליך העסקי, לזהות את מקורות הנתונים הפנימיים והחיצוניים, לאפיין את המידע הנדרש, לאפיין את תהליכי העברת המידע ותהליכי הבקרה, שלמות וטיוב הנתונים. כולל מידול ראשוני של הנתונים ל DATA VAULT\nדרישות סף בנושא השכלה:\nאקדמאי בעל תואר ראשון במדעי המחשב או בהנדסת מחשבים.\nאו\nתואר"
+        },
+        {
+          "company": "One technologies",
+          "title": "מפתח /ת ואבטחת מידע לארגון גדול בירושלים (AK 28029)",
+          "url": "https://www.one1.co.il/careers/#job-3629",
+          "location": "ירושלים",
+          "experience": "2+ שנות ניסיון",
+          "text_snippet": "מפתח /ת ואבטחת מידע לארגון גדול בירושלים (AK 28029)\nמשרה מלאה\nירושלים\nלפרטים\nלסגור\nפיתוח מערכות מורכבות מקצה לקצה בארכיטקטורת C# Full Stack וממשקי Core ASP, Stateless וכן פיתוח Avalonia UI- ו Blazor- משתמש מתקדמים\nהתפקיד כולל עבודה בסביבה טכנולוגית מאובטחת, המשלבת פיתוח אסינכרוני, מימוש מנגנוני צופן מודרניים, עבודה לחומרה ייעודית (מצלמות, קוראי כרטיסים חכמים, קוראי דרכונים, סורק ט.א. SDK ואינטגרציה מול חבילות ,HSM מול רכיבי מימוש מעשי של מנגנונים ביומטריים.\nעבודה בשיתוף פעולה הדוק מול מנהל מוצר, מפתחים, בודקים וצוותי תשתיות בהתאם למסמכי אפיון מפורטים, תוך וכתיבת מתודות ופונקציות לשימוש ,(SQL S"
+        },
+        {
+          "company": "One technologies",
+          "title": "מגייסת מפתח/ת Android עבור ארגון גדול בראשון לציון משרה בלעדית (AK 27702)",
+          "url": "https://www.one1.co.il/careers/#job-3598",
+          "location": "ראשון לציון",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "מגייסת מפתח/ת Android עבור ארגון גדול בראשון לציון משרה בלעדית (AK 27702)\nמשרה מלאה\nראשון לציון\nלפרטים\nלסגור\nמומחיות עמוקה בפיתוח\nAndroid\nניסיון משמעותי בפיתוח backend ב-\nNode.js\nניסיון בעבודה עם\nC#\n, ‏**.NET** או טכנולוגיות backend דומות\nניסיון בעבודה עם בסיסי נתונים, Redis ,RabbitMQ\nהיכרות עם\niOS\nניסיון בעבודה בסביבת Agile ובשיתוף פעולה עם צוותים מרובי ממשקים\nניסיון בעבודה עם Git, תהליכי CI/CD וכלי פיתוח מודרניים\nניסיון משמעותי בפיתוח\nצד שרת\n, כולל עבודה עם APIs, שירותים, אינטגרציות וארכיטקטורת backend\nשליטה בלפחות אחד מהכלים האלה\nReact Native\nFlutter\nNative Android\n4 שנים ניסון בפיתוח\nהמשרה"
+        },
+        {
+          "company": "One technologies",
+          "title": "מפתח/ת פריוריטי",
+          "url": "https://www.one1.co.il/careers/#job-3409",
+          "location": "פתח תקווה",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "מפתח/ת פריוריטי\nמשרה מלאה\nפתח תקווה\nלפרטים\nלסגור\nתיאור התפקיד\n:\nל-FBC דרוש/ה מפתח/ת Priority. השתלבות בצוות הפיתוח של החברה, השתלבות בצוותי חשיבה דינמיים שמטרתם לתת ללקוחות שלנו את הפתרון הטוב ביותר לייעול ושיפור תהליכי העבודה.\nתנאים מעולים למתאימים/ות\nדרישות\n:\nידע בפיתוח תוכנת פריוריטי- חובה\nהכרות עם כתיבת שאילתות מורכבות SQL – חובה\nניסיון מוכח בפיתוח פריורטי לפחות שנה- בניית מסכים, בניית דוחות, בניית\nמודולים חדשים – חובה\nניסיון API – חובה\nפיתוח דוחות פרוצדורות ומסכים – חובה\nיכולת ביצוע מספר משימות במקביל\nרמת מחויבות גבוהה, יכולת למידה עצמית, חשיבה יצירתית\nתפיסה עסקית של תהליכי עבודה ויכולת ל"
+        },
+        {
+          "company": "One technologies",
+          "title": "מנהל/ת פרויקטים מערכות מידע",
+          "url": "https://www.one1.co.il/careers/#job-3401",
+          "location": "פתח תקווה",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "מנהל/ת פרויקטים מערכות מידע\nמשרה מלאה\nפתח תקווה\nלפרטים\nלסגור\nתיא\nור התפקיד:\nלחברה מובילה באזור המרכז דרוש/ה מנהל/ת פרויקט/מנתח מערכות\nהזדמנות להיות חלק מחברה מצליחה וצומחת ולהשתלב בתפקיד מאתגר עם מגוון אפשרויות להתפתחות מקצועית.\nתיאור התפקיד\n:\nניתוח צרכים עסקיים וכתיבת אפיוני מערכת\nניהול פרויקטים מקצה לקצה, כולל עבודה מול ממשקים רבים\nאחריות על תהליכי הטמעה והדרכה של משתמשים\nהבנת מתודולוגית פרויקט\nניהול צוות מטריציוני\nניהול תקציב הפרויקט ולוחות הזמנים\nמעקב אחר התקדמות הפרויקט\nבניית תוכניות עבודה\nהובלת ועדות היגוי\nדרישות\n:\nניסיון של לפחות 3 שנים בניהול פרויקטים ו/או יישום מערכות מידע – חובה\nתואר"
+        },
+        {
+          "company": "Payoneer",
+          "title": "Senior Product Analyst",
+          "url": "https://www.payoneer.com/careers/position/8433340/?gh_jid=8433340",
+          "location": "Herzliya, Tel Aviv District, Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "About Payoneer\nFounded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and territories.\nBy taking the complexity out of the financial workflows–including everything from global payments and compliance to multi-currency and workforce management, to providing working capital and business intelligence–we give businesses the"
+        },
+        {
+          "company": "SimilarWeb LTD",
+          "title": "Product Data Science",
+          "url": "https://job-boards.greenhouse.io/similarweb/jobs/8516916",
+          "location": "Tel Aviv, Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "About Similarweb\nEvery business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.\nFrom websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we've built a strong global foundation while cont"
+        },
+        {
+          "company": "SHVA",
+          "title": "Network Engineer",
+          "url": "https://www.comeet.com/jobs/shva/1B.007/network-engineer/F5.862",
+          "location": "Holon, Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "Description:\nJoin Shva as a Network Engineer where you will play a crucial role in maintaining and enhancing our network security infrastructure.\nThis position requires a proactive individual with a strong background in network and security protocols.\nPLEASE NOTE: This is an outsourced position (contract offered through external partner)\nResponsibilities:\nImplement and manage network security measures to protect data, software, and hardware.\nMonitor and analyze network traffic to detect and respond to security threats.\nCollaborate with IT teams to troubleshoot and resolve network issues.\nCondu"
+        },
+        {
+          "company": "SHVA",
+          "title": "Senior C/C++ Backend Engineer",
+          "url": "https://www.comeet.com/jobs/shva/1B.007/senior-cc-backend-engineer/10.67B",
+          "location": "Holon, Israel",
+          "experience": "5+ שנות ניסיון",
+          "text_snippet": "Description:\nBuild the technology that powers Israel's payment ecosystem.\nAt\nSHVA\n, we build and operate mission-critical payment systems. We're looking for a Senior C/C++ Backend Engineer to tackle complex engineering challenges and develop software where reliability, performance and precision really matter.\nYou'll work on core payment systems in a\n24/7 production environment\n, where availability and resilience are essential.\nWhat you'll do\nDevelop core systems:\nDesign, develop and evolve C/C++ backend components.\nOwn solutions end to end:\nLead features from technical design and implementatio"
+        },
+        {
+          "company": "SHVA",
+          "title": "מפתח.ת Cobol",
+          "url": "https://www.comeet.com/jobs/shva/1B.007/_-cobol/24.96E",
+          "location": "Holon, Israel",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "Description:\nמי אנחנו?\nחברה טכנולוגית, דינמית וצומחת, המפעילה תשתית מרכזית, יציבה ומאובטחת להעברת טרנזקציות תשלומים במשק הישראלי.\nב-SHVA אנחנו בונים ומפעילים מערכות תשלומים קריטיות.\nאנחנו מזמינים אותך להצטרף אלינו לתפקיד\nמפתח.ת Cobol\nהמשלב בין פיתוח, תפעול מערכות ליבה ואוטומציה בסביבת\nMicro Focus\n. התפקיד דורש להתמודד עם אתגרים הנדסיים מורכבים ולפתח תוכנה שבה אמינות, ביצועים ודיוק הם לא פשרה, אלא העיקר. העבודה היא על מערכות תשלומים מרכזיות בסביבת ייצור הפועלת 24/7, שבה זמינות וחוסן הם לב העשייה.\nמה עושים בתפקיד:\n• פיתוח ותחזוקה של מערכות ליבה קריטיות בסביבת\nMicro Focus\n- BATCH ו ONLINE המפותחו"
+        },
+        {
+          "company": "Wix",
+          "title": "AI Engineer",
+          "url": "https://jobs.smartrecruiters.com/Wix2/744000169040909",
+          "location": "Tel Aviv, Israel",
+          "experience": "7+ שנות ניסיון",
+          "text_snippet": "As an AI Engineer, you'll work on cutting-edge technologies, tackle challenging technical problems, and influence the engineering culture at Base44. You'll become an industry leader in AI-native development while improving your skills and collaborating with top-notch engineers. You'll be part of a team that lives and breathes AI, redefining how software is built from the ground up.\nIn your day-to-day, you will:\nWork on cutting-edge technologies and become an industry leader\nUse AI to bridge ideation to production in record time without compromising on code quality, security, or architecture.\nI"
+        },
+        {
+          "company": "Medtronic",
+          "title": "Algorithm Test Engineer – Student Position",
+          "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1",
+          "location": "ISR-HA Caesarea Blg C, Israel",
+          "experience": "לא צוינו שנות ניסיון",
+          "text_snippet": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. A Day in the Life Across our global Neuroscience organization, we advance care for some of medicine’s most complex neurological and s"
+        }
+      ],
       "rejected_sample": [
         {
           "company": "apollo",
@@ -370,7 +748,7 @@
           "reason": "Explicit non-Israel location: Portland"
         }
       ],
-      "final_approved_count": 0
+      "final_approved_count": 46
     },
     "demoted_false_positives": [],
     "conclusions": "",
@@ -378,437 +756,6 @@
     "audit_status": "skipped_no_ai_key"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-26T13:26:53.953657+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 354,
-        "successful_scrapes": 314,
-        "failed_scrapes": 40,
-        "scrape_methods": {
-          "ats_api": 145,
-          "html": 163,
-          "playwright": 6,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 13,
-          "Network exception: ConnectionError": 6,
-          "SPA": 5,
-          "LinkedIn": 5,
-          "Network exception: SSLError": 2,
-          "HTTP error 400": 1,
-          "429": 4,
-          "HTTP error 491": 1,
-          "Timeout": 2,
-          "HTTP error 502": 1
-        },
-        "broken_404": [],
-        "failed": [
-          {
-            "name": "AllCloud",
-            "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Akamai Technologies",
-            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Armis",
-            "url": "https://www.armis.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "arplus (Startup)",
-            "url": "https://www.arpalus.com/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Ben-Gurion University of the Negev",
-            "url": "http://bgu.wanted.co.il/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Bluevoyant",
-            "url": "https://www.bluevoyant.com/company/careers",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Cambium",
-            "url": "https://cambium.co.il/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Datwise",
-            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Dentsu",
-            "url": "https://www.linkedin.com/company/dentsuil/about/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Depoint",
-            "url": "https://www.linkedin.com/company/depoint/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "DRS Rada",
-            "url": "https://www.drsrada.com/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "eBay Israel",
-            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Engineering Software Lab (ESL)",
-            "url": "https://esl.co.il/careers/",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "Gavish",
-            "url": "https://gavish.com/careers/",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Harel",
-            "url": "https://www.harel-group.co.il/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "IAI",
-            "url": "https://jobs.iai.co.il/jobs/",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "IBM",
-            "url": "https://www.ibm.com/careers/search?q=israel",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Jit",
-            "url": "https://www.jit.io/careers",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Malam Team",
-            "url": "https://www.malamteam.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "maccabi health",
-            "url": "https://maccabi4u.co.il/careers/search-job-positions/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "MEMO Global",
-            "url": "https://www.memoglobal.com/jobs/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Meta",
-            "url": "https://www.metacareers.com/",
-            "reason": "HTTP error 400"
-          },
-          {
-            "name": "nsKnox",
-            "url": "https://nsknox.net/career/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Partner company",
-            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Pantera",
-            "url": "https://pantera.co.il/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Peax software (EMET group)",
-            "url": "https://peax.co.il/career/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Mastercard",
-            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Medtronic",
-            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Rafael",
-            "url": "https://career.rafael.co.il/",
-            "reason": "HTTP error 491"
-          },
-          {
-            "name": "Recruitx",
-            "url": "https://www.recruitx.co.il/jobs",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "philips",
-            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "SB0",
-            "url": "https://sb0.tech/",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Sheba hospital",
-            "url": "https://www.sheba.co.il/89400",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Taldor Consultants",
-            "url": "https://www.taldor.co.il/careers",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "tech19",
-            "url": "https://www.linkedin.com/company/tech-19/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Walnut",
-            "url": "https://www.walnut.io/jobs/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "upwind",
-            "url": "https://www.upwind.io/careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "yael group",
-            "url": "https://yaelgroup.com/jobs/",
-            "reason": "HTTP error 502"
-          },
-          {
-            "name": "Zap group",
-            "url": "https://zapgroup.co.il/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "SodaStream",
-            "url": "https://www.pepsicojobs.com/main/jobs?keywords=sodastream",
-            "reason": "Network exception: ConnectTimeout"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 1552,
-        "unseen_candidates": 483,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 12,
-        "rejected_location_gate": 172,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Senior Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
-        },
-        {
-          "company": "apollo",
-          "title": "Partner Manager, AI Ecosystems",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
-        },
-        {
-          "company": "apollo",
-          "title": "Principal Product Builder, Data",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Data Scientist, Fraud ",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Amazon",
-          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-          "matched_phrase": "15+ years of hands-on",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
-        },
-        {
-          "company": "Synopsys Israel",
-          "title": "SerDes IP's Applications Engineering, Architect Engineer",
-          "matched_phrase": "15+yrs of Industry",
-          "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
-        },
-        {
-          "company": "Synopsys Israel",
-          "title": "Applications Engineering, Principal Engineer",
-          "matched_phrase": "at least 15 years of experience",
-          "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
-        },
-        {
-          "company": "Salesforce",
-          "title": "Software Engineering Architect",
-          "matched_phrase": "12+ years of",
-          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-        },
-        {
-          "company": "Qualcomm Israel",
-          "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
-          "matched_phrase": "12+ years of",
-          "url": "https://careers.qualcomm.com/careers/job/446719863448"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Bluevoyant",
-          "url": "https://www.bluevoyant.com/company/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IAI",
-          "url": "https://jobs.iai.co.il/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IBM",
-          "url": "https://www.ibm.com/careers/search?q=israel",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 0,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "FLEX",
-            "title": "DFM Engineer",
-            "url": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/Israel-Migdal-Ha-Emek/DFM-Engineer_WD230440?source=Flex_Career_Site",
-            "location": "Migdal Ha-Emek, Israel, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Flex is the diversified manufacturing partner of choice that helps market-leading brands design, build and deliver innovative products that improve the world. A career at Flex offers the opportunity to make a difference and invest in your growth in a respectful, inclusive, and collaborative environment. If you are excited about a role but don't meet every bullet point, we encourage you to apply and join us to create the extraordinary. Job Summary משרת מהנדס/ת אנליזה (DFM) נמצאת באתר פלקס במגדל העמק, האתר מונה כ-2800 עובדים ומשרת למעלה מ-50 חברות. התפקיד מתמקד בניתוח תכנונים של כרטיסים אלקטרוני"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Senior Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Partner Manager, AI Ecosystems",
-            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Principal Product Builder, Data",
-            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Data Scientist, Fraud ",
-            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "Axonius",
-            "title": "Product Security Architect- 9-month temp position",
-            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
-            "location": "United Kindom",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United Kindom"
-          },
-          {
-            "company": "Buildots",
-            "title": "Schedule Integration Specialist Full-time London, UK Read more",
-            "url": "https://buildots.com/careers/E7.67A/",
-            "location": "London, GB",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: London, GB"
-          },
-          {
-            "company": "Amazon",
-            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
-            "location": "Tel Aviv, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "Order Management Specialist - West Coast",
-            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
-            "location": "Portland",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Portland"
-          },
-          {
-            "company": "Crusoe AI",
-            "title": "Staff Software Engineer, Developer Experience",
-            "url": "https://jobs.ashbyhq.com/Crusoe/7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
-            "location": "Sunnyvale, United States",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Sunnyvale, United States"
-          }
-        ],
-        "final_approved_count": 1
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "skipped_no_ai_key"
-    },
     {
       "timestamp": "2026-12-26T19:04:49.761802+00:00",
       "status": "completed",
@@ -3265,6 +3212,762 @@
           }
         ],
         "final_approved_count": 0
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "skipped_no_ai_key"
+    },
+    {
+      "timestamp": "2026-12-27T12:42:25.265441+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 351,
+        "successful_scrapes": 316,
+        "failed_scrapes": 35,
+        "scrape_methods": {
+          "ats_api": 151,
+          "html": 158,
+          "playwright": 7,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 12,
+          "Network exception: ConnectionError": 3,
+          "SPA": 3,
+          "LinkedIn": 4,
+          "Network exception: SSLError": 2,
+          "Timeout": 2,
+          "HTTP error 400": 1,
+          "429": 6,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [],
+        "failed": [
+          {
+            "name": "Akamai Technologies",
+            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "AllCloud",
+            "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Ben-Gurion University of the Negev",
+            "url": "http://bgu.wanted.co.il/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Bluevoyant",
+            "url": "https://www.bluevoyant.com/company/careers",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "Cambium",
+            "url": "https://cambium.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Datwise",
+            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Depoint",
+            "url": "https://www.linkedin.com/company/depoint/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "DRS Rada",
+            "url": "https://www.drsrada.com/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "eBay Israel",
+            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Engineering Software Lab (ESL)",
+            "url": "https://esl.co.il/careers/",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "Harel",
+            "url": "https://www.harel-group.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "IAI",
+            "url": "https://jobs.iai.co.il/jobs/",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "Malam Team",
+            "url": "https://www.malamteam.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "MEMO Global",
+            "url": "https://www.memoglobal.com/jobs/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "jobmaster",
+            "url": "https://www.jobmaster.co.il/",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Meta",
+            "url": "https://www.metacareers.com/",
+            "reason": "HTTP error 400"
+          },
+          {
+            "name": "nsKnox",
+            "url": "https://nsknox.net/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Pantera",
+            "url": "https://pantera.co.il/careers/",
+            "reason": "Network exception: ConnectionError"
+          },
+          {
+            "name": "Partner company",
+            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Cisco",
+            "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Peax software (EMET group)",
+            "url": "https://peax.co.il/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Dentsu",
+            "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Mastercard",
+            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Rafael",
+            "url": "https://career.rafael.co.il/",
+            "reason": "HTTP error 491"
+          },
+          {
+            "name": "Recruitx",
+            "url": "https://www.recruitx.co.il/jobs",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "SB0",
+            "url": "https://sb0.tech/",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "PayPal Israel",
+            "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Sheba hospital",
+            "url": "https://www.sheba.co.il/89400",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "philips",
+            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Taldor Consultants",
+            "url": "https://www.taldor.co.il/careers",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "tech19",
+            "url": "https://www.linkedin.com/company/tech-19/",
+            "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          },
+          {
+            "name": "Walnut",
+            "url": "https://www.walnut.io/jobs/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Zap group",
+            "url": "https://zapgroup.co.il/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "yael group",
+            "url": "https://yaelgroup.com/jobs/",
+            "reason": "HTTP error 502"
+          },
+          {
+            "name": "upwind",
+            "url": "https://www.upwind.io/careers",
+            "reason": "Blocked by server (HTTP 429)"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 1643,
+        "unseen_candidates": 508,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 6,
+        "rejected_location_gate": 167,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "apollo",
+          "title": "Senior Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
+        },
+        {
+          "company": "apollo",
+          "title": "Senior Data Scientist, Growth",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a"
+        },
+        {
+          "company": "apollo",
+          "title": "Partner Manager, AI Ecosystems",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
+        },
+        {
+          "company": "apollo",
+          "title": "Principal Product Builder, Data",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "matched_phrase": "15+ years of hands-on",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
+        },
+        {
+          "company": "Qualcomm Israel",
+          "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
+          "matched_phrase": "12+ years of",
+          "url": "https://careers.qualcomm.com/careers/job/446719863448"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "SerDes IP's Applications Engineering, Architect Engineer",
+          "matched_phrase": "15+yrs of Industry",
+          "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "Applications Engineering, Principal Engineer",
+          "matched_phrase": "at least 15 years of experience",
+          "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
+        },
+        {
+          "company": "Salesforce",
+          "title": "Software Engineering Architect",
+          "matched_phrase": "12+ years of",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Bluevoyant",
+          "url": "https://www.bluevoyant.com/company/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IAI",
+          "url": "https://jobs.iai.co.il/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 0,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "abra",
+            "title": "Technology Architect",
+            "url": "https://www.abra-it.com/en/career/erp/technology-architect/",
+            "location": "Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "Technology Architect\nOpen menu\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nTechnology Architect\nCenter\nOn-site, Full-time\nתיאור התפקיד:\nabra is looking for a Technology Architect to join our team!\nabra's Microsoft Solutions division is looking for an experienced Technology Architect to design and lead technology solutions and integrations in a cloud-based enterprise ERP environment, including interfaces with in"
+          },
+          {
+            "company": "abra",
+            "title": "Systems Engineer – Command & Control",
+            "url": "https://www.abra-it.com/en/career/rd/systems-engineer-command-control/",
+            "location": "Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Systems Engineer – Command & Control\nOpen menu\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nSystems Engineer – Command & Control\nCentral Israel\nOn-site, Full-time\nתיאור התפקיד:\nabra professional services is hiring an Systems Engineer – Command & Control (C2) Systems Development\nThe role includes\nSystem engineer for projects in the fields of command and control (C4I) systems, air defense, training, and connectivi"
+          },
+          {
+            "company": "Cato Networks",
+            "title": "Software Engineer, Data Solutions (Data Platform Group)",
+            "url": "https://www.catonetworks.com/careers/careers-post/5087768101?gh_jid=5087768101",
+            "location": "Tel Aviv District, Israel",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "Cato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.\nJoin us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.\nWe’re looking fo"
+          },
+          {
+            "company": "Connecteam",
+            "title": "Senior Backend Engineer",
+            "url": "https://connecteam.com/careers/6209632004",
+            "location": "Tel Aviv District, Israel",
+            "experience": "8+ שנות ניסיון",
+            "text_snippet": "Careers at Connecteam\nAll open positions\nSenior Backend Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other.\nConnecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling t"
+          },
+          {
+            "company": "CBC ISRAEL",
+            "title": "אנליסט/ית תכנון מסחרי- בני ברק",
+            "url": "https://career.adamtotal.co.il/?token=4fiBEcF763Em2UKTVQ4OPb1hiX9SxJtoMHssWX#job-18052",
+            "location": "בני ברק",
+            "experience": "1+ שנות ניסיון",
+            "text_snippet": "אנליסט/ית תכנון מסחרי- בני ברק\nמס' משרה: 18052\nתכנון מסחרי אלכוהול\nשיווק\nגוש דן |\nמשרת חבר מביא חבר\nחברת CBC ISRAEL המייצרת ומשווקת את המותגים קוקה-קולה, נביעות, פריגת, טרה ועוד מגייסת אנליסט/ית תכנון מסחרי במשרדי החברה ...\nהגשת מועמדות\nחברת CBC ISRAEL המייצרת ומשווקת את המותגים קוקה-קולה, נביעות, פריגת, טרה ועוד מגייסת אנליסט/ית תכנון מסחרי במשרדי החברה בבני ברק\nמחפש/ת תפקיד שמשלב חשיבה אנליטית, ראייה עסקית והשפעה על הפעילות המסחרית? זו ההזדמנות שלך להשתלב בתפקיד מגוון הכולל ניתוח נתונים, תכנון מכירות, ניהול תקציבים ובניית תחזיות.\nטעימה מהתפקיד:\nתכנון ובקרה של הפעילות המסחרית בערוצי המכירה הש"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "מנהל/ת פרויקטי BI",
+            "url": "https://careers.eladsoft.com/jobs/1008610/",
+            "location": "ירושלים",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - מנהל/ת פרויקטי BI   #1008610\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nמנהל/ת פרויקטי BI\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008610\nקצת על התפקיד:\n• ניהול והובלת מערך ה-BI באגף מערכות מידע, לרבות ניהול פרויקטים מקצה לקצה – מאיסוף דרישות ואפיון ועד לפיתוח, הטמעה ותחזוקה.\n• תכנון, פיתוח ותחזוקה של תהליכי ETL באמצעות SSIS ומחסני נתונים.\n• בניית מודלים אנליטיים וקוביות מידע באמצעות SSAS ו-Tabular.\n• כתיבה ואופטימיזציה של שאילתות SQL מורכבות ופיתוח דוחות ולוחות בקרה (Dashboards).\n• ניהול צוותי פיתוח ואנליזה, הגדר"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "Data Analyst",
+            "url": "https://careers.eladsoft.com/jobs/1008791/",
+            "location": "ירושלים",
+            "experience": "6+ שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה -  Data Analyst #1008791\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nData Analyst\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008791\nקצת על התפקיד:\n• שליפה, עיבוד וניתוח נתונים ממסדי נתונים גדולים באמצעות SQL, Python וכלי BI.\n• הפיכת נתונים גולמיים לתובנות עסקיות התומכות בתהליכי קבלת החלטות.\n• ניהול נתונים, לרבות יצירה, עדכון ומחיקה.\n• זיהוי וניתוח מגמות ודפוסים במאגרי נתונים גדולים באמצעות שיטות סטטיסטיות מתקדמות.\n• גיבוש המלצות ותובנות לשיפור מוצרים ותהליכים עסקיים.\n• עבודה בשיתוף פעולה עם מנהלי מוצר, צוותי פיתוח וגור"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "Senior Cloud Data Platform Engineer",
+            "url": "https://careers.eladsoft.com/jobs/1008618/",
+            "location": "חיפה",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Senior Cloud Data Platform Engineer #1008618\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nSenior Cloud Data Platform Engineer\nDevOps & Cloud\nBI & Data\nגוש דן\nהשפלה\nהשרון\nחיפה והקריות\nמשרה מס’ 1008618\nקצת על התפקיד:\n• הובלה מקצועית של תשתיות Data בענן בתפקיד Hands-On, בדגש על Azure ובאחריות גם על סביבות AWS\n• הקמה, תחזוקה ושדרוג של פלטפורמות Azure Databricks, Microsoft Fabric, Azure Data Lake Storage ו-Azure Data Factory\n• הקמה ותפעול של תשתיות Data בסביבת AWS בהתאם לצורכי הארגון\n• פיתוח אוטומציות להקמת תשתיות ולפר"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "דרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה",
+            "url": "https://careers.eladsoft.com/jobs/1008784/",
+            "location": "ירושלים",
+            "experience": "6+ שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - דרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה #1008784\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nדרוש/ה מנהל/ת מרכז המצוינות (COE) דאטה\nAdministration & Operations\nBI & Data\nגוש דן\nירושלים יו\"ש\nהשפלה\nהשרון\nמשרה מס’ 1008784\nקצת על התפקיד:\nניהול והובלת מרכז המצוינות (COE) בעולמות הדאטה והבינה המלאכותית, תוך קידום והטמעת פתרונות Data & AI במגזר הממשלתי.\nניהול ישיר, פיתוח והנחיה מקצועית של צוות המונה שישה עובדים, בניית תוכניות עבודה שנתיות והובלת תהליכים אסטרטגיים.\nניהול מקצה לקצה של אסטרטגיות ופרויקטים מורכבים בעולמות הד"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "Junior AI & BI Developer",
+            "url": "https://careers.eladsoft.com/jobs/1008395/",
+            "location": "חיפה",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Junior AI & BI Developer #1008395\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nJunior AI & BI Developer\nBI & Data\nגוש דן\nהשרון\nחיפה והקריות\nהשפלה\nמשרה מס’ 1008395\nקצת על התפקיד:\n• פיתוח ותחזוקה של תהליכי איסוף והעברת נתונים ממערכות שונות למסד נתונים מרכזי.\n• פיתוח דוחות ודשבורדים בפלטפורמה פנימית, החל מהגדרת הצורך מול בעלי העניין ועד להצגת הנתונים.\n• מדידה וניתוח של תהליכים עסקיים והפקת תובנות התומכות בקבלת החלטות.\n• ניהול ותחזוקה של Jira ומוצרי Atlassian בסביבת Cloud, לרבות פרויקטים, שדות, Workflows ואוטומציות.\n•"
+          },
+          {
+            "company": "Elad Software Systems",
+            "title": "Junior BI Developer",
+            "url": "https://careers.eladsoft.com/jobs/1008704/",
+            "location": "ירושלים",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Junior BI Developer #1008704\nSkip to content\nלאתר אלעד\nNavigation menu\nלאתר אלעד\nJoin Our Journey\nJunior BI Developer\nBI & Data\nירושלים יו\"ש\nהשפלה\nמשרה מס’ 1008704\nקצת על התפקיד:\n• פיתוח ותחזוקה של מערכות ודוחות BI ארגוניים.\n• השתלבות במגוון צוותי BI בהתאם לצורכי הארגון, לצורך תגבור ומתן מענה מקצועי.\n• למידה והיכרות עם מערכות BI קיימות ותהליכים עסקיים, וסיוע בבניית דוחות ומודלים אנליטיים.\n• תחזוקת תהליכי נתונים קיימים, איתור וטיפול בתקלות.\n• עבודה עם בסיסי נתונים, כתיבת שאילתות SQL ואופטימיזציה של ביצועים.\nמה אנחנו מחפשים?\n• השכלה רלוונט"
+          },
+          {
+            "company": "Elbit Systems Ltd",
+            "title": "System Engineer",
+            "url": "https://elbitsystemscareer.com/job/?jid=21318",
+            "location": "Rosh HaAyin",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "We are looking for\nA Senior System Engineer to join our team at the company site in Rosh HaAyin and help turn our vision into reality: building a comprehensive solution for managing autonomous aerial vehicles.\nOur work involves cutting-edge technologies and algorithms, addressing unique challenges such as autonomous navigation, mission planning, command & control frameworks, and sensor integration.\nYou will play a key role in orchestrating these multidisciplinary elements into a unified, high-performance solution — from ideation to field deployment, shaping the future of Elbit’s C4I and Cyber "
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט/ית אקטואריה ביטוח חיים",
+            "url": "https://g-stat.com/careers/#job-JB-3271",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3271\nאנליסט/ית אקטואריה ביטוח חיים\nפתח פרטים\nגוש דן · אנליסט\nתיאור התפקיד\nכשהדאטה פוגש את עולם האקטואריה אנחנו מגייסים Data Analyst! רוצה לדעת מה עומד מאחורי המספרים בעולם ביטוח החיים? איך נתונים הופכים לתובנות פיננסיות משמעותיות?\nלחברת ביטוח מובילה דרוש/ה Data Analyst לתפקיד המשלב עולמות דאטה, פיננסים ואקטואריה, עם הזדמנות להעמיק בתחום מקצועי מבוקש ולפתח מומחיות ייחודית.\nאיך ייראה היום שלך?\nניתוח ועיבוד נתונים מורכבים בתחום ביטוח החיים.\nעבודה על תהליכי מאזן ודיווח פיננסי בהתאם לתקני IFRS.\nהשתלבות בצוות אקטואריה ועבודה לצד אנליסטים נוספים.\nדרישות\nתואר ראשון רלוונטי – סטטיסטיקה, מתמטיקה, הנד"
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט/ית רומינג וקשרי מפעילים",
+            "url": "https://g-stat.com/careers/#job-JB-3264",
+            "location": "Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "JB-3264\nאנליסט/ית רומינג וקשרי מפעילים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאנחנו מגייסים אנליסט/ית רומינג וקשרי מפעילים\nהתפקיד כולל התחשבנויות קשרי מפעילים בארץ  ובחו\"ל שליפת דוחות, קבלת דוחות מהמפעילים, ביצוע השוואות ובקשת חשבוניות.\nהתחשבנות חודשית עם ספקי תוכן: הפקת דוחות וביצוע ההתחשבנות.\nדוחות רומינג שוטפים: דוחות יומיים – פילוח חבילות ומעקב עמידה ביעדים; דוחות שבועיים וחודשיים במערכת ה BI.\nניתוחי רומינג לפי צורך: ניתוחים משתנים, כולל ניתוח חו\"ל\nניתוחי קשרי מפעילים\nבניית בקרות ועבודה מול המחלקות- המשפטית, מערכות מידע והונאות.\nהמשרה ממוקמת ביקום\nדרישות\nתואר ראשון בהנדסת תעשייה וניהול, כלכלה או מנ"
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט/ית שיווק ודיגיטל",
+            "url": "https://g-stat.com/careers/#job-JB-3263",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3263\nאנליסט/ית שיווק ודיגיטל\nפתח פרטים\nאנליסט\nתיאור התפקיד\nדרוש/ה אנליסט/ית שיווק ודיגיטל! לארגון גדול ומוכר עם נוכחות בינלאומית דרוש/ה אנליסט/ית שיווק ודיגיטל לתפקיד המשלב אנליזה, דאטה והבנה עסקית, עם השפעה על פעילות השיווק והביצועים העסקיים.\nמיקום: מרכז הארץ | מודל עבודה היברידי\nמה בתפקיד?\nניתוח ביצועי קמפיינים ופעילות דיגיטלית והפקת תובנות לשיפור.\nניתוח התנהגות לקוחות, מגמות רכישה וביצועי מכירות.\nזיהוי הזדמנויות לצמיחה ולהגדלת הכנסות.\nעבודה עם GA4 וכלי אנליטיקה נוספים.\nבנייה ותחזוקה של דוחות ודשבורדים, הצלבת נתונים והצגת תובנות לגורמים עסקיים.\nדרישות\nתואר ראשון בכלכלה, מנהל עסקים, סטטיסט"
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט סיכונים לחצי משרה",
+            "url": "https://g-stat.com/careers/#job-JB-3258",
+            "location": "Israel",
+            "experience": "1+ שנות ניסיון",
+            "text_snippet": "JB-3258\nאנליסט סיכונים לחצי משרה\nפתח פרטים\nאנליסט\nתיאור התפקיד\nמחפשים את אנליסט/ית הסיכונים הבא/ה שלנו!\nאוהבים דאטה, מודלים וחשיבה אנליטית? רוצים להשתלב בעולם הפיננסי, לעבוד על תהליכים מורכבים ולהשפיע על החלטות עסקיות? זו ההזדמנות שלכם! 🚀\n🕒 חצי משרה | משרה זמנית לחצי שנה עם אופציה להמשך קבוע\n🔍 מה עושים בתפקיד?\n📈 פיתוח ותחזוקה של מודלים לניהול סיכוני אשראי בחטיבה הבנקאית.\n💻 פיתוח תהליכים אנליטיים מורכבים ועבודה עם נתונים לצורך הפקת תובנות.\n🤝 עבודה אנליטית מול לקוחות וגורמים עסקיים, כולל פגישות, אפיון צרכים ומתן פתרונות.\n🛠️ עבודה עם כלי אנליזה מתקדמים: SQL | SAS | Python.\nדרישות\n🎯 מה אנחנו מחפשי"
+          },
+          {
+            "company": "G-stat",
+            "title": "DATA ANALYST לתחום הסיכונים",
+            "url": "https://g-stat.com/careers/#job-JB-3255",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3255\nDATA ANALYST לתחום הסיכונים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nמשרת Data Analyst לתחום ניהול הסיכונים | משרה לשנה עם אופציה להארכה!לארגון גדול דרוש/ה Data Analyst בתחום ניהול סיכוני האשראי, לתפקיד הכולל אחריות על תהליכי דאטה משמעותיים בארגון.\nאיך יראה היום שלך? תחקור תוצאות ומקורות נתונים, תחזוקה ופיתוח של מודלים לניהול סיכוני אשראי, ייעול ופישוט תהליכים מורכבים, לצד תיעוד המתודולוגיה ותהליכי העבודה. העבודה מתבצעת כחלק מצוות פיתוח רחב, בשיתוף עובדי הבנק, ועוסקת בפיתוח ובהרצת מודלים בעולם ניהול הסיכונים.\nאזור המרכז | היברידי | משרה לשנה עם אופציה להארכה\nדרישות\nתואר ראשון רלוונטי: הנדסת תעשיי"
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט/ית רכש",
+            "url": "https://g-stat.com/careers/#job-JB-3251",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3251\nאנליסט/ית רכש\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאוהבים לנתח מספרים, לזהות הזדמנויות, להבין מה עומד מאחורי הצעות מחיר ולחבר בין דאטה לעולם העסקי? זו הזדמנות לקחת חלק בתהליכי רכש משמעותיים, להשפיע על מחירים, תנאי התקשרות והחלטות עסקיות!\nאנחנו מגייסים אנליסט/ית רכש לתפקיד שמשלב חשיבה אנליטית, הבנה עסקית ועבודה מול מגוון התקשרויות וספקים. 🚀\nמה עושים בתפקיד?\n📑 ניתוח הצעות מחיר והסכמים – קריאה וניתוח של הצעות, הסכמים ונספחים, פירוק רכיבי מחיר וזיהוי הגורמים המשפיעים על העלויות.\n🔎 זיהוי סעיפים מהותיים – בחינת תנאי תשלום, מנגנוני עדכון מחיר, SLA, קנסות, תקופות התקשרות ותנאי יציאה, והצפת המשמעויות "
+          },
+          {
+            "company": "G-stat",
+            "title": "אנליסט חיתום ותביעות",
+            "url": "https://g-stat.com/careers/#job-JB-3248",
+            "location": "Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "JB-3248\nאנליסט חיתום ותביעות\nפתח פרטים\nאנליסט\nתיאור התפקיד\nהזדמנות מעולה להיכנס לעולם הדאטה והאנליטיקה 📊\nלפרויקט משמעותי בעולם הביטוח, אנחנו מחפשים אנליסט/ית חיתום ותביעות (ג'וניור/ית עם ראש גדול והרבה פוטנציאל) להחלפה לחל\"ד – עם אופציה ממשית להמשך ארוך טווח\nמה מחכה לכם אצלנו:\nניתוח תהליכי חיתום ותביעות לטובת ייעול וחיסכון בעלויות\nעבודה שוטפת עם SQL, Excel\nצוות מקצועי, תומך ומשפחתי\nמיקום סופר נגיש – צמוד לתחנת הרכבת\nהיקף משרה: 80% משרה עם אופציה לעלייה ל-100% בהמשך\nדרישות\nמה אנחנו מחפשים:תואר ראשון בהנדסת תעשייה וניהול, סטטיסטיקה, מתמטיקה, כלכלה\nשליטה ב-SQL (אפשר גם מהלימודים)\nחשיבה אנליטית חד"
+          },
+          {
+            "company": "G-stat",
+            "title": "Data Product Manager",
+            "url": "https://g-stat.com/careers/#job-JB-3230",
+            "location": "Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "JB-3230\nData Product Manager\nפתח פרטים\nניהול פרויקטים\nתיאור התפקיד\nאנחנו מגייסים Data Product Manager מנוסה, עם חשיבה עסקית חדה והבנה בעולמות ה-Data והמודלים הסטטיסטיים. תפקיד משמעותי המחבר בין Business, Data וטכנולוגיה ובעלת יכולת השפעה על פתרונות אנליטיים לאתגרים עסקיים ואסטרטגיים!\nמשרה היברידית | ממוקמת על קו רכבת\nמה תעשו בתפקיד?\nהובלת מוצרים ופתרונות מבוססי דאטה מקצה לקצה– מהבנת הצרכים ועד להטמעה בתהליכים העסקיים.\nאפיון פתרונות הנשענים על מודלים אנליטיים ו-Machine Learning תוך תרגום צרכים עסקיים לדרישות דאטה.\nבניית תוכנית עבודה ו-Roadmap מוצרי.\nניהול תהליך הפיתוח בשיתוף פעולה עם Data Scien"
+          },
+          {
+            "company": "G-stat",
+            "title": "Marketing Data Analyst לצוות לקוחות פרטיים",
+            "url": "https://g-stat.com/careers/#job-JB-3223",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3223\nMarketing Data Analyst לצוות לקוחות פרטיים\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאוהבים לנתח נתונים ולהבין מה באמת עובד בשיווק? 📊אנחנו מגייסים Marketing Data Analyst לצוות אנליזה של לקוחות פרטיים!\nבמסגרת התפקיד תנתחו את התנהגות הלקוחות במועדונים השונים ותמדדו את האפקטיביות של מהלכים עסקיים ושיווקיים. תפתחו דוחות, תהליכי בקרה וכלי מדידה, תבנו ותנתחו קמפיינים שיווקיים במערכת Online to Offline Marketing, ותעבדו עם נתונים ממערכות שונות כדי להפיק תובנות עסקיות ולזהות הזדמנויות לצמיחה.\nאזור המרכז | היברידי\nדרישות\nתואר ראשון בתחום ריאלי – חובה. תואר שני – יתרון.•\tלפחות שנתיים ניסיון כ- Marketing Data"
+          },
+          {
+            "company": "G-stat",
+            "title": "מפתח/ת מודלים",
+            "url": "https://g-stat.com/careers/#job-JB-3214",
+            "location": "Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "JB-3214\nמפתח/ת מודלים\nפתח פרטים\nגוש דן · Full Time · DS\nתיאור התפקיד\nאם אתם אוהבים לשלב בין ,Data טכנולוגיה, אנליזה וחשיבה עסקית — זו יכולה להיות ההזדמנות הבאה שלכם!\nעובד/ת חברה מהיום הראשון| משרה היברידית| מיקום מרכזי\nאנחנו  מגייסים אנליסט.ית מפתח\\ת מודלים להצטרף לתפקיד משמעותי הכולל פיתוח מודלי חיזוי ומודלי החלטה (20%), ניתוח תהליכים עסקיים מורכבים ועבודה עם מאגרי מידע וכלים מתקדמים.\nמה תעשו בתפקיד?\nביצוע אנליזות מורכבות לתהליכים עסקיים, הסקת מסקנות וגיבוש המלצות לשיפור\nאחריות על תהליכי ניטור ובקרת יישום מודלי חיזוי ומודלי החלטה דרך בניית מערך דוחות\nפיתוח ויישום מודלי חיזוי ומודלי החלטה תוך "
+          },
+          {
+            "company": "G-stat",
+            "title": "Lead Data Engineer",
+            "url": "https://g-stat.com/careers/#job-JB-3211",
+            "location": "Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "JB-3211\nLead Data Engineer\nפתח פרטים\nDE\nתיאור התפקיד\nרוצים להוביל ולהשפיע על תשתית הדאטה של ארגון מוביל? אנחנו מחפשים Lead Data Engineer להובלת בנייה ותחזוקה של פלטפורמת הדאטה הארגונית, הובלת מעבר הדרגתי לענן, וניהול צוות Data Engineers ו-DBA. לבעלי/ות ראייה ארכיטקטונית, ניסיון עשיר בעולמות DWH ו-ETL/ELT, ותשוקה להובלת תהליכים הנדסיים מקצה לקצה – המקום איתנו!מה כולל התפקיד?\nהובלה מקצועית וניהולית: הובלת תחום Data Engineering בארגון, כולל ניהול ישיר של צוות Data Engineers ו-DBA.\nפלטפורמת הדאטה וה-DWH: אחריות מקצה לקצה על פיתוח, תחזוקה ושיפור תהליכי ETL ו-ELT סביב סביבת Teradata ו-Informatica הק"
+          },
+          {
+            "company": "G-stat",
+            "title": "DATA SCIENTIST",
+            "url": "https://g-stat.com/careers/#job-JB-3199",
+            "location": "Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "JB-3199\nDATA SCIENTIST\nפתח פרטים\nDS\nתיאור התפקיד\nכשה-AI פוגש את עולם הבריאות - נפתחות אפשרויות חדשות.\nאנחנו מחפשים Data Scientist עם ניסיון מעשי ב-Machine Learning, NLP ו-Generative AI, להצטרפות לצוות AI & Big Data ולהובלת פתרונות מתקדמים בעלי השפעה אמיתית.\nזו הזדמנות לקחת חלק בפיתוח הדור הבא של פתרונות AI – משילוב מודלי ML קלאסיים ועד בניית Agents, ארכיטקטורות RAG ופתרונות NLP מתקדמים, תוך עבודה עם דאטה רפואי מורכב וטכנולוגיות חדשניות.\nמה מחכה לך בתפקיד?\nהובלת פרויקטי Data Science מקצה לקצה – מהגדרת הבעיה ועד העלאת הפתרון ל-Production.\nפיתוח והטמעת מודלי ML ו-NLP לעיבוד, סיווג וחילוץ מידע מטק"
+          },
+          {
+            "company": "G-stat",
+            "title": "DATA ANALYST",
+            "url": "https://g-stat.com/careers/#job-JB-3189",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3189\nDATA ANALYST\nפתח פרטים\nאנליסט\nתיאור התפקיד\nאנחנו מגייסים Data Analyst למוקד מכירות! חי/ה ונושמ/ת דאטה? יודע/ת איך לתרגם מספרים למהלכים מנצחים בשטח? מחפש/ת תפקיד משמעותי, מאתגר ובית מקצועי ויציב לגדול בו?\nאנחנו מחפשים את ה-Data Analyst הבא/ה שלנו לניהול ואופטימיזציה של קמפיינים במוקד מכירות מוביל!\nמה כולל התפקיד\nניהול אופרטיבי מקצה לקצה: הובלת קמפיינים במוקד וביצוע אופטימיזציה שוטפת בזמן אמת בניית דאשבורדים: הקמת דוחות מדידה ובקרה מתקדמים למעקב אחר כלל הפעילויות תובנות שמזיזות מחט: ניתוח עומק של נתונים, תחקור והפקת המלצות אופרטיביות שמקדמות את היעדים העסקיים\nדרישות\nלפחות שנתיים ניסיון ב"
+          },
+          {
+            "company": "G-stat",
+            "title": "ML Engineer",
+            "url": "https://g-stat.com/careers/#job-JB-3160",
+            "location": "Israel",
+            "experience": "1+ שנות ניסיון",
+            "text_snippet": "JB-3160\nML Engineer\nפתח פרטים\nDE\nתיאור התפקיד\nמחלקת ה Data & AI שלנו ממשיכה לצמוח, ואנחנו מחפשים Machine Learning Engineer  שיצטרפו לצוות ה-Data שלנו בארגון פיננסי מוביל!\nאם אתם חיים ונושמים טכנולוגיה, אוהבים לעבוד עם Data בהיקפים גדולים ורוצים לקחת חלק בפיתוח פתרונות AI  ו-ML מתקדמים– אולי זו ה-Model Fit  שחיפשתם!\nמיקום: על קו רכבת\nמודל עבודה: היברידי\nמה תעשו ביום יום?\nפיתוח וארכיטקטורה: כתיבת קוד Python ברמה גבוהה, בדגש על ,OOP פיתוח סקריפטים מורכבים ב-Bash וכתיבת שאילתות SQL לשליפה ועיבוד של כמויות Data גדולות.\nפיתוח APIs וממשקים: עבודה עם ספריות Pandas, Streamlit Django ו- FastAPI לפיתוח, "
+          },
+          {
+            "company": "G-stat",
+            "title": "Data scientist",
+            "url": "https://g-stat.com/careers/#job-JB-3159",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "JB-3159\nData scientist\nפתח פרטים\nDS\nתיאור התפקיד\nהמודל הכי טוב בעולם לא שווה הרבה אם הוא לא פותר בעיה עסקית אמיתית.אנחנו מגייסים Data Scientist ליחידת המעבדה של חטיבת האסטרטגיה בארגון פיננסי גדול ומוביל. היחידה עוסקת בפיתוח מודלים מתקדמים לפתרון בעיות עסקיות ולקידום היעדים האסטרטגיים של הארגון.\nדרישות\n🔎 מה חשוב לנו?•\tתואר אקדמי רלוונטי (כלכלה / הנדסת תעשייה וניהול בהתמחות מערכות מידע / סטטיסטיקה).\nלפחות 2–3 שנות ניסיון כ-Data Scientist.\nשליטה גבוהה ב-SQL (עבודה מול DB, שליפות מורכבות ובניית תהליכים) וב-Python.\nניסיון בהבנת בעיה עסקית, גיבוש ופיתוח פתרון אנליטי מתאים.\nניסיון בביצוע אנליזות והצג"
+          },
+          {
+            "company": "Global-e",
+            "title": "Security Analyst - Temporary position",
+            "url": "https://www.comeet.com/jobs/global-e/62.002/security-analyst---temporary-position/D7.773",
+            "location": "Petah-Tikva, Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "Description:\nGlobal-e (Nasdaq: GLBE) is the world’s leading platform for global direct-to-consumer e-commerce, enabling brands and retailers to seamlessly sell worldwide, delivering localized experiences across markets.\nTrusted by some of the world’s most recognized brands including Adidas, Alo Yoga, Logitech, Hugo Boss, Marc Jacobs, and Victoria’s Secret, we operate on a massive global scale through dynamic teams across North America, EMEA, and APAC.\nOur technology-based end-to-end solution combines advanced localization capabilities, streamlined global operations and extensive big-data analy"
+          },
+          {
+            "company": "Harel Insurance & Finance",
+            "title": "אנליסט/ית מחקר לאגף ניהול סיכונים",
+            "url": "https://career.adamtotal.co.il/?token=6675d401-0dee-428a-a776-5d41885d16b0-harel#job-5896",
+            "location": "רמת גן",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "אנליסט/ית מחקר לאגף ניהול סיכונים\nמס' משרה: 5896\nמחלקת ניהול סיכונים תפעוליים\nגוש דן | בית הראל רמת גן\nאיך ייראה היומיום שלך?\n\nתואר ראשון בכלכלה/מנהל עסקים/משפטים/תואר דומה אחר.\nשליטה טובה ביישומי Office. \nניסיון מקצועי רלו...\nלפרטים והגשת מועמדות\nאיך ייראה היומיום שלך\n?\nתואר ראשון בכלכלה/מנהל עסקים/משפטים/תואר\nדומה אחר.\nשליטה טובה ביישומי\nOffice\n.\nניסיון מקצועי\nרלוונטי בבחינת תהליכים, בקרה, ביקורת, ניהול סיכונים\n.\nחשיבה ביקורתית\n,\nסקרנות, יכולת תחקור וזיהוי סיכונים ונקודות כשל\n.\nיכולת למידה\nעצמאית וכתיבה מקצועית ברמה גבוהה.\nניסיון בביקורת פנימית/ניהול סיכונים\nתפעוליים בחברת ביטוח – יתרון.\nמה "
+          },
+          {
+            "company": "Harel Insurance & Finance",
+            "title": "AI Engineer",
+            "url": "https://career.adamtotal.co.il/?token=6675d401-0dee-428a-a776-5d41885d16b0-harel#job-5844",
+            "location": "רמת גן",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "AI Engineer\nמס' משרה: 5844\nAI Engineering\nגוש דן | בית הראל רמת גן\nחטיבת ה-AI של הראל מובילה הקמה ופיתוח של פלטפורמות AI וכלים חכמים המשולבים ישירות בתהליכי הליבה של חברת ביטוח ופיננסים ג...\nלפרטים והגשת מועמדות\nחטיבת ה-\nAI\nשל הראל מובילה הקמה ופיתוח של\nפלטפורמות\nAI\nוכלים חכמים\nהמשולבים ישירות בתהליכי הליבה של חברת ביטוח ופיננסים גדולה.\nאנחנו מגייסים\nAI Engineer\nלתפקיד\nhands-on\n, המתמקד בבניית\nSmart Agents\n, פתרונות\nRAG\nומערכות\nLLM-based\nהמשמשות יחידות עסקיות, תפעוליות ודיגיטליות בארגון.\nהתפקיד משלב\nעבודה טכנולוגית עמוקה\nעם הבנה של תהליכים ארגוניים, רגולציה ו-\nscale\n, כחלק מצוות מרכזי שמפתח יכ"
+          },
+          {
+            "company": "Ness",
+            "title": "מנתח/ת מערכות ומנהל/ת פרויקטי דאטה ואינטגרציה",
+            "url": "https://www.ness-tech.co.il/careers/job/43609",
+            "location": "אזור המרכז, Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "לנס (NESS) דרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטי דאטה ואינטגרציה.\nהתפקיד כולל ניהול פרויקטים אסטרטגיים וחוצי ארגון וניתוח והקמת מערכות אינטגרציה מרובות ממשקים.\nבנוסף, עבודה מול משתמשים, הגדרת דרישות וכתיבת אפיונים טכניים ופונקציונליים.\nמשרה מלאה, בתל אביב.\nדרישות:\nהשכלה רלוונטית - חובה.\nניסיון של 3 שנים ומעלה בניתוח מערכות וניהול פרויקטים - חובה.\nניסיון בהקמת מערכות חדשות מרובות ממשקים - חובה.\nניסיון בניהול פרויקטי אינטגרציה בארגונים גדולים - חובה.\nניסיון בכתיבת מסמכי אפיון, כולל בניית Source to Target, ליווי פיתוח ובניית תסריטי בדיקות - חובה.\nניסיון באפיון קבצי XML ו-JSON - חובה.\nניסיון בעבודה"
+          },
+          {
+            "company": "Nisha Group",
+            "title": "Electronics Engineer",
+            "url": "https://www.nisha.co.il/job/12925/",
+            "location": "Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "דרוש/ה Electronics Engineer - 12925 - נישה השמה להייטק\nלהרשמה / התחברות\nמגייסים עובדים?\nמגייסים עובדים?\nעמוד הבית\nהייטק\nBoard Design\nElectronics Engineer\nפייסבוק\nמסנג'ר\nלינקדאין\nוואטסאפ\nמייל\nElectronics Engineer\nשפלה\nתיאור המשרה:\nדרוש/ה Electronics Engineer הצטרפות לצוות, לתכנון מעגלים אנלוגיים ומתח גבוה (דיוק גבוה, רעש נמוך), לעבודה על מערכות מתקדמות בתעשיית המוליכים למחצה.\nהתפקיד כולל הובלת פיתוח מקצה לקצה, עבודה רב-תחומית עם צוותים שונים ושימוש בטכנולוגיות מתקדמות וסימולציות.\nכפיפות לר\"צ- יש שני תקנים (סניור ומייד לבל).\nיש מודל היברדי של יום מהבית\nדרישות המשרה:\nתואר ראשון/שני/דוקטורט בהנדסת"
+          },
+          {
+            "company": "Nisha Group",
+            "title": "Software Engineer",
+            "url": "https://www.nisha.co.il/job/14095/",
+            "location": "Israel",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "דרוש/ה Software Engineer - 14095 - נישה השמה להייטק\nלהרשמה / התחברות\nמגייסים עובדים?\nמגייסים עובדים?\nעמוד הבית\nהייטק\nSoftware Engineer\nSoftware Engineer\nפייסבוק\nמסנג'ר\nלינקדאין\nוואטסאפ\nמייל\nSoftware Engineer\nשפלה\nתיאור המשרה:\nלסטארט-אפ ממודיעין שעוסקת בתחום הלייזר ליירוט רחפנים בתחום הצבאי דרוש/ה מהנדס/ת תוכנה כחלק מהתפקיד יפתח בשפות C++/C, הצטרפות למהנדסת בצוות.\nאין מודל היברדי\nדרישות המשרה:\nלפחות שנתיים נסיון ב- interfacing peripherals (UART, USB, PCIe, etc.) – חובה\nנסיון בשפות C++/C – חובה\nנסיון על מערכות Linux/Windows – חובה\nנסיון ב-GStreamer או FFmpeg – חובה\nנכונות לשעות עבודה לא שגרתיות "
+          },
+          {
+            "company": "One technologies",
+            "title": "מנהל/ת מערכות מידע",
+            "url": "https://www.one1.co.il/careers/#job-3679",
+            "location": "שפיים, Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "מנהל/ת מערכות מידע\nמשרה מלאה\nשפיים\nלפרטים\nלסגור\nתיאור התפקיד:\nלחברה בינלאומית מובילה בתחום הבריאות והטכנולוגיה הרפואית דרוש/ה מנהל/ת מערכות מידע.\nהתפקיד כולל אחריות על מערכות הליבה של הארגון, בדגש על מערכת ה-ERP, קידום והעמקת תהליכי יישום, הטמעת פתרונות חדשים ועבודה מול מגוון ממשקים ארגוניים.\nתיאור התפקיד:\nאחריות על תחזוקה, פיתוח ויישום של מערכות המידע הארגוניות מול ספקי המערכות, בדגש על מערכת ה-ERP.\nמתן תמיכה אפליקטיבית למשתמשים.\nתיאום ועבודה מול הגורמים המספקים שירותי IT ואבטחת מידע ברמת הקבוצה.\nעבודה שוטפת מול הנהלת החברה בארץ.\nייזום וקידום תהליכי העמקת יישום במערכות הקיימות.\nאחריות על הטמע"
+          },
+          {
+            "company": "One technologies",
+            "title": "מגייסת מפתח/ת תהליכי ETL משרה בלעדית בירושלים (AK 2817)",
+            "url": "https://www.one1.co.il/careers/#job-3654",
+            "location": "ירושלים",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "מגייסת מפתח/ת תהליכי ETL משרה בלעדית בירושלים (AK 2817)\nמשרה מלאה\nירושלים\nלפרטים\nלסגור\nשם הפרויקט:\nBIG DATA כולל שלב הביניים\nתיאור הפרויקט:\nמפתח העשרה ומנתח העשרה בפרויקט ביג דאטא ובשלב הביניים\nאשכול: 2  תפקיד: 2.3 (מפתח תוכנה)  רמה: ג\nתיאור התפקיד הנדרש:\nמפתח ומנתח תהליכי ETL לאגם הנתונים ולחדר מחקר. בעל התפקיד יידרש להבין את התהליך העסקי, לזהות את מקורות הנתונים הפנימיים והחיצוניים, לאפיין את המידע הנדרש, לאפיין את תהליכי העברת המידע ותהליכי הבקרה, שלמות וטיוב הנתונים. כולל מידול ראשוני של הנתונים ל DATA VAULT\nדרישות סף בנושא השכלה:\nאקדמאי בעל תואר ראשון במדעי המחשב או בהנדסת מחשבים.\nאו\nתואר"
+          },
+          {
+            "company": "One technologies",
+            "title": "מפתח /ת ואבטחת מידע לארגון גדול בירושלים (AK 28029)",
+            "url": "https://www.one1.co.il/careers/#job-3629",
+            "location": "ירושלים",
+            "experience": "2+ שנות ניסיון",
+            "text_snippet": "מפתח /ת ואבטחת מידע לארגון גדול בירושלים (AK 28029)\nמשרה מלאה\nירושלים\nלפרטים\nלסגור\nפיתוח מערכות מורכבות מקצה לקצה בארכיטקטורת C# Full Stack וממשקי Core ASP, Stateless וכן פיתוח Avalonia UI- ו Blazor- משתמש מתקדמים\nהתפקיד כולל עבודה בסביבה טכנולוגית מאובטחת, המשלבת פיתוח אסינכרוני, מימוש מנגנוני צופן מודרניים, עבודה לחומרה ייעודית (מצלמות, קוראי כרטיסים חכמים, קוראי דרכונים, סורק ט.א. SDK ואינטגרציה מול חבילות ,HSM מול רכיבי מימוש מעשי של מנגנונים ביומטריים.\nעבודה בשיתוף פעולה הדוק מול מנהל מוצר, מפתחים, בודקים וצוותי תשתיות בהתאם למסמכי אפיון מפורטים, תוך וכתיבת מתודות ופונקציות לשימוש ,(SQL S"
+          },
+          {
+            "company": "One technologies",
+            "title": "מגייסת מפתח/ת Android עבור ארגון גדול בראשון לציון משרה בלעדית (AK 27702)",
+            "url": "https://www.one1.co.il/careers/#job-3598",
+            "location": "ראשון לציון",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "מגייסת מפתח/ת Android עבור ארגון גדול בראשון לציון משרה בלעדית (AK 27702)\nמשרה מלאה\nראשון לציון\nלפרטים\nלסגור\nמומחיות עמוקה בפיתוח\nAndroid\nניסיון משמעותי בפיתוח backend ב-\nNode.js\nניסיון בעבודה עם\nC#\n, ‏**.NET** או טכנולוגיות backend דומות\nניסיון בעבודה עם בסיסי נתונים, Redis ,RabbitMQ\nהיכרות עם\niOS\nניסיון בעבודה בסביבת Agile ובשיתוף פעולה עם צוותים מרובי ממשקים\nניסיון בעבודה עם Git, תהליכי CI/CD וכלי פיתוח מודרניים\nניסיון משמעותי בפיתוח\nצד שרת\n, כולל עבודה עם APIs, שירותים, אינטגרציות וארכיטקטורת backend\nשליטה בלפחות אחד מהכלים האלה\nReact Native\nFlutter\nNative Android\n4 שנים ניסון בפיתוח\nהמשרה"
+          },
+          {
+            "company": "One technologies",
+            "title": "מפתח/ת פריוריטי",
+            "url": "https://www.one1.co.il/careers/#job-3409",
+            "location": "פתח תקווה",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "מפתח/ת פריוריטי\nמשרה מלאה\nפתח תקווה\nלפרטים\nלסגור\nתיאור התפקיד\n:\nל-FBC דרוש/ה מפתח/ת Priority. השתלבות בצוות הפיתוח של החברה, השתלבות בצוותי חשיבה דינמיים שמטרתם לתת ללקוחות שלנו את הפתרון הטוב ביותר לייעול ושיפור תהליכי העבודה.\nתנאים מעולים למתאימים/ות\nדרישות\n:\nידע בפיתוח תוכנת פריוריטי- חובה\nהכרות עם כתיבת שאילתות מורכבות SQL – חובה\nניסיון מוכח בפיתוח פריורטי לפחות שנה- בניית מסכים, בניית דוחות, בניית\nמודולים חדשים – חובה\nניסיון API – חובה\nפיתוח דוחות פרוצדורות ומסכים – חובה\nיכולת ביצוע מספר משימות במקביל\nרמת מחויבות גבוהה, יכולת למידה עצמית, חשיבה יצירתית\nתפיסה עסקית של תהליכי עבודה ויכולת ל"
+          },
+          {
+            "company": "One technologies",
+            "title": "מנהל/ת פרויקטים מערכות מידע",
+            "url": "https://www.one1.co.il/careers/#job-3401",
+            "location": "פתח תקווה",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "מנהל/ת פרויקטים מערכות מידע\nמשרה מלאה\nפתח תקווה\nלפרטים\nלסגור\nתיא\nור התפקיד:\nלחברה מובילה באזור המרכז דרוש/ה מנהל/ת פרויקט/מנתח מערכות\nהזדמנות להיות חלק מחברה מצליחה וצומחת ולהשתלב בתפקיד מאתגר עם מגוון אפשרויות להתפתחות מקצועית.\nתיאור התפקיד\n:\nניתוח צרכים עסקיים וכתיבת אפיוני מערכת\nניהול פרויקטים מקצה לקצה, כולל עבודה מול ממשקים רבים\nאחריות על תהליכי הטמעה והדרכה של משתמשים\nהבנת מתודולוגית פרויקט\nניהול צוות מטריציוני\nניהול תקציב הפרויקט ולוחות הזמנים\nמעקב אחר התקדמות הפרויקט\nבניית תוכניות עבודה\nהובלת ועדות היגוי\nדרישות\n:\nניסיון של לפחות 3 שנים בניהול פרויקטים ו/או יישום מערכות מידע – חובה\nתואר"
+          },
+          {
+            "company": "Payoneer",
+            "title": "Senior Product Analyst",
+            "url": "https://www.payoneer.com/careers/position/8433340/?gh_jid=8433340",
+            "location": "Herzliya, Tel Aviv District, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "About Payoneer\nFounded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and territories.\nBy taking the complexity out of the financial workflows–including everything from global payments and compliance to multi-currency and workforce management, to providing working capital and business intelligence–we give businesses the"
+          },
+          {
+            "company": "SimilarWeb LTD",
+            "title": "Product Data Science",
+            "url": "https://job-boards.greenhouse.io/similarweb/jobs/8516916",
+            "location": "Tel Aviv, Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "About Similarweb\nEvery business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.\nFrom websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we've built a strong global foundation while cont"
+          },
+          {
+            "company": "SHVA",
+            "title": "Network Engineer",
+            "url": "https://www.comeet.com/jobs/shva/1B.007/network-engineer/F5.862",
+            "location": "Holon, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Description:\nJoin Shva as a Network Engineer where you will play a crucial role in maintaining and enhancing our network security infrastructure.\nThis position requires a proactive individual with a strong background in network and security protocols.\nPLEASE NOTE: This is an outsourced position (contract offered through external partner)\nResponsibilities:\nImplement and manage network security measures to protect data, software, and hardware.\nMonitor and analyze network traffic to detect and respond to security threats.\nCollaborate with IT teams to troubleshoot and resolve network issues.\nCondu"
+          },
+          {
+            "company": "SHVA",
+            "title": "Senior C/C++ Backend Engineer",
+            "url": "https://www.comeet.com/jobs/shva/1B.007/senior-cc-backend-engineer/10.67B",
+            "location": "Holon, Israel",
+            "experience": "5+ שנות ניסיון",
+            "text_snippet": "Description:\nBuild the technology that powers Israel's payment ecosystem.\nAt\nSHVA\n, we build and operate mission-critical payment systems. We're looking for a Senior C/C++ Backend Engineer to tackle complex engineering challenges and develop software where reliability, performance and precision really matter.\nYou'll work on core payment systems in a\n24/7 production environment\n, where availability and resilience are essential.\nWhat you'll do\nDevelop core systems:\nDesign, develop and evolve C/C++ backend components.\nOwn solutions end to end:\nLead features from technical design and implementatio"
+          },
+          {
+            "company": "SHVA",
+            "title": "מפתח.ת Cobol",
+            "url": "https://www.comeet.com/jobs/shva/1B.007/_-cobol/24.96E",
+            "location": "Holon, Israel",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "Description:\nמי אנחנו?\nחברה טכנולוגית, דינמית וצומחת, המפעילה תשתית מרכזית, יציבה ומאובטחת להעברת טרנזקציות תשלומים במשק הישראלי.\nב-SHVA אנחנו בונים ומפעילים מערכות תשלומים קריטיות.\nאנחנו מזמינים אותך להצטרף אלינו לתפקיד\nמפתח.ת Cobol\nהמשלב בין פיתוח, תפעול מערכות ליבה ואוטומציה בסביבת\nMicro Focus\n. התפקיד דורש להתמודד עם אתגרים הנדסיים מורכבים ולפתח תוכנה שבה אמינות, ביצועים ודיוק הם לא פשרה, אלא העיקר. העבודה היא על מערכות תשלומים מרכזיות בסביבת ייצור הפועלת 24/7, שבה זמינות וחוסן הם לב העשייה.\nמה עושים בתפקיד:\n• פיתוח ותחזוקה של מערכות ליבה קריטיות בסביבת\nMicro Focus\n- BATCH ו ONLINE המפותחו"
+          },
+          {
+            "company": "Wix",
+            "title": "AI Engineer",
+            "url": "https://jobs.smartrecruiters.com/Wix2/744000169040909",
+            "location": "Tel Aviv, Israel",
+            "experience": "7+ שנות ניסיון",
+            "text_snippet": "As an AI Engineer, you'll work on cutting-edge technologies, tackle challenging technical problems, and influence the engineering culture at Base44. You'll become an industry leader in AI-native development while improving your skills and collaborating with top-notch engineers. You'll be part of a team that lives and breathes AI, redefining how software is built from the ground up.\nIn your day-to-day, you will:\nWork on cutting-edge technologies and become an industry leader\nUse AI to bridge ideation to production in record time without compromising on code quality, security, or architecture.\nI"
+          },
+          {
+            "company": "Medtronic",
+            "title": "Algorithm Test Engineer – Student Position",
+            "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1",
+            "location": "ISR-HA Caesarea Blg C, Israel",
+            "experience": "לא צוינו שנות ניסיון",
+            "text_snippet": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. A Day in the Life Across our global Neuroscience organization, we advance care for some of medicine’s most complex neurological and s"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "apollo",
+            "title": "Senior Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Senior Data Scientist, Growth",
+            "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Partner Manager, AI Ecosystems",
+            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Principal Product Builder, Data",
+            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Data Scientist, Fraud ",
+            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "Axonius",
+            "title": "Product Security Architect- 9-month temp position",
+            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
+            "location": "United Kindom",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United Kindom"
+          },
+          {
+            "company": "Amazon",
+            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+            "location": "Tel Aviv, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+          },
+          {
+            "company": "Buildots",
+            "title": "Schedule Integration Specialist Full-time London, UK Read more",
+            "url": "https://buildots.com/careers/E7.67A/",
+            "location": "London, GB",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: London, GB"
+          },
+          {
+            "company": "Cato Networks",
+            "title": "Order Management Specialist - West Coast",
+            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
+            "location": "Portland",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Portland"
+          }
+        ],
+        "final_approved_count": 46
       },
       "demoted_false_positives": [],
       "conclusions": "",

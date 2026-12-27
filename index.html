@@ -499,8 +499,8 @@ const ROLES=[
   ['סייבר',/cyber|security|סייבר|אבטחת/i],
   ['ענן ותשתיות',/devops|sre|cloud|mlops|platform/i],
 ];
-// תפקידי דאטה ו-BI לפי הכותרת בלבד, בלי דומים כמו Data Center (אותם כללים כמו בסורק)
-const DATA_RE=/\b(data|databases?|bi|business intelligence|dwh|etl|elt|sql|dba|analytics|tableau|qlik\w*|power\s?bi|talend|ssis|informatica|(business|product|systems?) analyst)\b|business-analyst|דאטה|נתונים|מערכות מידע|אנליסט/i;
+// תפקידי דאטה ו-BI לפי הכותרת בלבד, בלי דומים כמו Data Center (כמו בסורק, ובנוסף כל Analyst שאינו אבטחה)
+const DATA_RE=/\b(data|databases?|bi|business intelligence|dwh|etl|elt|sql|dba|analytics|tableau|qlik\w*|power\s?bi|talend|ssis|informatica|(?<!(security|cyber|soc|noc|threat|malware|intelligence|failure) )analyst)\b|business-analyst|דאטה|נתונים|מערכות מידע|אנליסט|מנתח.{0,4} מערכות/i;
 const NOT_DATA_RE=/\bdata[\s-]*(cent(er|re)s?|entry|path|plane|protection|privacy|security|communications?)\b|\b(counsel|sales|account|soc|osint|credit|video analytics|devops|site reliability)\b|סייבר|אשראי|תקציב|שוק ההון/i;
 const isData=t=>DATA_RE.test(t)&&!NOT_DATA_RE.test(t);
 // סוגי תפקידים בתוך דאטה, לפי הכותרת. ההתאמה הראשונה קובעת

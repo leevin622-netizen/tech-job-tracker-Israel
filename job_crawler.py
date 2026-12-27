@@ -523,7 +523,7 @@ DATA_ROLE_NOUN_REGEX = re.compile(
     r"מפתח|מתכנת|תוכנית|מהנדס|מנהל|ראש צוות|ראשת צוות|מיישם|מיישמ|מומחה|מומחית|יועץ|יועצת|אנליסט|מנתח",
     re.IGNORECASE,
 )
-DATA_TITLE_REGEX = re.compile(r"\bdba\b|\b(?:business|product|systems?)\s+analyst\b|אנליסט", re.IGNORECASE)
+DATA_TITLE_REGEX = re.compile(r"\bdba\b|\b(?:business|product|systems?)\s+analyst\b|אנליסט|מנתח.{0,4} מערכות", re.IGNORECASE)
 NOT_DATA_TITLE_REGEX = re.compile(
     r"\bdata[\s-]*(?:cent(?:er|re)s?|entry|path|plane|protection|privacy|security|communications?)\b|\b(?:counsel|sales|account|marketing manager|recruit\w*|soc|osint|credit|video analytics)\b|סייבר|אשראי|תקציב|שוק ההון",
     re.IGNORECASE,

@@ -6,12 +6,14 @@ src = src.slice(0, src.indexOf('/* ---------- SHELL'));
 const el = () => new Proxy(function () {}, { get: (t, k) => k === Symbol.toPrimitive ? () => '' : el(), set: () => true, apply: () => el() });
 const mem = {}, env = { localStorage: { getItem: k => mem[k] ?? null, setItem: (k, v) => mem[k] = v }, location: { hash: '', pathname: '/' }, history: { replaceState() {} },
   document: { querySelector: el, querySelectorAll: () => [], createElement: el, addEventListener() {}, body: el(), documentElement: el(), activeElement: null }, addEventListener() {} };
-const api = new Function(...Object.keys(env), src + ';return{st,KINDS,cvReport,setCv:t=>{cv=t},inCv,syncData,km,GEO,run:r=>{rawJobs=r;rebuild();return Object.fromEntries(jobs.map(j=>[j.title,j]))}}')(...Object.values(env));
+const api = new Function(...Object.keys(env), src + ';return{st,KINDS,isData,cvReport,setCv:t=>{cv=t},inCv,syncData,km,GEO,run:r=>{rawJobs=r;rebuild();return Object.fromEntries(jobs.map(j=>[j.title,j]))}}')(...Object.values(env));
 
 const kind = t => api.KINDS.find(([, re]) => re.test(t))[0];
 for (const [title, want] of [['BI Developer', 'BI'], ['Senior Data Engineer', 'מהנדס דאטה / ETL'], ['Software & Data Engineer', 'מהנדס דאטה / ETL'], ['מפתח/ת ETL', 'מהנדס דאטה / ETL'], ['DBA ORACLE', 'DBA'],
-  ['Data Scientist', 'Data Science'], ['Software Engineer (Data Platform)', 'תוכנה בתשתיות דאטה'], ['Product Analyst', 'אנליסט'], ['Senior System Analyst', 'מנתח מערכות'], ['BI Project Manager', 'ניהול פרויקטי דאטה'], ['Head of Data', 'דאטה כללי וניהול']])
+  ['Data Scientist', 'Data Science'], ['Software Engineer (Data Platform)', 'תוכנה בתשתיות דאטה'], ['Product Analyst', 'אנליסט'], ['Senior System Analyst', 'מנתח מערכות'], ['מנתח/ת מערכות', 'מנתח מערכות'], ['BI Project Manager', 'ניהול פרויקטי דאטה'], ['Head of Data', 'דאטה כללי וניהול']])
   assert.equal(kind(title), want, title);
+for (const [title, want] of [['מנתח/ת מערכות- אינטגרציה', true], ['Commission Analyst', true], ['Cyber Security Analyst', false], ['NOC Analyst', false], ['מנתח/ת מערכות סייבר', false]])
+  assert.equal(api.isData(title), want, title);
 assert(Object.values(api.GEO).every(p => p[0] > 29 && p[0] < 34 && p[1] > 34 && p[1] < 36));
 assert(api.km('תל אביב', 'חיפה') > 75 && api.km('תל אביב', 'חיפה') < 90);
 

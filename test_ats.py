@@ -165,7 +165,7 @@ for title, software in (("Software Quality Engineer", True), ("Quality Engineer"
     assert jc.is_software_title(title, []) is software, title
 # --- data and BI roles are kept, look-alikes are not
 link = "https://x.com/careers/1"
-for title in ("DBA", "BI Manager", "Business Analyst", "Data Platform Engineer", "Data Warehouse Developer", "Head of BI & Analytics", "אנליסט/ית דאטה", "ראש צוות BI", "מפתח/ת BI"):
+for title in ("DBA", "BI Manager", "Business Analyst", "Data Platform Engineer", "Data Warehouse Developer", "Head of BI & Analytics", "אנליסט/ית דאטה", "ראש צוות BI", "מפתח/ת BI", "מנתח/ת מערכות", "מנתח.ת מערכות בכיר/ה"):
     assert jc.is_title_candidate(title, link) and jc.is_software_title(title, []), title
 for title in ("Data Center Technician Manager", "Data Entry Specialist", "Data Protection Counsel", "Marketing Analyst", "You will build data pipelines with our engineers every day."):
     assert not (jc.is_title_candidate(title, link) and jc.is_software_title(title, [])), title
@@ -193,7 +193,7 @@ assert jc.job_summary("We are hiring\n– שליטה ב-SQL ברמה גבוהה\
 assert len(jc.job_summary("Qualifications\n" + "SQL " * 400)["requirements"]) > 800  # one very long line is cut, not lost
 page = "<ul class='jobsmenu'><li>RT Embedded</li></ul><select><option>Android</option></select><p>" + posting.replace("\n", "</p><p>") + "x" * 500 + "</p><h2>משרות נוספות:</h2><p>Java developer</p>"
 assert jc.extract_skills(jc.extract_clean_text_from_soup(jc.BeautifulSoup(page, "html.parser"))[0]) == ["SQL", "Power BI", "ETL"]
-for title in ("אנליסט/ית סייבר SOC", "אנליסט.ית אשראי מומחה.ית", "Data Center Engineer"):
+for title in ("אנליסט/ית סייבר SOC", "מנתח/ת מערכות סייבר", "אנליסט.ית אשראי מומחה.ית", "Data Center Engineer"):
     assert not jc.is_data_title(title), title
 for text, years in (("– שנתיים ניסיון כאנליסט/ית", 2), ("– ניסיון של שנה בפיתוח BI", 1), ("At least three years of experience", 3), ("לפחות חמש שנות ניסיון", 5), ("השנה גייסנו 40 עובדים", None)):
     assert jc.extract_min_years(text) == years, (text, jc.extract_min_years(text))

@@ -8,7 +8,8 @@
     "discovered_at": "2026-11-05T12:52:30.541199",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
-    "closed_at": "2026-12-12T22:42:38.523925+00:00"
+    "closed_at": "2026-12-12T22:42:38.523925+00:00",
+    "seniority": "student"
   },
   {
     "company": "Earnix",
@@ -19,7 +20,8 @@
     "discovered_at": "2026-11-05T12:52:30.926212",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
-    "closed_at": "2026-12-22T17:01:39.505996+00:00"
+    "closed_at": "2026-12-22T17:01:39.505996+00:00",
+    "seniority": null
   },
   {
     "company": "Earnix",
@@ -30,7 +32,8 @@
     "discovered_at": "2026-11-05T12:52:31.322124",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
-    "closed_at": "2026-12-22T17:01:39.747019+00:00"
+    "closed_at": "2026-12-22T17:01:39.747019+00:00",
+    "seniority": "junior"
   },
   {
     "company": "AllJobs",
@@ -60,7 +63,8 @@
     "discovered_at": "2026-11-06T11:59:11.238268",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "linkedin",
@@ -86,7 +90,8 @@
     "url": "https://www.travelier.com/careers/co/bangkok-thailand/41.371/junior-supply-operation-specialist-bangkok-based/all/",
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-06T22:34:48.759303",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "Travelier (Bookaway)",
@@ -97,7 +102,8 @@
     "url": "https://www.travelier.com/careers/co/bangkok-thailand/52.374/junior-supply-operation-specialist-philippines/all/",
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-06T22:34:48.928984",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "Mesh Payments",
@@ -144,7 +150,8 @@
     "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/7979090003",
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-06T23:48:23.346356",
-    "closed_at": "2026-12-12T22:42:38.716443+00:00"
+    "closed_at": "2026-12-12T22:42:38.716443+00:00",
+    "seniority": "junior"
   },
   {
     "company": "WeDev",
@@ -155,7 +162,8 @@
     "url": "https://job-boards.eu.greenhouse.io/wedev/jobs/4871703101",
     "experience": "0-2 YOE (Deterministic match)",
     "discovered_at": "2026-11-07T00:01:58.165180",
-    "closed_at": "2026-12-12T22:42:38.716443+00:00"
+    "closed_at": "2026-12-12T22:42:38.716443+00:00",
+    "seniority": "junior"
   },
   {
     "company": "Buildots",
@@ -166,7 +174,8 @@
     "url": "https://buildots.com/careers/BD.271/",
     "experience": "AI Engineer (Implied junior/general)",
     "discovered_at": "2026-11-07T15:03:56.799620",
-    "closed_at": "2026-12-12T22:42:39.786227+00:00"
+    "closed_at": "2026-12-12T22:42:39.786227+00:00",
+    "seniority": null
   },
   {
     "company": "monday.com",
@@ -177,7 +186,8 @@
     "url": "https://monday.com/careers/077675a8-bfb6-47f4-a466-347561c26258",
     "experience": "AI Engineer (TypeScript and Python)",
     "discovered_at": "2026-11-07T15:04:55.903642",
-    "closed_at": "2026-12-22T17:01:41.194737+00:00"
+    "closed_at": "2026-12-22T17:01:41.194737+00:00",
+    "seniority": null
   },
   {
     "company": "Aman Group",
@@ -213,7 +223,8 @@
     "url": "https://www.alljobs.co.il/SearchResultsGuest.aspx?page=1&position=1732&type=&city=®ion=",
     "experience": "Data Analyst / Entry Level",
     "discovered_at": "2026-11-07T15:05:09.298603",
-    "closed_at": "2026-12-12T22:42:41.253794+00:00"
+    "closed_at": "2026-12-12T22:42:41.253794+00:00",
+    "seniority": null
   },
   {
     "company": "AllJobs",
@@ -224,7 +235,8 @@
     "url": "https://www.alljobs.co.il/SearchResultsGuest.aspx?page=1&position=1153&type=&city=®ion=",
     "experience": "Java Developer",
     "discovered_at": "2026-11-07T15:05:09.298610",
-    "closed_at": "2026-12-12T22:42:41.253794+00:00"
+    "closed_at": "2026-12-12T22:42:41.253794+00:00",
+    "seniority": null
   },
   {
     "company": "AllJobs",
@@ -235,7 +247,8 @@
     "url": "https://www.alljobs.co.il/SearchResultsGuest.aspx?page=1&position=1694&type=&city=®ion=",
     "experience": "Python Developer",
     "discovered_at": "2026-11-07T15:05:09.298615",
-    "closed_at": "2026-12-12T22:42:41.253794+00:00"
+    "closed_at": "2026-12-12T22:42:41.253794+00:00",
+    "seniority": null
   },
   {
     "company": "commit",
@@ -269,7 +282,8 @@
     "url": "https://www.dialog.co.il/high-tech/jobs/software/python-developer",
     "experience": "Python Developer",
     "discovered_at": "2026-11-07T15:05:27.589451",
-    "closed_at": "2026-12-12T22:42:41.253794+00:00"
+    "closed_at": "2026-12-12T22:42:41.253794+00:00",
+    "seniority": null
   },
   {
     "company": "co-impact",
@@ -298,7 +312,8 @@
     "url": "https://earnix.com/career/79.47a/automation-engineer-student-position/",
     "experience": "Student Position Automation Engineer",
     "discovered_at": "2026-11-07T15:05:27.589498",
-    "closed_at": "2026-12-12T22:42:41.253794+00:00"
+    "closed_at": "2026-12-12T22:42:41.253794+00:00",
+    "seniority": "student"
   },
   {
     "company": "Earnix",
@@ -309,7 +324,8 @@
     "url": "https://earnix.com/career/e5.470/full-stack-developer-maternity-leave-replacement-8-months/",
     "experience": "1-2 years of hands-on software development experience",
     "discovered_at": "2026-11-07T15:05:27.589504",
-    "closed_at": "2026-12-22T17:01:41.194737+00:00"
+    "closed_at": "2026-12-22T17:01:41.194737+00:00",
+    "seniority": null
   },
   {
     "company": "Earnix",
@@ -320,7 +336,8 @@
     "url": "https://earnix.com/career/b7.372/junior-automation-and-frontend-developer-maternity-leave-replacement-6-months/",
     "experience": "1+ years of proven experience",
     "discovered_at": "2026-11-07T15:05:27.589509",
-    "closed_at": "2026-12-22T17:01:41.194737+00:00"
+    "closed_at": "2026-12-22T17:01:41.194737+00:00",
+    "seniority": "junior"
   },
   {
     "company": "Comblack",
@@ -331,7 +348,8 @@
     "url": "https://comblack.co.il/categories/ai/",
     "experience": "Entry level / AI tech role",
     "discovered_at": "2026-11-07T15:05:32.164516",
-    "closed_at": "2026-12-26T21:10:32.806496+00:00"
+    "closed_at": "2026-12-26T21:10:32.806496+00:00",
+    "seniority": null
   },
   {
     "company": "Datwise",
@@ -359,7 +377,8 @@
     "url": "https://il.linkedin.com/jobs/view/cyber-security-engineer-at-bright-data-4418355867?trk=organization_guest_main-feed-card_reshare_feed-job-posting-content",
     "experience": "Entry level / Cyber Security Engineer",
     "discovered_at": "2026-11-07T15:05:32.164555",
-    "closed_at": "2026-12-13T07:13:24.841780+00:00"
+    "closed_at": "2026-12-13T07:13:24.841780+00:00",
+    "seniority": null
   },
   {
     "company": "Fetcherr",
@@ -370,7 +389,8 @@
     "url": "https://www.fetcherr.io/careers/position-40_f62",
     "experience": "1-2 years experience",
     "discovered_at": "2026-11-07T15:05:34.733704",
-    "closed_at": "2026-12-12T22:42:41.254794+00:00"
+    "closed_at": "2026-12-12T22:42:41.254794+00:00",
+    "seniority": null
   },
   {
     "company": "Extreme",
@@ -412,7 +432,8 @@
     "url": "https://www.inmanage.co.il/××©×¨×ª_××¤×ª×_React_××ª×××",
     "experience": "Junior React Developer",
     "discovered_at": "2026-11-07T15:05:50.240190",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "inManage",
@@ -423,7 +444,8 @@
     "url": "https://www.inmanage.co.il/××¤×ª×/×ª_React_Native_××ª×××/×",
     "experience": "Junior React Native Developer",
     "discovered_at": "2026-11-07T15:05:50.240212",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Moveo group",
@@ -434,7 +456,8 @@
     "url": "https://forms.monday.com/forms/887015da14cd8f19ac195c11bf56607e?r=use1",
     "experience": "Junior Full-Stack AI Engineer",
     "discovered_at": "2026-11-07T15:05:59.467295",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "Logica-it",
@@ -445,7 +468,8 @@
     "url": "https://logica-it.com/jobs/21184/",
     "experience": "Junior Full Stack Developer",
     "discovered_at": "2026-11-07T15:06:08.250194",
-    "closed_at": "2026-12-12T22:42:42.780081+00:00"
+    "closed_at": "2026-12-12T22:42:42.780081+00:00",
+    "seniority": "junior"
   },
   {
     "company": "Logica-it",
@@ -456,7 +480,8 @@
     "url": "https://logica-it.com/jobs/21015/",
     "experience": "Backend Developer",
     "discovered_at": "2026-11-07T15:06:08.250221",
-    "closed_at": "2026-12-12T22:42:43.050157+00:00"
+    "closed_at": "2026-12-12T22:42:43.050157+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -467,7 +492,8 @@
     "url": "https://logica-it.com/jobs/20982/",
     "experience": "Prompt Engineer",
     "discovered_at": "2026-11-07T15:06:08.250225",
-    "closed_at": "2026-12-12T22:42:43.050157+00:00"
+    "closed_at": "2026-12-12T22:42:43.050157+00:00",
+    "seniority": null
   },
   {
     "company": "tower",
@@ -529,7 +555,8 @@
     "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/7979090003",
     "experience": "Graduate Frontend / Full Stack Software Engineer (UpNEXT Program)",
     "discovered_at": "2026-11-07T15:07:54.893535",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": "junior"
   },
   {
     "company": "SAP Israel",
@@ -540,7 +567,8 @@
     "url": "https://jobs.sap.com/en/jobs/744000160236955/sap-labs-ixp-intern-software-developer/",
     "experience": "Intern / Student (0-1 YOE Software Developer)",
     "discovered_at": "2026-11-07T15:08:43.603806",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": "student"
   },
   {
     "company": "WeDev",
@@ -551,7 +579,8 @@
     "url": "https://job-boards.eu.greenhouse.io/wedev/jobs/4871703101",
     "experience": "Junior Fullstack Software Developer",
     "discovered_at": "2026-11-07T15:08:56.449040",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": "junior"
   },
   {
     "company": "Experis (Manpower)",
@@ -562,7 +591,8 @@
     "url": "https://experis.co.il/search?search=Automation",
     "experience": "Automation Engineer / General tech search page",
     "discovered_at": "2026-11-07T18:25:12.741887",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "GotFriends",
@@ -573,7 +603,8 @@
     "url": "https://www.gotfriends.co.il/jobslobby/software/react-developer/",
     "experience": "React Developer role, fits junior/entry level tracking",
     "discovered_at": "2026-11-07T18:25:20.515629",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "GotFriends",
@@ -584,7 +615,8 @@
     "url": "https://www.gotfriends.co.il/jobslobby/software/data-engineer/",
     "experience": "Data Engineer role, fits junior/entry level tracking",
     "discovered_at": "2026-11-07T18:25:20.515645",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "GotFriends",
@@ -595,7 +627,8 @@
     "url": "https://www.gotfriends.co.il/jobslobby/ai/llm-engineer/",
     "experience": "LLM Engineer AI role, fits junior/entry level tracking",
     "discovered_at": "2026-11-07T18:25:20.515649",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "GotFriends",
@@ -606,7 +639,8 @@
     "url": "https://www.gotfriends.co.il/jobslobby/datasecurity/reverse-engineer/",
     "experience": "Reverse Engineer / Cyber role, fits junior/entry level tracking",
     "discovered_at": "2026-11-07T18:25:20.515652",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "Moveo group",
@@ -617,7 +651,8 @@
     "url": "https://forms.monday.com/forms/887015da14cd8f19ac195c11bf56607e?r=use1",
     "experience": "Full-Stack Web Developer Entry Level / Junior",
     "discovered_at": "2026-11-07T18:25:44.333040",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Moveo group",
@@ -628,7 +663,8 @@
     "url": "https://forms.monday.com/forms/887015da14cd8f19ac195c11bf56607e?r=use1",
     "experience": "Mobile Developer Entry Level / Junior",
     "discovered_at": "2026-11-07T18:25:44.333052",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Nisha Group",
@@ -639,7 +675,8 @@
     "url": "https://www.nisha.co.il/positions/java-developer/",
     "experience": "Junior/General Java developer with focus on OOP and Git",
     "discovered_at": "2026-11-07T18:25:49.715072",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "Nisha Group",
@@ -650,7 +687,8 @@
     "url": "https://www.nisha.co.il/positions/data-engineer/",
     "experience": "Data Engineer position via Nisha recruitment",
     "discovered_at": "2026-11-07T18:25:49.715089",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -661,7 +699,8 @@
     "url": "https://logica-it.com/jobs/17689/",
     "experience": "iOS Mobile Developer",
     "discovered_at": "2026-11-07T18:25:56.494819",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -672,7 +711,8 @@
     "url": "https://logica-it.com/jobs/17544/",
     "experience": "AI Full Stack Developer",
     "discovered_at": "2026-11-07T18:25:56.494829",
-    "closed_at": "2026-12-12T22:42:43.974029+00:00"
+    "closed_at": "2026-12-12T22:42:43.974029+00:00",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -683,7 +723,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all",
     "experience": "Student position, entry-level",
     "discovered_at": "2026-11-08T12:20:40.882570",
-    "closed_at": "2026-12-15T01:51:02.668655+00:00"
+    "closed_at": "2026-12-15T01:51:02.668655+00:00",
+    "seniority": "student"
   },
   {
     "company": "KPMG",
@@ -714,7 +755,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/A1.543/security-analyst-student-position/all",
     "experience": "Student Position (0-2 YOE)",
     "discovered_at": "2026-11-08T18:35:18.922478",
-    "closed_at": "2026-12-15T01:51:02.668679+00:00"
+    "closed_at": "2026-12-15T01:51:02.668679+00:00",
+    "seniority": "student"
   },
   {
     "company": "Fullpath",
@@ -725,7 +767,8 @@
     "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/6C.478/fullstack-engineer-cdp/all/",
     "experience": "2-4 years of experience (accepts entry/junior levels)",
     "discovered_at": "2026-11-08T18:35:41.437734",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Fetcherr",
@@ -736,7 +779,8 @@
     "url": "https://www.fetcherr.io/careers/position-b5_079",
     "experience": "Data Scientist / Pricing algorithms",
     "discovered_at": "2026-11-09T14:31:40.604389",
-    "closed_at": "2026-12-23T20:04:28.487776+00:00"
+    "closed_at": "2026-12-23T20:04:28.487776+00:00",
+    "seniority": null
   },
   {
     "company": "Komodor",
@@ -764,7 +808,8 @@
     "url": "https://jobs.sap.com/en/jobs/744000160583458/working-student-mfd-cloud-development/",
     "experience": "Working Student / Student Developer Cloud Development",
     "discovered_at": "2026-11-09T14:33:46.823630",
-    "closed_at": "2026-12-12T22:42:45.017737+00:00"
+    "closed_at": "2026-12-12T22:42:45.017737+00:00",
+    "seniority": "student"
   },
   {
     "company": "hiBob",
@@ -775,7 +820,8 @@
     "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/53939773-777e-4976-a34c-8d79ee5f8f8f",
     "experience": "Frontend Engineer role in Israel accepting various levels",
     "discovered_at": "2026-11-10T13:53:29.485959",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "hiBob",
@@ -786,7 +832,8 @@
     "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/9010e73d-8849-4c6c-b0de-aecaa27add51",
     "experience": "AI Backend Engineer role in Israel",
     "discovered_at": "2026-11-10T13:53:29.485975",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Voyantis",
@@ -797,7 +844,8 @@
     "url": "https://www.comeet.com/jobs/voyantis/86.00B/forward-deployed-engineer/23.C6B",
     "experience": "Entry level / Forward Deployed Engineer",
     "discovered_at": "2026-11-10T13:53:49.924223",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Voyantis",
@@ -808,7 +856,8 @@
     "url": "https://www.comeet.com/jobs/voyantis/86.00B/ai-native-software-engineer/89.E6C",
     "experience": "AI-Native Software Engineer",
     "discovered_at": "2026-11-10T13:53:49.924238",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "TSG IT Advanced Systems",
@@ -836,7 +885,8 @@
     "url": "https://jobs.sap.com/en/jobs/744000160865649/sap-ixp-intern-developer-in-cloud-lifecycle-engeneering/",
     "experience": "0-2 YOE Student / Intern Developer",
     "discovered_at": "2026-11-10T14:02:36.999032",
-    "closed_at": "2026-12-12T22:42:46.739415+00:00"
+    "closed_at": "2026-12-12T22:42:46.739415+00:00",
+    "seniority": "student"
   },
   {
     "company": "webz.io",
@@ -847,7 +897,8 @@
     "url": "https://webz.io/job/backend-developer/",
     "experience": "Backend Developer",
     "discovered_at": "2026-11-10T20:42:00.706380",
-    "closed_at": "2026-12-16T17:20:13.360027+00:00"
+    "closed_at": "2026-12-16T17:20:13.360027+00:00",
+    "seniority": null
   },
   {
     "company": "Shavit Software",
@@ -901,7 +952,8 @@
     "url": "https://jobs.sap.com/en/jobs/744000160905751/sap-ixp-intern-ai-developer/",
     "experience": "Intern / Student AI Developer",
     "discovered_at": "2026-11-10T20:43:58.682617",
-    "closed_at": "2026-12-12T22:42:48.197776+00:00"
+    "closed_at": "2026-12-12T22:42:48.197776+00:00",
+    "seniority": "student"
   },
   {
     "company": "SAP Israel",
@@ -954,7 +1006,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694073-0881/junior-wireless-soc-design-verification-engineer?team=HRDWR",
     "experience": "Junior level SoC Design Verification Engineer",
     "discovered_at": "2026-11-14T12:37:18.562613",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "group 19",
@@ -984,7 +1037,8 @@
     "url": "https://logica-it.com/jobs/20855/",
     "experience": "Requires a minimum of 2 years of experience in Data Stage, which fits the 0-2 YOE criteria",
     "discovered_at": "2026-11-15T13:05:52.611838",
-    "closed_at": "2026-12-12T22:42:48.236871+00:00"
+    "closed_at": "2026-12-12T22:42:48.236871+00:00",
+    "seniority": null
   },
   {
     "company": "opisoft",
@@ -1070,7 +1124,8 @@
     "url": "https://jedify.com/careers/solutions-engineer/",
     "experience": "Junior/Solutions Engineer role compatible with entry level",
     "discovered_at": "2026-11-15T19:34:08.962240",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Jedify",
@@ -1102,7 +1157,8 @@
     "url": "https://jedify.com/careers/backend-engineer/",
     "experience": "Backend AI Engineer R&D role",
     "discovered_at": "2026-11-15T19:34:08.962265",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "opisoft",
@@ -1135,7 +1191,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/b1abd9a9-39f4-466b-b14b-f16013202861/apply",
     "experience": "Entry level / not restricted to 3+ years",
     "discovered_at": "2026-11-16T14:24:25.889270",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1146,7 +1203,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/e190d4bb-4ef0-4aaa-ab44-b55858a29d14/apply",
     "experience": "Entry level / not restricted to 3+ years",
     "discovered_at": "2026-11-16T14:24:25.889287",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Next Insurance",
@@ -1178,7 +1236,8 @@
     "url": "https://job-boards.eu.greenhouse.io/wedev/jobs/4871703101",
     "experience": "Junior level, requires learning and fundamental knowledge of frameworks and databases",
     "discovered_at": "2026-11-16T14:35:38.406979",
-    "closed_at": "2026-12-12T22:42:48.236871+00:00"
+    "closed_at": "2026-12-12T22:42:48.236871+00:00",
+    "seniority": "junior"
   },
   {
     "company": "PayPal Israel",
@@ -1189,7 +1248,8 @@
     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Tel-Aviv-Tel-Aviv-District-Israel/Software-Engineer-Intern_R0138730",
     "experience": "Internship role targeting students currently pursuing a degree with semesters remaining, matching the 0-2 YOE criteria.",
     "discovered_at": "2026-11-16T14:38:35.260868",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "high lander",
@@ -1255,7 +1315,8 @@
     "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/cd9e273f-8699-4538-ba02-749b151f642d",
     "experience": "Entry level/Junior AI engineering role with no minimum 3+ years experience requirement",
     "discovered_at": "2026-11-18T23:43:15.562952",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "apple",
@@ -1266,7 +1327,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694237-0865/msc-hardware-engineering-student?team=HRDWR",
     "experience": "Student role suitable for M.Sc. students (0-2 YOE)",
     "discovered_at": "2026-11-19T14:51:26.624080",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "apple",
@@ -1277,7 +1339,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694237-6109/msc-hardware-engineering-student?team=HRDWR",
     "experience": "Student role suitable for M.Sc. students (0-2 YOE)",
     "discovered_at": "2026-11-19T14:51:26.624101",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "apple",
@@ -1288,7 +1351,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694494-0865/fe-sta-engineer?team=HRDWR",
     "experience": "Requires 2+ years of work experience, which fits within the 0-2 YOE limit.",
     "discovered_at": "2026-11-19T14:51:26.624106",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "apple",
@@ -1299,7 +1363,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694237-1451/msc-hardware-engineering-student?team=HRDWR",
     "experience": "Student role (MSc student)",
     "discovered_at": "2026-11-20T00:00:45.676945",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "Komodor",
@@ -1328,7 +1393,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/5C.D67/research-software-engineer/all",
     "experience": "Junior to mid-level engineering role suitable for early-career or general software engineers",
     "discovered_at": "2026-11-20T23:30:34.874810",
-    "closed_at": "2026-12-15T01:51:03.862734+00:00"
+    "closed_at": "2026-12-15T01:51:03.862734+00:00",
+    "seniority": null
   },
   {
     "company": "opisoft",
@@ -1357,7 +1423,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694502-0865/ms-c-ph-d-process-engineering-intern-camera-modules?team=HRDWR",
     "experience": "M.Sc./Ph.D. student internship (0-2 YOE)",
     "discovered_at": "2026-11-22T13:43:21.477495",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "Nisha Group",
@@ -1465,7 +1532,8 @@
     "url": "https://jobs.apple.com/en-il/details/200694494-1451/fe-sta-engineer?team=HRDWR",
     "experience": "2+ years of work experience",
     "discovered_at": "2026-11-22T19:42:03.484016",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -1476,7 +1544,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/D6.370/software-engineer-intern/all",
     "experience": "Student position / entry-level with no prior professional experience required.",
     "discovered_at": "2026-11-22T19:42:56.617713",
-    "closed_at": "2026-12-15T01:51:03.876742+00:00"
+    "closed_at": "2026-12-15T01:51:03.876742+00:00",
+    "seniority": "student"
   },
   {
     "company": "Applied Materials",
@@ -1487,7 +1556,8 @@
     "url": "https://jobs.appliedmaterials.com/job/rehovot/application-engineer/95/97596997056",
     "experience": "0-1 years experience",
     "discovered_at": "2026-11-24T13:27:43.099849",
-    "closed_at": "2026-12-12T22:42:52.124956+00:00"
+    "closed_at": "2026-12-12T22:42:52.124956+00:00",
+    "seniority": null
   },
   {
     "company": "Applied Materials",
@@ -1498,7 +1568,8 @@
     "url": "https://jobs.appliedmaterials.com/job/rehovot/global-product-support-gps-engineer/95/103458466064",
     "experience": "0-2 years of experience",
     "discovered_at": "2026-11-24T13:27:43.099874",
-    "closed_at": "2026-12-14T02:01:34.687777+00:00"
+    "closed_at": "2026-12-14T02:01:34.687777+00:00",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -1509,7 +1580,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all",
     "experience": "Student Position / Entry-level",
     "discovered_at": "2026-11-25T01:44:02.999473",
-    "closed_at": "2026-12-15T01:51:03.876757+00:00"
+    "closed_at": "2026-12-15T01:51:03.876757+00:00",
+    "seniority": "student"
   },
   {
     "company": "Applied Materials",
@@ -1520,7 +1592,8 @@
     "url": "https://jobs.appliedmaterials.com/job/rehovot/junior-systems-engineer/95/103765045872",
     "experience": "Junior / Graduate role suitable for entry level (0-2 YOE)",
     "discovered_at": "2026-11-26T01:18:09.155338",
-    "closed_at": "2026-12-14T02:01:34.687795+00:00"
+    "closed_at": "2026-12-14T02:01:34.687795+00:00",
+    "seniority": "junior"
   },
   {
     "company": "Applied Materials",
@@ -1588,7 +1661,8 @@
     "url": "https://www.matrix.co.il/jobs/משרה/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-java-%d7%92%d7%95%d7%a0%d7%99%d7%95%d7%a8-%d7%9c%d7%97%d7%91%d7%a8%d7%94-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99%d7%aa-%d7%92%d7%93%d7%95%d7%9c%d7%94/",
     "experience": "Requires 2 years of experience in Java Spring Boot development (meets the 0-2 YOE range limit).",
     "discovered_at": "2026-11-27T01:18:09.778022",
-    "closed_at": "2026-12-12T22:42:52.124956+00:00"
+    "closed_at": "2026-12-12T22:42:52.124956+00:00",
+    "seniority": null
   },
   {
     "company": "Log-On Software",
@@ -1644,7 +1718,8 @@
     "url": "https://logica-it.com/jobs/21249/",
     "experience": "at least 1 year of experience",
     "discovered_at": "2026-11-27T13:41:06.231029",
-    "closed_at": "2026-12-12T22:42:52.124956+00:00"
+    "closed_at": "2026-12-12T22:42:52.124956+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -1655,7 +1730,8 @@
     "url": "https://logica-it.com/jobs/20887/",
     "experience": "No explicit minimum years of experience required; entry to mid developer acceptable with SQL/Python/API skills.",
     "discovered_at": "2026-11-27T13:41:13.918597",
-    "closed_at": "2026-12-12T22:42:52.124956+00:00"
+    "closed_at": "2026-12-12T22:42:52.124956+00:00",
+    "seniority": null
   },
   {
     "company": "SAP Israel",
@@ -1725,7 +1801,8 @@
     "url": "https://logica-it.com/jobs/21444/",
     "experience": "At least 2 years experience",
     "discovered_at": "2026-11-28T00:51:23.992515",
-    "closed_at": "2026-12-12T22:42:52.837040+00:00"
+    "closed_at": "2026-12-12T22:42:52.837040+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -1736,7 +1813,8 @@
     "url": "https://logica-it.com/jobs/21374/",
     "experience": "2+ years experience",
     "discovered_at": "2026-11-28T00:51:23.992540",
-    "closed_at": "2026-12-12T22:42:52.956415+00:00"
+    "closed_at": "2026-12-12T22:42:52.956415+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -1747,7 +1825,8 @@
     "url": "https://logica-it.com/jobs/21189/",
     "experience": "At least 2 years experience",
     "discovered_at": "2026-11-28T00:51:23.992549",
-    "closed_at": "2026-12-12T22:42:52.956415+00:00"
+    "closed_at": "2026-12-12T22:42:52.956415+00:00",
+    "seniority": null
   },
   {
     "company": "Irregular",
@@ -1775,7 +1854,8 @@
     "url": "https://logica-it.com/jobs/21187/",
     "experience": "At least 2 years of COBOL experience",
     "discovered_at": "2026-11-28T14:43:35.729191",
-    "closed_at": "2026-12-12T22:42:53.078856+00:00"
+    "closed_at": "2026-12-12T22:42:53.078856+00:00",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -1786,7 +1866,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/14.078/cloud-security-researcher/all",
     "experience": "Not specified, but suitable for junior/entry level research role without a senior title requirement",
     "discovered_at": "2026-11-28T14:44:13.173016",
-    "closed_at": "2026-12-15T01:51:03.876779+00:00"
+    "closed_at": "2026-12-15T01:51:03.876779+00:00",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -1797,7 +1878,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/C6.E69/threat-security-researcher/all",
     "experience": "Not specified, non-senior title",
     "discovered_at": "2026-11-28T14:44:13.173102",
-    "closed_at": "2026-12-15T01:51:03.876787+00:00"
+    "closed_at": "2026-12-15T01:51:03.876787+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -1808,7 +1890,8 @@
     "url": "https://logica-it.com/jobs/21185/",
     "experience": "2 years experience required (COBOL Developer)",
     "discovered_at": "2026-11-28T16:21:09.395452",
-    "closed_at": "2026-12-12T22:42:53.431816+00:00"
+    "closed_at": "2026-12-12T22:42:53.431816+00:00",
+    "seniority": null
   },
   {
     "company": "Earnix",
@@ -1838,7 +1921,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/1F.574/junior-software-engineer-platforms/all",
     "experience": "1 to 3 years of professional experience (within allowed criteria)",
     "discovered_at": "2026-11-29T11:52:05.554237+00:00",
-    "closed_at": "2026-12-15T01:51:03.876797+00:00"
+    "closed_at": "2026-12-15T01:51:03.876797+00:00",
+    "seniority": "junior"
   },
   {
     "company": "apple",
@@ -1849,7 +1933,8 @@
     "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
     "experience": "Junior role requiring B.Sc.",
     "discovered_at": "2026-11-29T18:19:45.053658+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "apple",
@@ -1860,7 +1945,8 @@
     "url": "https://jobs.apple.com/en-il/details/200696958-0865/junior-design-verification-engineer?team=HRDWR",
     "experience": "Junior role requiring B.Sc.",
     "discovered_at": "2026-11-29T18:19:45.053682+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "junior"
   },
   {
     "company": "Logica-it",
@@ -1871,7 +1957,8 @@
     "url": "https://logica-it.com/jobs/21575/",
     "experience": "Entry-level SQL developer / beginning of the path",
     "discovered_at": "2026-11-30T14:37:34.523268+00:00",
-    "closed_at": "2026-12-12T22:42:53.787291+00:00"
+    "closed_at": "2026-12-12T22:42:53.787291+00:00",
+    "seniority": null
   },
   {
     "company": "upwind",
@@ -1882,7 +1969,8 @@
     "url": "https://www.upwind.io/careers/co/tel-aviv/8F.570/full-stack-engineer/all",
     "experience": "No minimum years of experience required for this non-senior full-stack engineering role",
     "discovered_at": "2026-11-30T14:38:11.580995+00:00",
-    "closed_at": "2026-12-15T01:51:03.876801+00:00"
+    "closed_at": "2026-12-15T01:51:03.876801+00:00",
+    "seniority": null
   },
   {
     "company": "apple",
@@ -1893,7 +1981,8 @@
     "url": "https://jobs.apple.com/en-il/details/200697196-0865/camera-system-student?team=HRDWR",
     "experience": "MS/PhD student (0-2 YOE)",
     "discovered_at": "2026-12-01T10:57:01.386025+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": "student"
   },
   {
     "company": "Mobileye",
@@ -1904,7 +1993,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a/apply",
     "experience": "Entry level / Algorithm Developer role with no strict minimum YOE requirement stated",
     "discovered_at": "2026-12-02T11:00:01.701715+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1915,7 +2005,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/4445a729-d5ec-4ae4-b1f6-5bea979b4dce/apply",
     "experience": "Algorithm Developer role with no minimum years requirement",
     "discovered_at": "2026-12-02T11:00:01.701749+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1926,7 +2017,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2/apply",
     "experience": "Student position accepting students and entry-level candidates (0-2 YOE)",
     "discovered_at": "2026-12-02T11:00:09.140522+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1937,7 +2029,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/da4f0a8d-6af3-4150-9acf-1898e83d5a61/apply",
     "experience": "Non-senior C++ Developer role with no minimum years requirement",
     "discovered_at": "2026-12-02T11:00:16.753420+00:00",
-    "closed_at": "2026-12-14T02:01:34.687822+00:00"
+    "closed_at": "2026-12-14T02:01:34.687822+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1948,7 +2041,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/9495066e-ebcc-49ed-bac5-0480be15753f/apply",
     "experience": "Non-senior C++ Software Engineer role with no minimum years requirement",
     "discovered_at": "2026-12-02T11:00:16.753447+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1959,7 +2053,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/5d034aa4-279a-4538-9e76-ba5300a6dfc8/apply",
     "experience": "Non-senior C++ Software Engineer role with no minimum years requirement",
     "discovered_at": "2026-12-02T11:00:16.753455+00:00",
-    "closed_at": "2026-12-12T22:42:53.893877+00:00"
+    "closed_at": "2026-12-12T22:42:53.893877+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1970,7 +2065,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/babc54fb-939c-44a4-ba19-fa39b10d6831/apply",
     "experience": "No explicit minimum years requirement stated for this Data Scientist role.",
     "discovered_at": "2026-12-02T11:00:27.546554+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1981,7 +2077,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/3f688c83-654a-49c2-aa7e-d2636adfc6b0/apply",
     "experience": "No explicit minimum years requirement stated for this Deep Learning Algorithm Engineer role.",
     "discovered_at": "2026-12-02T11:00:27.546587+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -1992,7 +2089,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816/apply",
     "experience": "No explicit minimum years requirement stated for this Deep Learning Algorithm Engineer role.",
     "discovered_at": "2026-12-02T11:00:27.546596+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2003,7 +2101,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/e8c3725e-4403-4982-a458-587c6fa25b8f/apply",
     "experience": "No explicit minimum years requirement stated for this Deep Learning Researcher role.",
     "discovered_at": "2026-12-02T11:00:27.546604+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2014,7 +2113,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/7095ceb2-0f4a-4cb1-a7dd-642d2cff9dcd/apply",
     "experience": "No explicit minimum years requirement stated for this Embedded C++ Software Developer role.",
     "discovered_at": "2026-12-02T11:00:27.546615+00:00",
-    "closed_at": "2026-12-12T22:42:54.387432+00:00"
+    "closed_at": "2026-12-12T22:42:54.387432+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2025,7 +2125,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/fddc1e14-fb29-4181-9228-2a0e12d299bc/apply",
     "experience": "No explicit minimum years requirement stated for this Embedded Software Application Engineer role.",
     "discovered_at": "2026-12-02T11:00:27.546621+00:00",
-    "closed_at": "2026-12-23T14:02:02.420686+00:00"
+    "closed_at": "2026-12-23T14:02:02.420686+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2036,7 +2137,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/2c8dbb83-2f6d-4e2a-a393-770d2a27e679/apply",
     "experience": "No explicit minimum years requirement stated for this Embedded System Engineer role.",
     "discovered_at": "2026-12-02T11:00:27.546627+00:00",
-    "closed_at": "2026-12-23T20:04:31.464769+00:00"
+    "closed_at": "2026-12-23T20:04:31.464769+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2047,7 +2149,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e/apply",
     "experience": "Entry level / degree requirement with no minimum experience specified for Machine Learning Software Engineer",
     "discovered_at": "2026-12-02T11:01:25.876154+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2058,7 +2161,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/72e986e2-94b4-49f6-be5f-74a48de8a71d/apply",
     "experience": "Entry level / degree requirement with no minimum experience specified for Machine Learning Software Engineer",
     "discovered_at": "2026-12-02T11:01:25.876188+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Marvell Israel",
@@ -2069,7 +2173,8 @@
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267",
     "experience": "Currently enrolled in Bachelor's, Master's, or PhD program (Internship)",
     "discovered_at": "2026-12-03T06:36:30.906764+00:00",
-    "closed_at": "2026-12-12T22:42:55.355354+00:00"
+    "closed_at": "2026-12-12T22:42:55.355354+00:00",
+    "seniority": "student"
   },
   {
     "company": "Marvell Israel",
@@ -2118,7 +2223,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/2a8920e0-6dc6-48a8-b8b7-2f42f432e637/apply",
     "experience": "Algorithm Developer requiring grade sheet submission, typical for student/graduate positions",
     "discovered_at": "2026-12-03T06:36:38.473128+00:00",
-    "closed_at": "2026-12-14T02:01:34.687842+00:00"
+    "closed_at": "2026-12-14T02:01:34.687842+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2129,7 +2235,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/331ce77a-8179-444a-924c-189f131afd50/apply",
     "experience": "Algorithm Developer requiring university/college grade sheet, typical for student/graduate positions",
     "discovered_at": "2026-12-03T06:36:38.473134+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2140,7 +2247,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/c14fbc4f-8047-421b-968f-a3b5bd2c5146/apply",
     "experience": "Junior-friendly or entry-level algorithm role accepting fresh graduates (requires grade sheet submission).",
     "discovered_at": "2026-12-03T06:36:46.054327+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2151,7 +2259,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/055a3a86-a6d4-42ae-a09c-8adb41c5b383/apply",
     "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
     "discovered_at": "2026-12-03T06:36:46.054362+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2162,7 +2271,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/99456421-9f43-4f5b-98d1-4f2e0695ba04/apply",
     "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
     "discovered_at": "2026-12-03T06:36:46.054368+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2173,7 +2283,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd/apply",
     "experience": "Control Algorithms Engineer role without senior title or minimum experience requirement.",
     "discovered_at": "2026-12-03T06:36:46.054376+00:00",
-    "closed_at": "2026-12-23T14:02:02.420726+00:00"
+    "closed_at": "2026-12-23T14:02:02.420726+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2184,7 +2295,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521/apply",
     "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
     "discovered_at": "2026-12-03T06:36:53.269864+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2195,7 +2307,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974/apply",
     "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
     "discovered_at": "2026-12-03T06:36:53.269889+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -2238,7 +2351,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/998b921e-04c5-4aef-b86d-1c13d518e53c/apply",
     "experience": "M.Sc. or Ph.D., accepts researchers without explicit high experience minimum",
     "discovered_at": "2026-12-03T14:38:24.595516+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2249,7 +2363,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982/apply",
     "experience": "Entry-level / no minimum years specified for ASIC Design CAD Engineer",
     "discovered_at": "2026-12-04T14:37:15.074801+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -2280,7 +2395,8 @@
     "url": "https://logica-it.com/jobs/21297/",
     "experience": "Entry-level / Unspecified YOE for a non-senior Python Backend role",
     "discovered_at": "2026-12-04T14:41:45.118978+00:00",
-    "closed_at": "2026-12-15T01:51:06.432527+00:00"
+    "closed_at": "2026-12-15T01:51:06.432527+00:00",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -2308,7 +2424,8 @@
     "url": "https://logica-it.com/jobs/21188/",
     "experience": "Entry-level / Unspecified YOE for a non-senior COBOL developer role",
     "discovered_at": "2026-12-04T14:41:45.119003+00:00",
-    "closed_at": "2026-12-12T22:42:59.045579+00:00"
+    "closed_at": "2026-12-12T22:42:59.045579+00:00",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2350,7 +2467,8 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/System-Engineering-student-for-Intel-Kiryat-Gat_JR0289113",
     "experience": "Student role requiring 3-4 semesters to graduation, combining software/data automation for manufacturing",
     "discovered_at": "2026-12-06T11:00:42.547830+00:00",
-    "closed_at": "2026-12-12T22:42:59.045579+00:00"
+    "closed_at": "2026-12-12T22:42:59.045579+00:00",
+    "seniority": "student"
   },
   {
     "company": "abra",
@@ -2361,7 +2479,8 @@
     "url": "https://www.abra-it.com/en/career/professional-services/ai-automation-implementer-student-position/",
     "experience": "Student position, no prior professional experience required",
     "discovered_at": "2026-12-06T18:21:53.438298+00:00",
-    "closed_at": "2026-12-12T22:42:59.052674+00:00"
+    "closed_at": "2026-12-12T22:42:59.052674+00:00",
+    "seniority": "student"
   },
   {
     "company": "high lander",
@@ -2419,7 +2538,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa/apply",
     "experience": "No minimum YOE specified for this technical developer role",
     "discovered_at": "2026-12-09T04:05:30.662423+00:00",
-    "closed_at": "2026-12-16T02:26:39.097916+00:00"
+    "closed_at": "2026-12-16T02:26:39.097916+00:00",
+    "seniority": null
   },
   {
     "company": "Daylight",
@@ -2447,7 +2567,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/df0e4aa1-62ca-4774-b443-cc806a8d28ab/apply",
     "experience": "Entry/junior-friendly or unspecified experience algorithm developer role without senior/lead constraints",
     "discovered_at": "2026-12-10T11:01:50.878749+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Sygnia",
@@ -2476,7 +2597,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/c980d794-a1c8-41c3-ae2c-730e1260831e/apply",
     "experience": "No explicit minimum YOE specified for M.Sc./Ph.D. applicant",
     "discovered_at": "2026-12-10T14:40:58.029593+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Mobileye",
@@ -2487,7 +2609,8 @@
     "url": "https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc/apply",
     "experience": "No minimum YOE specified",
     "discovered_at": "2026-12-10T14:40:58.029620+00:00",
-    "requirements": ""
+    "requirements": "",
+    "seniority": null
   },
   {
     "company": "Logica-it",
@@ -2498,7 +2621,8 @@
     "url": "https://logica-it.com/jobs/21503/",
     "experience": "Integration Developer role without explicit minimum years requirement",
     "discovered_at": "2026-12-10T22:55:15.500086+00:00",
-    "closed_at": "2026-12-13T08:00:28.222959+00:00"
+    "closed_at": "2026-12-13T08:00:28.222959+00:00",
+    "seniority": null
   },
   {
     "company": "abra",
@@ -2956,7 +3080,7 @@
     "url": "https://careers.appsflyer.com/jobs/position/8622261002?gh_jid=8622261002",
     "experience": "7+ שנות ניסיון",
     "min_yoe": 7,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "AWS",
       "GCP",
@@ -3430,7 +3554,7 @@
     "url": "https://www.comeet.com/jobs/aquasec/91.001/senior-software-architect-ai-products/1D.F68",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "AWS",
@@ -4306,7 +4430,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10616087/prototyping-architect-prototyping-team",
     "experience": "1+ שנות ניסיון",
     "min_yoe": 1,
-    "seniority": "lead",
+    "seniority": "junior",
     "skills": [
       "AWS",
       "Machine Learning",
@@ -5728,7 +5852,7 @@
     "url": "https://www.comeet.com/jobs/biocatch/03.00E/software-architect/BF.577",
     "experience": "10+ שנות ניסיון",
     "min_yoe": 10,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Machine Learning"
     ],
@@ -6246,7 +6370,7 @@
     "url": "https://www.catonetworks.com/careers/careers-post/4632362101?gh_jid=4632362101",
     "experience": "10+ שנות ניסיון",
     "min_yoe": 10,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:55:58.228067+00:00",
     "about": "As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users,…",
@@ -6569,7 +6693,7 @@
     "url": "https://www.comeet.com/jobs/bridgewise/F9.009/senior-software-architect-application-security--cloud/0D.37B",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "SQL",
       "NoSQL",
@@ -7246,7 +7370,7 @@
     "url": "https://www.comeet.com/jobs/comm-it/76.008/senior-system-architect/0B.373",
     "experience": "6+ שנות ניסיון",
     "min_yoe": 6,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "C#",
       ".NET",
@@ -7294,7 +7418,7 @@
     "url": "https://www.comeet.com/jobs/comm-it/76.008/software-architect/A1.479",
     "experience": "10+ שנות ניסיון",
     "min_yoe": 10,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "Java",
@@ -8449,7 +8573,7 @@
     "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000165925039",
     "experience": "10+ שנות ניסיון",
     "min_yoe": 10,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Machine Learning"
     ],
@@ -10497,7 +10621,7 @@
     "url": "https://www.matrix.co.il/jobs/משרות/%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%95%d7%90%d7%91%d7%98%d7%97%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/cyber-security-architect/",
     "experience": "7+ שנות ניסיון",
     "min_yoe": 7,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "AWS",
@@ -11045,7 +11169,7 @@
     "url": "https://www.comeet.com/jobs/navina/E6.00C/senior-software-architect/B5.959",
     "experience": "לא צוינו שנות ניסיון",
     "min_yoe": null,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "TypeScript",
@@ -11140,7 +11264,7 @@
     "url": "https://www.nisha.co.il/job/12282/",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "C++",
       "Machine Learning",
@@ -13478,7 +13602,7 @@
     "url": "https://shavit-soft.co.il/jobs/ai-software-architect/",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "Java",
@@ -15834,7 +15958,7 @@
     "url": "https://www.comeet.com/jobs/zenity/19.000/software-architect/1C.072",
     "experience": "7+ שנות ניסיון",
     "min_yoe": 7,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:15.267896+00:00",
     "about": "Zenity is the leader in AI Agent Security and the first company to bring an agent-centric security platform to market. As enterprises accelerate AI agent adoption, we are establishing the security framework for how AI agents are secured and governed at enterprise scale.",
@@ -19801,7 +19925,8 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-12T22:56:23.304874+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering from a leading university or equivalent experience\n8+ years of relevant experience.\nM.Sc./PhD degree in electrical engineering\nExperience in high-speed Transceiver and PHY design is highly valued\nStrong knowledge and experience in electro-optic communication or high-speed signals and analog circuits\nHands on experience with optoelectrical lab work and validation.",
+    "about": "NVIDIA's Networking division is a leading supplier of innovative end-to-end InfiniBand and Ethernet connectivity solutions and services for servers and storage. We offer market-leading solutions that include adapter cards, switches, optical transceivers, cables, and software to support networking…"
   },
   {
     "company": "Nvidia",
@@ -19830,7 +19955,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Software-Architect--AI-Network_JR2018051",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "C++",
       "Deep Learning",
@@ -19984,7 +20109,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-and-System-Architect_JR2022505",
     "experience": "2+ שנות ניסיון",
     "min_yoe": 2,
-    "seniority": "lead",
+    "seniority": "mid",
     "skills": [
       "Python",
       "Docker",
@@ -20003,7 +20128,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Architect--GPU-Networking_JR2023535",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Kubernetes",
       "Linux",
@@ -20021,7 +20146,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-E2E-Architect_JR2025333",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Deep Learning"
     ],
@@ -20110,7 +20235,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-System-Software-Architect--AI-Networking_JR2029495",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "PyTorch",
       "TensorFlow",
@@ -20129,7 +20254,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-AI-Storage-Software-Architect_JR1997866",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Deep Learning"
     ],
@@ -20145,7 +20270,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Software-and-System-Architect_JR1998989",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "Docker",
@@ -20221,7 +20346,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-System-Software-Architect--AI-Networking_JR2007250",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Machine Learning",
       "LLM",
@@ -20239,7 +20364,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-High-Performance-System-Architect_JR2011668-1",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "C++",
@@ -20316,7 +20441,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-and-System-Architect_JR2022247",
     "experience": "9+ שנות ניסיון",
     "min_yoe": 9,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Kubernetes",
       "Linux",
@@ -20334,7 +20459,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Firmware-Security-Architect--Networking_JR2023671",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Embedded"
     ],
@@ -20422,7 +20547,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Architect--RISC-V-Networking-Accelerator_JR2020499",
     "experience": "לא צוינו שנות ניסיון",
     "min_yoe": null,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Embedded"
     ],
@@ -20438,7 +20563,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Architect--AI-Cloud-Infrastructure_JR1998545",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Deep Learning"
     ],
@@ -20487,7 +20612,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Security-Architect_JR2019539",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "LLM",
@@ -20580,7 +20705,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Architect--AI-and-GPU-Networking_JR2013130",
     "experience": "5+ שנות ניסיון",
     "min_yoe": 5,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Deep Learning"
     ],
@@ -20846,7 +20971,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect_JR2022248",
     "experience": "1+ שנות ניסיון",
     "min_yoe": 1,
-    "seniority": "lead",
+    "seniority": "junior",
     "skills": [
       "C++",
       "Linux",
@@ -20999,7 +21124,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Architect--AI-Networking_JR2025070",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "C++",
@@ -21514,7 +21639,7 @@
     "url": "https://www.comeet.com/jobs/Claroty/F2.004/software-architect/3D.473",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Python",
       "Java",
@@ -22566,7 +22691,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-15T01:55:06.324828+00:00",
-    "requirements": ""
+    "requirements": "B.Sc./M.Sc. in Electrical Engineering from a top university with a GPA of 85+\nKnowledge with UVM and functional verification methodologies\nPreferred Qualifications\nExperience with MATLAB simulations and bit-exact modeling environments\nFamiliarity with mixed-signal systems and environments\nKnowledge and hands-on experience with Clock Domain Crossing (CDC)",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Experis (Manpower)",
@@ -28026,7 +28152,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Software-Architect--GPU-Networking_JR2032349-1",
     "experience": "2+ שנות ניסיון",
     "min_yoe": 2,
-    "seniority": "lead",
+    "seniority": "mid",
     "skills": [
       "Kubernetes",
       "Linux",
@@ -28063,7 +28189,7 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/AI-Workload-and-Networking-Research-Architect_JR2018707",
     "experience": "3+ שנות ניסיון",
     "min_yoe": 3,
-    "seniority": "lead",
+    "seniority": "mid",
     "skills": [
       "Python",
       "Machine Learning",
@@ -29291,7 +29417,7 @@
     "url": "https://elbitsystemscareer.com/job/?jid=21358",
     "experience": "8+ שנות ניסיון",
     "min_yoe": 8,
-    "seniority": "lead",
+    "seniority": "senior",
     "skills": [
       "Kubernetes",
       "Machine Learning",
@@ -29375,7 +29501,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-24T08:13:11.046677+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's Degree in Computer Science, Software Engineering, or a related field, or alumni of an elite IDF technology unit.\n6+ years of hands-on software development experience building large-scale, cloud-native SaaS applications.\nExpert-level proficiency in modern backend languages like Python, Go, C#, or Java.\nDeep understanding of distributed systems, networking protocols, concurrency, asynchronous workflows, and API design.\nExtensive experience building on major public clouds (AWS, Azure, or GCP) and using Kubernetes.\nAdvanced proficiency in AI-native engineering, actively leveraging LLMs and coding agents to accelerate development.\nExcellent written and verbal communication skills in English for articulating complex technical decisions.\nPreferred Qualifications\nStrong grasp of application security and identity and access management (IAM/PAM) principles.\nExperience building proxy,…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -29422,7 +29549,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-24T08:13:11.055615+00:00",
-    "requirements": ""
+    "requirements": "5+ years of software engineering experience – Must\nExperience in distributed cloud products\nExperienced with a variety of database technologies (Mysql / Cassandra / Google BigQuery Amazon Redshift / ElasticSearch / Neo4J) - Advantage\nExperience in designing, building and maintaining a scalable server–side application Knowledge of the cyber field\nBSc in Computer Science or equivalent knowledge or equivalent military experience required\nProven experience in AI Workloads Hands-on experience building and scaling AI/ML workloads, including familiarity with LLM orchestration, Model Serving - an advantage\nExperience in Go / Python – an advantage\nExperience with GCP – an advantage\nExperience with Kubernetes/Docker – an advantage\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",

@@ -244,6 +244,7 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
       <button data-v="companies">🏢 חברות</button>
       <button data-v="templates">✉️ תבניות</button>
       <button data-v="profile">⚙️ הפרופיל שלי</button>
+      <button data-v="cv">📄 קורות חיים</button>
     </nav>
   </div>
 </header>
@@ -380,6 +381,18 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
     </div>
   </section>
 
+  <!-- CV -->
+  <section id="v-cv" class="hide">
+    <div class="two">
+      <div class="panel"><h3>📄 קורות החיים שלי</h3>
+        <p class="hint">מדביקים כאן את הטקסט המלא. הוא נשמר רק בדפדפן הזה: הוא לא נשלח לשום מקום, ולא נכלל בסנכרון או בקובץ הגיבוי.</p>
+        <textarea id="cvText" rows="16" dir="auto" aria-label="טקסט קורות החיים" placeholder="Ctrl+A ו-Ctrl+C בקובץ קורות החיים, ואז הדבקה כאן" style="width:100%"></textarea>
+        <button class="btn danger" id="cvClear" style="margin-top:8px">מחיקת הטקסט</button>
+      </div>
+      <div id="cvOut" aria-live="polite"></div>
+    </div>
+  </section>
+
   <!-- PROFILE -->
   <section id="v-profile" class="hide">
     <div class="two">
@@ -460,7 +473,7 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
   </div>
   <div id="syOnBox" class="hide" style="display:flex;gap:8px"><button class="btn" id="syNow">סנכרון עכשיו</button><button class="btn danger" id="syStop">ניתוק המכשיר</button></div>
   <p id="syStatus" role="status" style="font-size:14px"></p>
-  <p class="keys" style="font-size:13px;color:var(--muted);margin-bottom:0">קיצורי מקלדת: <kbd>/</kbd> חיפוש · <kbd>1</kbd>–<kbd>7</kbd> מעבר בין לשוניות · <kbd>n</kbd> הוספת משרה · <kbd>Esc</kbd> סגירת חלון · במיון מהיר: <kbd>→</kbd> לא מתאים, <kbd>←</kbd> לשמור, <kbd>↓</kbd> אחר כך, <kbd>Backspace</kbd> ביטול</p>
+  <p class="keys" style="font-size:13px;color:var(--muted);margin-bottom:0">קיצורי מקלדת: <kbd>/</kbd> חיפוש · <kbd>1</kbd>–<kbd>8</kbd> מעבר בין לשוניות · <kbd>n</kbd> הוספת משרה · <kbd>Esc</kbd> סגירת חלון · במיון מהיר: <kbd>→</kbd> לא מתאים, <kbd>←</kbd> לשמור, <kbd>↓</kbd> אחר כך, <kbd>Backspace</kbd> ביטול</p>
 </div></div>
 
 <div id="toast"></div>
@@ -965,7 +978,7 @@ function gapHtml(j){
   const row=(l,a,c)=>a.length?`<div class="meta" style="margin-bottom:6px"><span>${l}</span>${a.map(k=>`<span class="tag ${c}" dir="ltr">${esc(k)}</span>`).join('')}</div>`:'';
   if(!st.profile.skills.length)return row('🧰 כלים:',j.skills,'');
   const no=j.skills.filter(k=>!have(k));
-  return row('✅ יש לך:',j.skills.filter(have),'t-new')+row('❗ חסר לך:',no.filter(k=>j.must.includes(k)),'t-warn')+row('➕ מוזכר, לא חובה:',no.filter(k=>!j.must.includes(k)),'');
+  return row('✅ יש לך:',j.skills.filter(have),'t-new')+row('❗ חסר לך:',no.filter(k=>j.must.includes(k)),'t-warn')+row('➕ מוזכר, לא חובה:',no.filter(k=>!j.must.includes(k)),'')+(cv.trim()?row('📄 יש לך, אבל לא בקורות החיים:',j.skills.filter(k=>have(k)&&!inCv(k)),'t-warn'):'');
 }
 function prepHtml(j){
   const all=[...j.must,...j.skills.filter(k=>!j.must.includes(k))],topics=[...new Set([j.kind,...all.filter(have),...all])].filter(k=>k!=='*'&&PREP[k]).slice(0,6);
@@ -1046,6 +1059,7 @@ function renderTasks(){
   if(hi.length)sug.push(`🎯 <b>${hi.length}</b> משרות עם התאמה גבוהה שעדיין לא טיפלת בהן. <a href="#" data-goto="match">להציג</a>`);
   const lack=count(jobs.filter(j=>!j.noise&&!j.blocked&&stOf(j)!=='dismissed').flatMap(j=>j.miss)).slice(0,4);
   if(lack.length)sug.push(`📚 הכלים שהכי חסרים לך במשרות שמוצגות: ${lack.map(([k,n])=>`<bdi>${esc(k)}</bdi> (${n})`).join(', ')}. שווה לחזק אותם, או להוסיף לפרופיל אם יש לך ניסיון בהם.`);
+  if(!cv.trim())sug.push('📄 אפשר לבדוק אילו מילים מהמשרות חסרות בקורות החיים שלך. <a href="#" data-goto="cv">לבדיקה</a>');
   if(!st.profile.skills.length)sug.push('🧠 עוד לא הגדרת כישורים בפרופיל. בלי זה ציון ההתאמה פחות מדויק. <a href="#" data-goto="profile">לפרופיל</a>');
   if(!sy.token&&Date.now()-(st.lastBackup||0)>14*DAY&&Object.keys(st.jobs).length>3)sug.push('💾 לא גיבית יותר משבועיים. כדאי להוריד גיבוי כדי לא לאבד את המעקב.');
   $('#suggest').innerHTML=sug.length?sug.map(s=>`<p style="margin:0 0 10px">${s}</p>`).join(''):'<p style="color:var(--muted);margin:0">הכל מסודר 👌</p>';
@@ -1306,6 +1320,64 @@ $('#pName').oninput=e=>{st.profile.name=e.target.value;save()};
 $('#pGoal').oninput=e=>{st.profile.goal=Math.max(1,+e.target.value||10);save()};
 $('#pFollow').oninput=e=>{st.profile.follow=Math.max(2,+e.target.value||7);save()};
 
+/* ---------- CV ---------- */
+// נשמר בנפרד מ-st בכוונה, כדי שלא ייכנס לסנכרון ולגיבוי
+let cv='';try{cv=localStorage.getItem('jt2_cv')||''}catch(e){}
+// כתיבים נוספים של כלי, כמו בסורק
+const SKILL_ALT={SQL:'sql|t-?sql|pl/?sql|postgres(?:ql)?|mysql|mssql','SQL Server':'sql server|mssql|t-?sql|ssms',Oracle:'oracle|pl/?sql',NoSQL:'nosql|mongo(?:db)?|cassandra|dynamodb','Power BI':'power ?bi|pbi|dax',Qlik:'qlik\\w*',ETL:'etl|elt',
+  DWH:'dwh|edw|data ?warehous\\w*|מחסן נתונים|מחסני נתונים',Spark:'(?:py)?spark|databricks',Snowflake:'snowflake|bigquery',GCP:'gcp|google cloud|bigquery',AWS:'aws|redshift|amazon web services',Azure:'azure|synapse',Kubernetes:'kubernetes|k8s',
+  LLM:'llms?|genai|generative ai','Machine Learning':'machine learning|ml',Elasticsearch:'elastic(?:search)?','Node.js':'node(?:\\.?js)?',React:'react(?:\\.?js)?',Go:'golang',Django:'django|flask|fastapi',Selenium:'selenium|playwright|cypress',Embedded:'embedded|rtos|firmware'};
+// נושאים שחוזרים בדרישות של תפקידי דאטה, מעבר לשמות הכלים
+const TOPICS=[
+  ['מודל נתונים','Data Modeling',/data model|star schema|dimensional|מידול|מודל(י)? נתונים|מודל כוכב/i],
+  ['דשבורדים ודוחות','Dashboards & Reports',/dashboard|report(s|ing)\b|visuali[sz]|דשבורד|דוחות|ויזואליזצי/i],
+  ['שיפור ביצועי שאילתות','Query Optimization',/(query|performance) (optimi[sz]|tuning)|optimi[sz]\w* (of )?(sql|quer)|אופטימיזצי|שיפור ביצועים/i],
+  ['Stored Procedures','Stored Procedures',/stored procedure|פרוצדורות/i],
+  ['איכות נתונים','Data Quality',/data (quality|integrity|validation|governance)|איכות (ה)?נתונים|טיוב/i],
+  ['Data Pipelines','Data Pipelines',/pipeline|צינורות נתונים/i],
+  ['אפיון ואיסוף דרישות','Requirements & Specifications',/specification|gather\w* requirements|requirements gathering|אפיון|מסמכי דרישות|איסוף דרישות/i],
+  ['עבודה מול לקוחות וגורמים עסקיים','Stakeholders',/stakeholder|business (users|teams|units|partners)|cross[- ]functional|ממשקים|מול לקוחות|גורמים עסקיים|משתמשי קצה/i],
+  ['ניהול או הובלה','Leadership',/team lead|leadership|mentor|manag(e|ing|ed) (a )?(team|project)|led |ניהול צוות|הובלת|הובלתי|ניהלתי|ראש צוות|ניהול פרויקט/i],
+  ['מדדים (KPI)','KPIs & Metrics',/\bkpis?\b|metrics|מדדים/i],
+  ['ענן','Cloud',/cloud|\baws\b|azure|\bgcp\b|ענן/i],
+  ['אנגלית','English',/english|אנגלית/i],
+  ['תואר','Degree',/\b(b\.?sc|b\.?a|m\.?sc|bachelor|degree)\b|תואר/i],
+];
+const cvReC={},cvRe=k=>cvReC[k]||(cvReC[k]=new RegExp('(^|[^a-z0-9])(?:'+(SKILL_ALT[k]||reEsc(k.toLowerCase()))+')($|[^a-z0-9+#])','i'));
+const inCv=k=>cvRe(k).test(cv);
+const cvPool=()=>jobs.filter(j=>!j.noise&&!j.blocked&&!['dismissed','rejected'].includes(stOf(j)));
+function cvReport(){
+  const pool=cvPool(),rows=count(pool.flatMap(j=>j.must)).map(([k,n])=>({k,n,cv:inCv(k),have:have(k)}));
+  const top=TOPICS.map(([he,en,re])=>({he,en,n:pool.filter(j=>re.test(j.requirements||'')).length,cv:re.test(cv)})).filter(x=>x.n).sort((a,b)=>b.n-a.n);
+  const words=(cv.match(/\S+/g)||[]).length,he=(cv.match(/[א-ת]/g)||[]).length,en=(cv.match(/[a-z]/gi)||[]).length;
+  const enJobs=pool.filter(j=>(j.requirements||'').length>50&&!/[א-ת]/.test(j.requirements)).length;
+  return{pool,rows,top,words,en:en>he*2,enJobs,forget:rows.filter(x=>x.have&&!x.cv),learn:rows.filter(x=>!x.have&&!x.cv&&x.n>1).slice(0,10),extra:rows.filter(x=>x.cv&&!x.have),
+    checks:[[words>=200&&words<=900,`אורך: ${words} מילים`,words<200?'קצר מדי. ייתכן שלא הודבק הכול':'ארוך. עדיף עד שני עמודים'],
+      [/[\w.+-]+@[\w-]+\.\w+/.test(cv),'כתובת מייל','לא נמצאה'],[/0\d{1,2}[-\s]?\d{3}[-\s]?\d{4}|\+?972[-\s\d]{8,}/.test(cv),'מספר טלפון','לא נמצא'],[/linkedin\.com/i.test(cv),'קישור ללינקדאין','לא נמצא'],
+      [(cv.match(/\d+(\.\d+)?\s*%|\b\d+\s*(מיליון|אלף|million|users|משתמשים|דוחות|reports|טבלאות|tables|שעות|hours)|\d[KMB]\b/gi)||[]).length>=2,'תוצאות במספרים','כדאי להוסיף לפחות שתיים, למשל בכמה התקצר זמן הטעינה']]};
+}
+function renderCv(){
+  if($('#cvText').value!==cv)$('#cvText').value=cv;
+  if(!cv.trim()){$('#cvOut').innerHTML='<div class="panel"><h3>מה תקבל כאן</h3><p class="hint">אילו כלים ונושאים מהמשרות שלך חסרים בקורות החיים, במה כדאי לטפל קודם, ולאילו משרות הם כבר מתאימים.</p></div>';return}
+  const d=cvReport(),tag=(x,c)=>`<span class="tag ${c}"><bdi>${esc(x.k||x.he)}</bdi> · ${x.n}</span>`,list=(a,c)=>`<div class="meta">${a.map(x=>tag(x,c)).join('')}</div>`;
+  const best=d.pool.filter(j=>j.must.length>1).map(j=>({j,miss:j.must.filter(k=>!inCv(k))})).sort((a,b)=>b.j.score*(1-b.miss.length/b.j.must.length)-a.j.score*(1-a.miss.length/a.j.must.length)).slice(0,6);
+  const need=d.rows.reduce((n,x)=>n+x.n,0),ok=d.rows.filter(x=>x.cv).reduce((n,x)=>n+x.n,0),topMiss=d.top.filter(x=>!x.cv);
+  $('#cvOut').innerHTML=!d.pool.length?'<div class="panel"><p class="hint">אין משרות להשוואה. כדאי לבדוק את ההגדרות בפרופיל.</p></div>':`
+    <div class="panel"><h3>קורות החיים מזכירים ${pct(ok,need)}% מהכלים הנדרשים</h3><p class="hint">בהשוואה ל-${d.pool.length} המשרות שמוצגות לך. המספר ליד כל מילה הוא בכמה משרות היא מופיעה.</p>
+      <div class="prog"><div style="width:${pct(ok,need)}%"></div></div></div>
+    <div class="panel"><h3>1. להוסיף קודם: כלים שיש לך ולא כתבת</h3>${d.forget.length?`<p class="hint">הם בפרופיל שלך, המשרות דורשות אותם, והם לא מופיעים בקורות החיים.</p>${list(d.forget,'t-warn')}`:'<p class="hint">✅ כל הכלים מהפרופיל שהמשרות דורשות כבר מופיעים.</p>'}</div>
+    <div class="panel"><h3>2. נושאים שלא מוזכרים</h3>${topMiss.length?`<p class="hint">אם עשית את זה, כדאי לכתוב זאת במפורש. בקורות חיים באנגלית: <bdi dir="ltr">${topMiss.slice(0,5).map(x=>esc(x.en)).join(', ')}</bdi>.</p>${list(topMiss,'t-warn')}`:'<p class="hint">✅ כל הנושאים הנפוצים מוזכרים.</p>'}</div>
+    <div class="panel"><h3>3. כלים מבוקשים שאין לך</h3>${d.learn.length?`<p class="hint">להוסיף רק אם יש לך ניסיון אמיתי בהם. אחרת, אלה הכלים שהכי שווה ללמוד.</p>${list(d.learn,'')}`:'<p class="hint">✅ אין פער משמעותי.</p>'}</div>
+    ${d.extra.length?`<div class="panel"><h3>כתובים בקורות החיים ולא בפרופיל</h3>${list(d.extra,'t-new')}<button class="btn sm" id="cvAdd" style="margin-top:8px">הוספה לפרופיל, לשיפור הדירוג</button></div>`:''}
+    <div class="panel"><h3>בדיקה מהירה</h3>${d.checks.map(([ok,l,m])=>`<div style="font-size:14px;margin:4px 0">${ok?'✅':'⚠️'} ${esc(l)}${ok?'':': '+esc(m)}</div>`).join('')}
+      ${!d.en&&d.enJobs?`<div style="font-size:14px;margin:4px 0">🌐 ${d.enJobs} מהמשרות כתובות באנגלית. כדאי להכין גם גרסה באנגלית.</div>`:''}</div>
+    <div class="panel"><h3>המשרות שקורות החיים הכי מתאימים להן</h3>${best.map(({j,miss})=>`<div class="task"><div style="flex:1"><b dir="auto">${esc(j.title)}</b><small>${esc(j.company)} · ${miss.length?'לא מוזכר: <bdi>'+esc(miss.slice(0,4).join(', '))+'</bdi>':'כל הכלים מוזכרים'}</small></div><button class="btn sm" data-openj="${j.id}">פרטים</button></div>`).join('')||'<p class="hint">אין מספיק מידע על דרישות.</p>'}</div>`;
+}
+let cvT;
+$('#cvText').addEventListener('input',e=>{cv=e.target.value;try{localStorage.setItem('jt2_cv',cv)}catch(e){}clearTimeout(cvT);cvT=setTimeout(renderCv,400)});
+$('#cvClear').onclick=()=>{if(!cv||!confirm('למחוק את טקסט קורות החיים מהדפדפן?'))return;cv='';localStorage.removeItem('jt2_cv');renderCv()};
+$('#cvOut').addEventListener('click',e=>{if(e.target.id!=='cvAdd')return;st.profile.skills.push(...cvReport().extra.map(x=>x.k));profChanged();renderCv();toast('נוסף לפרופיל')});
+
 /* ---------- SHELL ---------- */
 function renderFollow(){
   const over=tasks().filter(x=>daysTo(x.date)<0&&!x.iv);
@@ -1313,7 +1385,7 @@ function renderFollow(){
   el.innerHTML=over.length?`⏰ יש ${over.length} משימות שעבר התאריך שלהן (${over.slice(0,3).map(x=>esc(x.j.company)).join(', ')}${over.length>3?'…':''}). <a href="#" data-goto="tasks">למשימות</a>`:'';
 }
 let view='jobs';
-const VIEWS={jobs:renderJobs,board:renderBoard,tasks:renderTasks,stats:renderStatsView,companies:renderCompanies,templates:renderTemplates,profile:renderProfile};
+const VIEWS={jobs:renderJobs,board:renderBoard,tasks:renderTasks,stats:renderStatsView,companies:renderCompanies,templates:renderTemplates,profile:renderProfile,cv:renderCv};
 function renderAll(){updateTaskDot();renderFollow();VIEWS[view]()}
 function go(v){if(v!==view&&v==='stats')animateOnce('#v-stats');view=v;document.querySelectorAll('#nav button').forEach(b=>{b.classList.toggle('on',b.dataset.v===v);if(b.dataset.v===v&&b.scrollIntoView)b.scrollIntoView({block:'nearest',inline:'nearest'})});document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('hide',s.id!=='v-'+v));try{history.replaceState(null,'','#'+v)}catch(e){}renderAll();scrollTo(0,0)}
 

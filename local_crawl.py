@@ -44,6 +44,9 @@ def merge(latest, crawled):
         return jc.compute_job_hash(job["company"], job["title"], job["url"])
 
     updates = {key(j): j for j in crawled}
+    links = {(j["company"], j["url"]) for j in crawled}
+    # a saved job whose link was crawled under another title was renamed: only the new title stays
+    latest = [j for j in latest if key(j) in updates or (j["company"], j["url"]) not in links]
     merged = [updates.pop(key(j), j) for j in latest]
     postings = {(j["title"].strip().lower(), j["url"]) for j in latest}  # two companies can share one board
     return merged + [j for j in updates.values() if (j["title"].strip().lower(), j["url"]) not in postings]

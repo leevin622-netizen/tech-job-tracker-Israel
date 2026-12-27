@@ -1,3 +1,5 @@
+import contextlib
+import io
 import json
 import tempfile
 import unittest
@@ -229,6 +231,56 @@ class JobLocationTests(unittest.TestCase):
             call_gemini_with_retries({"contents": []})
 
         self.assertEqual(raised.exception.count, 2)
+
+    def test_gemini_key_is_not_in_the_url(self):
+        reply = type("Response", (), {"status_code": 200, "json": lambda self: {}})()
+        with (
+            patch.object(job_crawler, "GEMINI_API_KEY", "test-key"),
+            patch.object(job_crawler.requests, "post", return_value=reply) as post,
+        ):
+            call_gemini_with_retries({"contents": []})
+
+        self.assertNotIn("test-key", post.call_args.args[0])
+        self.assertEqual(post.call_args.kwargs["headers"], {"x-goog-api-key": "test-key"})
+
+    def test_unavailable_gemini_falls_back_to_the_rules(self):
+        with (
+            patch.object(job_crawler, "GEMINI_API_KEY", "test-key"),
+            patch.object(job_crawler, "call_gemini_with_retries", side_effect=RuntimeError("down")),
+        ):
+            self.assertFalse(job_crawler.test_gemini_preflight())
+
+    def test_failed_batches_are_checked_with_the_rules(self):
+        jobs = [{
+            "company": "Example",
+            "title": "Data Engineer",
+            "url": f"https://example.com/jobs/{i}",
+            "page_location": "Tel Aviv, Israel",
+            "requirements_text": "Requirements: 3+ years of experience with SQL and Python. " * 5,
+        } for i in range(33)]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            files = {
+                name: str(Path(temp_dir, name))
+                for name in ("MASTER_FILE", "SEEN_JOBS_FILE", "AUDIT_REPORT_FILE", "CHECKPOINT_FILE", "OUTPUT_EXCEL")
+            }
+            files["OUTPUT_EXCEL"] += ".xlsx"
+            job_crawler.save_json(files["MASTER_FILE"], [{"name": "Example", "link": "https://example.com"}])
+            scraped = ("Example", True, jobs, "", {"name": "Example", "link": "https://example.com"}, "html")
+            errors = [ValueError("bad JSON")] + [job_crawler.GeminiRateLimitError("quota", count=3)] * 3
+            with (
+                patch.multiple(job_crawler, **files),
+                patch.object(job_crawler, "test_gemini_preflight", return_value=True),
+                patch.object(job_crawler, "scrape_single_company", return_value=scraped),
+                patch.object(job_crawler, "fetch_job_details", side_effect=lambda job: job),
+                patch.object(job_crawler, "batch_verify_jobs_with_ai", side_effect=errors) as ask,
+                patch.object(job_crawler.time, "sleep"),
+                contextlib.redirect_stdout(io.StringIO()),  # the Windows console cannot print every symbol
+            ):
+                job_crawler.main()
+            saved = job_crawler.load_json(files["SEEN_JOBS_FILE"], [])
+
+        self.assertEqual(ask.call_count, 4)
+        self.assertEqual(len(saved), 33)
 
     def test_ai_audit_makes_one_call_with_config_and_funnel_evidence(self):
         response_body = {

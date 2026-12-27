@@ -105,6 +105,9 @@ latest = [job("a", "t1"), job("b", "t2")]
 crawled = [job("a", "t1", closed_at="2026-01-01"), job("a", "t2"), job("a", "t3")]
 assert local_crawl.merge(latest, crawled) == [crawled[0], latest[1], crawled[2]]
 
+renamed = [{**job("a", "t1"), "title": "t1 Apply Now"}, job("b", "t2")]
+assert local_crawl.merge(renamed, [job("a", "t1")]) == [job("b", "t2"), job("a", "t1")]
+
 last_run = {"timestamp": "2026-01-01T00:00:00+00:00", "companies": {"failed": [{"name": "b"}]}}
 both = [{"name": "a"}, {"name": "b"}]
 at = local_crawl.datetime.fromisoformat
@@ -128,6 +131,13 @@ assert seen[0].get("closed_at")
 
 card = '<a href="/job/1"><h2>Software Engineer</h2><span>Haifa, Israel</span> Category: Engineering Posted: 1/1/2026</a>'
 assert jc.extract_candidates_from_soup(jc.BeautifulSoup(card, "html.parser"), "https://x.com", {"name": "x"})[0]["title"] == "Software Engineer"
+card = '<a href="/careers/{0}"><span>{1}</span><span>Engineering</span><span>{2}</span><span>Apply Now</span></a>'
+page = "".join(card.format(*c) for c in ((1, "*Data Engineer", "Tel Aviv"), (2, "Data Engineer", "Netanya"), (3, "Analytics", "Data Engineer Haifa")))
+titles = [c["title"] for c in jc.extract_candidates_from_soup(jc.BeautifulSoup(page, "html.parser"), "https://x.com", {"name": "x"})]
+assert titles == ["Data Engineer", "Data Engineer", "Analytics Engineering Data Engineer Haifa Apply Now"], titles
+for title in ("Developer Community Manager", "People and Training Programs Support Student", "Internal Audit Manager (AI & Technology)"):
+    assert not jc.is_software_title(title, []), title
+assert jc.is_software_title("ML Training Engineer", [])
 for title, software in (("Software Quality Engineer", True), ("Quality Engineer", False), ("Aerodynamics Engineer", False)):
     assert jc.is_software_title(title, []) is software, title
 # --- data and BI roles are kept, look-alikes are not

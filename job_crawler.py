@@ -1120,8 +1120,8 @@ def try_ats_api_scrape(company_info, url):
         except (requests.RequestException, ValueError):
             pass
 
-    # 10. Career sites that load their whole list from one public JSON address
-    reader = SITE_JSON_READERS.get(host)
+    # 10. Career sites that hold their whole list in one public JSON address or in the page itself
+    reader = (lambda: _read_page_list(url)) if host in SITE_PAGE_LISTS else SITE_JSON_READERS.get(host)
     for attempt in range(2 if reader else 0):
         try:
             return True, [
@@ -1206,6 +1206,33 @@ SITE_JSON_READERS = {
     "careers.haat.delivery": _read_haat,
     "careers.qualcomm.com": _read_qualcomm,
 }
+
+# Career pages that hold every job in the page itself, without a link per job: (job, title, location, id attribute or element)
+SITE_PAGE_LISTS = {
+    "www.one1.co.il": (".accordion_item", ".job_title", ".career-tag-list li:last-child", "data-id"),
+    "g-stat.com": ("article.job", "h3", None, ".job-id"),
+    "career.adamtotal.co.il": ("article.job-card", ".job-title-button", ".job-meta span:last-child", "data-job-id"),
+}
+FULL_LIST_HOSTS = {*SITE_JSON_READERS, *SITE_PAGE_LISTS}
+
+
+def _read_page_list(url):
+    item_css, title_css, location_css, job_id = SITE_PAGE_LISTS[urlparse(url).netloc]
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    fix_encoding(resp)
+    items = BeautifulSoup(resp.text, "html.parser").select(item_css)
+    if not items:
+        raise ValueError("no jobs in the page; its layout may have changed")
+    for item in items:
+        for form in item("form"):
+            form.decompose()
+        area = item.select_one(location_css) if location_css else None
+        text = item.get_text("\n", strip=True)
+        number = item.get(job_id) or item.select_one(job_id).get_text(strip=True)
+        # the fragment only keeps the addresses distinct
+        yield (item.select_one(title_css).get_text(" ", strip=True), f"{url}#job-{number}",
+               _site_location(area.get_text(" ", strip=True) if area else "", text), text)
 
 
 def _html_to_text(markup):
@@ -1471,11 +1498,11 @@ def scrape_single_company(company_info):
     ats_handled, ats_candidates = try_ats_api_scrape(company_info, url)
     if ats_handled:
         return name, True, ats_candidates, "ATS API scrape successful", company_info, "ats_api"
-    if urlparse(url).netloc in SITE_JSON_READERS:
+    if urlparse(url).netloc in FULL_LIST_HOSTS:
         return name, False, [], "Job list could not be read", company_info, "unknown"  # the page itself holds no jobs
 
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=8)
+        resp = requests.get(url, headers=HEADERS, timeout=20)  # some answer only after 9 seconds
         if resp.status_code == 429:
             time.sleep(3)
             rotated_headers = {
@@ -1704,7 +1731,14 @@ def has_meaningful_job_details(text):
     return bool(detail_signals.search(text))
 
 
+def shares_page(url):
+    """The address is a list of several jobs: reading it would mix their requirements."""
+    return "#job-" in url
+
+
 def fetch_job_details(job):
+    if shares_page(job["url"]):
+        return job
     current_text = str(job.get("requirements_text", ""))
     has_year_count = bool(re.search(
         r"\d{1,2}\s*(?:\+|(?:\s*[-–—to]+\s*\d{1,2}))?\s*(?:years?|yrs?|שנים|שנות)",
@@ -1751,7 +1785,7 @@ def fetch_missing_details_with_playwright(jobs_list, max_pages=80, diagnostics=N
 
     eligible = [
         j for j in jobs_list
-        if not has_meaningful_job_details(j.get("requirements_text", ""))
+        if not has_meaningful_job_details(j.get("requirements_text", "")) and not shares_page(j["url"])
     ]
     if diagnostics is not None:
         record_playwright_detail_cap(diagnostics, len(eligible), max_pages)
@@ -2185,7 +2219,7 @@ def update_known_jobs(seen_jobs, candidates):
             same_link[0]["title"] = next(iter(titles[link]))
     listed = {compute_job_hash(c["company"], c["title"], c["url"]): c for c in candidates}
     # these sites answer 200 for a removed job too, but their list is complete: not listed means closed
-    fully_listed = {urlparse(c["url"]).netloc for c in candidates} & set(SITE_JSON_READERS)
+    fully_listed = {(c["company"], host) for c in candidates if (host := urlparse(c["url"]).netloc) in FULL_LIST_HOSTS}
     to_check = []
     for job in seen_jobs:
         job["seniority"] = classify_seniority(job["title"], job.get("min_yoe")) or job.get("seniority")
@@ -2196,7 +2230,7 @@ def update_known_jobs(seen_jobs, candidates):
             if not job.get("requirements") and has_meaningful_job_details(text):
                 add_job_details(job, text)
         elif not job.get("closed_at"):
-            if urlparse(job["url"]).netloc in fully_listed:
+            if (job["company"], urlparse(job["url"]).netloc) in fully_listed:
                 job["closed_at"] = datetime.now(timezone.utc).isoformat()
             else:
                 to_check.append(job)

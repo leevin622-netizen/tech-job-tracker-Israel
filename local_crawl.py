@@ -93,6 +93,10 @@ def select_companies(companies, last_run, now):
     return [c for c in companies if c["name"] in failed]
 
 
+def browser_failed(run):
+    return any("Playwright stage error" in f["reason"] or "Playwright is unavailable" in f["reason"] for f in run.get("spa_failures_sample", []))
+
+
 def main():
     last_run = load_data("audit_report.json")["last_run"]
     companies = select_companies(jc.load_json(jc.MASTER_FILE, []), last_run, datetime.now(timezone.utc))
@@ -106,10 +110,13 @@ def main():
         jc.save_json(jc.MASTER_FILE, companies)
         jc.save_json(jc.SEEN_JOBS_FILE, [j for j in load_data("seen_jobs.json") if j["company"] in names])
         jc.main()
-        still_failed = jc.load_json(jc.AUDIT_REPORT_FILE, {})["last_run"]["companies"]["failed"]
+        last_run = jc.load_json(jc.AUDIT_REPORT_FILE, {})["last_run"]
+        still_failed = last_run["companies"]["failed"]
         print(f"[*] Crawled {len(companies) - len(still_failed)} of {len(companies)} companies.")
         print("[*] Still failing:", ", ".join(f"{c['name']} ({c['reason']})" for c in still_failed))
         publish(jc.load_json(jc.SEEN_JOBS_FILE, []), tmp)
+        if browser_failed(last_run):
+            sys.exit("[!] The browser did not start: sites that need it were not read.")  # Task Scheduler shows the failure
 
 
 if __name__ == "__main__":

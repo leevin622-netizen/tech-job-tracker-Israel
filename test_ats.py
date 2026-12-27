@@ -115,6 +115,9 @@ at = local_crawl.datetime.fromisoformat
 assert local_crawl.select_companies(both, last_run, at("2026-01-01T12:00:00+00:00")) == [both[1]]
 assert local_crawl.select_companies(both, last_run, at("2026-01-03T00:00:00+00:00")) == both
 
+assert local_crawl.browser_failed({"spa_failures_sample": [{"reason": "Playwright stage error: Error: Executable doesn't exist"}]})
+assert not local_crawl.browser_failed({"spa_failures_sample": [{"reason": "No job links found after rendering"}]})
+
 # --- sites with a JSON list: inactive and foreign jobs are dropped, an unreadable list is a failure, unlisted means closed
 haat = {"departments": [{"departmentID": 3, "numOfJobs": 1}], "3": [
     {"jobID": 1, "isActive": 1, "jobName": "Backend Engineer", "location": "", "jobDesc": "d"},
@@ -129,6 +132,25 @@ with mock.patch.object(jc, "_get_json", side_effect=jc.requests.ConnectionError(
 seen = [{"company": "Haat", "title": "Gone", "url": "https://careers.haat.delivery/open-positions?departmetID=3#job-9"}]
 jc.update_known_jobs(seen, cands)
 assert seen[0].get("closed_at")
+
+# --- jobs written in the page without links; two companies share a host, so one's list does not close the other's jobs
+page = mock.Mock(encoding="utf-8", text="".join(
+    f'<article class="job-card" data-job-id="{n}"><button class="job-title-button">{t}</button><div class="job-meta"><span>{n}</span><span>פתח תקוה</span></div><form>Android</form></article>'
+    for n, t in ((1, "מפתח/ת BI"), (2, "נציג/ת שירות"))))
+board = "https://career.adamtotal.co.il/?token=a"
+with mock.patch.object(jc.requests, "get", return_value=page):
+    ok, cands = jc.try_ats_api_scrape({"name": "Harel"}, board)
+assert ok and [(c["title"], c["url"]) for c in cands] == [("מפתח/ת BI", f"{board}#job-1")], cands
+assert jc.has_explicit_target_location(cands[0]["page_location"]) and "Android" not in cands[0]["requirements_text"], cands
+gone = [{"company": c, "title": "BI", "url": f"{board}#job-9"} for c in ("Harel", "CBC")]
+with mock.patch.object(jc, "is_job_closed", return_value=False):
+    jc.update_known_jobs(gone, cands)
+assert [bool(j.get("closed_at")) for j in gone] == [True, False], gone
+with mock.patch.object(jc.requests, "get", return_value=page) as get:
+    assert "שירות" not in jc.fetch_job_details(dict(cands[0]))["requirements_text"] and not get.called  # not the whole list
+page.text = "<p>new design</p>"
+with mock.patch.object(jc.requests, "get", return_value=page), mock.patch.object(jc.time, "sleep"):
+    assert jc.scrape_single_company({"name": "Harel", "career_url": board})[1] is False
 
 card = '<a href="/job/1"><h2>Software Engineer</h2><span>Haifa, Israel</span> Category: Engineering Posted: 1/1/2026</a>'
 assert jc.extract_candidates_from_soup(jc.BeautifulSoup(card, "html.parser"), "https://x.com", {"name": "x"})[0]["title"] == "Software Engineer"

@@ -53,6 +53,7 @@ assert jc.classify_seniority("Software Engineer Student", None) == "student"
 assert jc.classify_seniority("Senior Backend Engineer", 5) == "senior"
 assert jc.classify_seniority("Backend Engineer", 3) == "mid"
 assert jc.classify_seniority("Backend Engineer", None) is None
+assert [jc.classify_seniority(t, y) for t, y in (("Software Architect", 1), ("Software Architect", 7), ("Senior Software Architect", None), ("Lead Architect", 7))] == ["junior", "senior", "senior", "lead"]
 
 # --- skills
 skills = jc.extract_skills("Python, Java and C++; React/Node.js, Go, k8s. Going to JavaScript meetups")
@@ -155,6 +156,17 @@ assert jc.job_summary(posting)["about"].startswith("We build")
 known = [{"company": "x", "title": "Data Engineer Tel Aviv Apply Now", "url": link, "min_yoe": None}]
 jc.update_known_jobs(known, [{"company": "x", "title": "Data Engineer", "url": link, "requirements_text": posting + " " * 5}])
 assert (known[0]["title"], known[0]["min_yoe"], known[0]["skills"]) == ("Data Engineer", 5, ["SQL", "Power BI", "ETL"]), known
+saved = [{"company": "x", "title": "Software Architect", "url": link, "min_yoe": 2, "seniority": "lead"}]
+jc.update_known_jobs(saved, [{"company": "x", "title": "Software Architect", "url": link}])
+assert saved[0]["seniority"] == "mid", saved  # saved jobs follow the current rule
+# years read from other vacancies on the page are replaced once the posting itself is read; a page without years keeps them
+stale = {"title": "Data Engineer", "min_yoe": 9, "experience": "9+ שנות ניסיון", "seniority": "senior"}
+jc.add_job_details(stale, posting.replace("5+", "3+"))
+assert (stale["min_yoe"], stale["experience"], stale["seniority"]) == (3, "3+ שנות ניסיון", "mid"), stale
+jc.add_job_details(stale, "Requirements:\nSQL")
+assert (stale["min_yoe"], stale["seniority"]) == (3, "mid"), stale
+assert jc.extract_skills("ניסיון ב-#C וב-++C, PySpark, שילוב מודלי שפה, דוחות בPBI") == ["C++", "C#", "Spark", "LLM", "Power BI"]
+assert jc.extract_skills("#careers #cpp") == []
 assert jc.job_summary("We are hiring\n– שליטה ב-SQL ברמה גבוהה\n– שנתיים ניסיון")["requirements"].count("\n") == 1  # no heading
 assert len(jc.job_summary("Qualifications\n" + "SQL " * 400)["requirements"]) > 800  # one very long line is cut, not lost
 page = "<ul class='jobsmenu'><li>RT Embedded</li></ul><select><option>Android</option></select><p>" + posting.replace("\n", "</p><p>") + "x" * 500 + "</p><h2>משרות נוספות:</h2><p>Java developer</p>"

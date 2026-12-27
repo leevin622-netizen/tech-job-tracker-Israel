@@ -543,7 +543,7 @@ NON_ENGINEERING_POLICY_TITLE_REGEX = re.compile(
 )
 
 SENIORITY_TITLE_REGEX = re.compile(
-    r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|architect|manager|director|vp|chief)\b|head\s+of|ראש צוות|מנוסה",
+    r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|manager|director|vp|chief)\b|head\s+of|ראש צוות|מנוסה",
     re.IGNORECASE,
 )
 ENTRY_LEVEL_TITLE_REGEX = re.compile(
@@ -1967,20 +1967,21 @@ YEARS_REGEX = re.compile(
     re.IGNORECASE,
 )
 SKILLS = {
-    "Python": r"python", "Java": r"java", "JavaScript": r"javascript", "TypeScript": r"typescript", "C++": r"c\+\+", "C#": r"c#",
+    "Python": r"python", "Java": r"java", "JavaScript": r"javascript", "TypeScript": r"typescript", "C++": r"c\+\+|\+\+c", "C#": r"c#|#c",  # Hebrew postings often show them reversed
     ".NET": r"\.net", "Go": r"golang|go(?=\s*[,/)]|\s+(?:lang|developer|or|and)\b)", "Rust": r"rust", "Kotlin": r"kotlin", "Swift": r"swift", "Scala": r"scala",
     "PHP": r"php", "Ruby": r"ruby", "SQL": r"sql|postgres(?:ql)?|mysql", "NoSQL": r"nosql|mongo(?:db)?|cassandra|dynamodb", "React": r"react(?:\.?js)?",
     "React Native": r"react\s+native", "Angular": r"angular", "Vue": r"vue(?:\.?js)?", "Node.js": r"node(?:\.?js)?", "Spring": r"spring", "Django": r"django|flask|fastapi",
     "AWS": r"aws", "Azure": r"azure", "GCP": r"gcp|google cloud", "Docker": r"docker", "Kubernetes": r"kubernetes|k8s", "Terraform": r"terraform",
-    "Kafka": r"kafka", "Spark": r"spark|databricks", "Airflow": r"airflow", "Snowflake": r"snowflake|bigquery", "Redis": r"redis", "Elasticsearch": r"elastic(?:search)?",
-    "PyTorch": r"pytorch", "TensorFlow": r"tensorflow", "Machine Learning": r"machine learning|ml", "Deep Learning": r"deep learning", "LLM": r"llms?|genai|generative ai",
+    "Kafka": r"kafka", "Spark": r"(?:py)?spark|databricks", "Airflow": r"airflow", "Snowflake": r"snowflake|bigquery", "Redis": r"redis", "Elasticsearch": r"elastic(?:search)?",
+    "PyTorch": r"pytorch", "TensorFlow": r"tensorflow", "Machine Learning": r"machine learning|ml", "Deep Learning": r"deep learning", "LLM": r"llms?|genai|generative ai|מודלי שפה",
     "NLP": r"nlp", "Computer Vision": r"computer vision", "Linux": r"linux", "Git": r"git", "Embedded": r"embedded\b(?! (?:analytics|in|within|into|with)\b)|rtos|firmware", "FPGA": r"fpga|verilog|vhdl",
     "Selenium": r"selenium|playwright|cypress", "Android": r"android", "iOS": r"ios", "Figma": r"figma", "Excel": r"excel",
-    "Power BI": r"power\s?bi", "Tableau": r"tableau", "Qlik": r"qlik\w*", "Looker": r"looker", "SSIS": r"ssis", "SSRS": r"ssrs", "Talend": r"talend", "Informatica": r"informatica",
+    "Power BI": r"power\s?bi|pbi", "Tableau": r"tableau", "Qlik": r"qlik\w*", "Looker": r"looker", "SSIS": r"ssis", "SSRS": r"ssrs", "Talend": r"talend", "Informatica": r"informatica",
     "ETL": r"etl|elt", "DWH": r"dwh|data\s?warehous\w*|מחסן נתונים|מחסני נתונים", "dbt": r"dbt", "Oracle": r"oracle|pl/sql", "SQL Server": r"sql server|mssql|t-sql",
 }
 REPORTING_TOOLS = {"Excel", "Power BI", "Tableau", "Qlik", "Looker"}  # common in non-technical postings too
-SKILL_REGEXES = {name: re.compile(rf"(?<![\w.])(?:{pattern})(?![\w+#])", re.IGNORECASE) for name, pattern in SKILLS.items()}
+# a Hebrew letter may come right before the name: "בSQL"
+SKILL_REGEXES = {name: re.compile(rf"(?<![A-Za-z0-9_.])(?:{pattern})(?![\w+#])", re.IGNORECASE) for name, pattern in SKILLS.items()}
 
 
 HEBREW_TECH_TITLE_REGEX = re.compile(r"מפתח|מתכנת|תוכנה|אלגורית|דאטה|נתונים|אוטומציה|סייבר|אבטחת מידע|מערכות מידע|חומרה|למידת מכונה")
@@ -2069,7 +2070,7 @@ def classify_seniority(title, min_years):
         return "student"
     if has_explicit_entry_level_title(title) or re.search(r"\bgrad\b", title, re.IGNORECASE):
         return "junior"
-    if re.search(r"\b(?:lead|leader|principal|staff|architect|manager|director|head|vp|chief)\b|ראש צוות|מנהל", title, re.IGNORECASE):
+    if re.search(r"\b(?:lead|leader|principal|staff|manager|director|head|vp|chief)\b|ראש צוות|מנהל", title, re.IGNORECASE):
         return "lead"
     if re.search(r"\b(?:senior|sr)\b|בכיר", title, re.IGNORECASE):
         return "senior"
@@ -2147,14 +2148,14 @@ def is_job_closed(url):
 
 
 def add_job_details(job, text):
-    """Fill what an earlier crawl could not read; known values stay."""
+    """Fill in what the posting says; values it does not state stay as they were."""
     job.update(job_summary(text))
     job["skills"] = extract_skills(f"{job['title']}\n{text}")
-    if job.get("min_yoe") is None:
-        job["min_yoe"] = extract_min_years(text)
-        if job["min_yoe"]:
-            job["experience"] = f"{job['min_yoe']}+ שנות ניסיון"
-    job["seniority"] = job.get("seniority") or classify_seniority(job["title"], job["min_yoe"])
+    years = extract_min_years(text)
+    if years:
+        job["experience"] = f"{years}+ שנות ניסיון"
+    job["min_yoe"] = years or job.get("min_yoe")
+    job["seniority"] = classify_seniority(job["title"], job["min_yoe"]) or job.get("seniority")
 
 
 def complete_known_jobs(seen_jobs, limit=300):
@@ -2187,6 +2188,7 @@ def update_known_jobs(seen_jobs, candidates):
     fully_listed = {urlparse(c["url"]).netloc for c in candidates} & set(SITE_JSON_READERS)
     to_check = []
     for job in seen_jobs:
+        job["seniority"] = classify_seniority(job["title"], job.get("min_yoe")) or job.get("seniority")
         candidate = listed.get(compute_job_hash(job["company"], job["title"], job["url"]))
         if candidate:
             job.pop("closed_at", None)

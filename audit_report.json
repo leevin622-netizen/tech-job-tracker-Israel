@@ -1,27 +1,25 @@
 {
   "last_run": {
-    "timestamp": "2026-12-27T12:52:13.179273+00:00",
+    "timestamp": "2026-12-27T13:58:23.925123+00:00",
     "status": "completed",
     "companies": {
-      "total": 351,
-      "successful_scrapes": 316,
-      "failed_scrapes": 35,
+      "total": 344,
+      "successful_scrapes": 312,
+      "failed_scrapes": 32,
       "scrape_methods": {
-        "ats_api": 149,
-        "html": 160,
+        "ats_api": 146,
+        "html": 159,
         "playwright": 7,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 12,
-        "Network exception: ConnectionError": 3,
         "SPA": 3,
-        "LinkedIn": 4,
         "Network exception: SSLError": 2,
         "HTTP error 400": 1,
-        "Timeout": 1,
-        "429": 6,
+        "429": 10,
         "HTTP error 491": 1,
+        "Timeout": 1,
         "Job list could not be read": 1,
         "HTTP error 502": 1
       },
@@ -38,11 +36,6 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Ben-Gurion University of the Negev",
-          "url": "http://bgu.wanted.co.il/",
-          "reason": "Network exception: ConnectionError"
-        },
-        {
           "name": "Bluevoyant",
           "url": "https://www.bluevoyant.com/company/careers",
           "reason": "SPA opened in a browser, but no job links found"
@@ -51,16 +44,6 @@
           "name": "Cambium",
           "url": "https://cambium.co.il/careers",
           "reason": "Blocked by server (HTTP 403)"
-        },
-        {
-          "name": "Datwise",
-          "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
-        },
-        {
-          "name": "Depoint",
-          "url": "https://www.linkedin.com/company/depoint/jobs/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
         },
         {
           "name": "DRS Rada",
@@ -93,19 +76,9 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "MEMO Global",
-          "url": "https://www.memoglobal.com/jobs/",
-          "reason": "Network exception: ConnectionError"
-        },
-        {
           "name": "Meta",
           "url": "https://www.metacareers.com/",
           "reason": "HTTP error 400"
-        },
-        {
-          "name": "jobmaster",
-          "url": "https://www.jobmaster.co.il/",
-          "reason": "Network exception: ConnectTimeout"
         },
         {
           "name": "nsKnox",
@@ -113,18 +86,23 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Pantera",
-          "url": "https://pantera.co.il/careers/",
-          "reason": "Network exception: ConnectionError"
+          "name": "Broadcom Israel",
+          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
-          "name": "Partner company",
-          "url": "https://www.linkedin.com/company/partner-israel/jobs/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
+          "name": "Cadence Israel",
+          "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "FLEX",
           "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "Dentsu",
+          "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/",
           "reason": "Blocked by server (HTTP 429)"
         },
         {
@@ -133,9 +111,24 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "Marvell Israel",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+          "name": "intel",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
           "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "Rafael",
+          "url": "https://career.rafael.co.il/",
+          "reason": "HTTP error 491"
+        },
+        {
+          "name": "Recruitx",
+          "url": "https://www.recruitx.co.il/jobs",
+          "reason": "Network exception: ConnectTimeout"
+        },
+        {
+          "name": "Qualcomm Israel",
+          "url": "https://careers.qualcomm.com/careers",
+          "reason": "Job list could not be read"
         },
         {
           "name": "Mastercard",
@@ -148,14 +141,14 @@
           "reason": "Blocked by server (HTTP 429)"
         },
         {
-          "name": "Rafael",
-          "url": "https://career.rafael.co.il/",
-          "reason": "HTTP error 491"
-        },
-        {
           "name": "SB0",
           "url": "https://sb0.tech/",
           "reason": "SPA opened in a browser, but no job links found"
+        },
+        {
+          "name": "PayPal Israel",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Sheba hospital",
@@ -163,24 +156,14 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
+          "name": "philips",
+          "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+          "reason": "Blocked by server (HTTP 429)"
+        },
+        {
           "name": "Taldor Consultants",
           "url": "https://www.taldor.co.il/careers",
           "reason": "Network exception: SSLError"
-        },
-        {
-          "name": "tech19",
-          "url": "https://www.linkedin.com/company/tech-19/",
-          "reason": "LinkedIn profile/company page (direct outreach recommended)"
-        },
-        {
-          "name": "Qualcomm Israel",
-          "url": "https://careers.qualcomm.com/careers",
-          "reason": "Job list could not be read"
-        },
-        {
-          "name": "upwind",
-          "url": "https://www.upwind.io/careers",
-          "reason": "Blocked by server (HTTP 429)"
         },
         {
           "name": "Walnut",
@@ -188,28 +171,28 @@
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "yael group",
-          "url": "https://yaelgroup.com/jobs/",
-          "reason": "HTTP error 502"
-        },
-        {
           "name": "Zap group",
           "url": "https://zapgroup.co.il/careers/",
           "reason": "Blocked by server (HTTP 403)"
         },
         {
-          "name": "PayPal Israel",
-          "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+          "name": "upwind",
+          "url": "https://www.upwind.io/careers",
           "reason": "Blocked by server (HTTP 429)"
+        },
+        {
+          "name": "yael group",
+          "url": "https://yaelgroup.com/jobs/",
+          "reason": "HTTP error 502"
         }
       ]
     },
     "filtering": {
-      "candidate_links_found": 1617,
-      "unseen_candidates": 479,
+      "candidate_links_found": 1634,
+      "unseen_candidates": 462,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 4,
-      "rejected_location_gate": 170,
+      "rejected_excessive_min_yoe": 11,
+      "rejected_location_gate": 166,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -268,6 +251,12 @@
         "title": "Software Engineering Architect",
         "matched_phrase": "12+ years of",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
+      },
+      {
+        "company": "Marvell Israel",
+        "title": "Optomechanics-Thermal Senior Staff Engineer",
+        "matched_phrase": "15+ years of",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
       }
     ],
     "spa_failures_sample": [
@@ -293,172 +282,28 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Gtech",
-          "title": "מנתחי מערכות",
-          "url": "https://gtech.co.il/category/%d7%9e%d7%a0%d7%aa%d7%97%d7%99-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa/",
-          "location": "תל אביב",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "מנתחי מערכות – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמשרות בתחום מנתחי מערכות\nמנתח.ת מערכות ליבה במערכות מידע\nהתפקיד כולל עבודה מול לקוחות פנים ארגוניים, הגדרת צרכים ותרגומם לפתרונות טכניים, כתיבת אפיונים מפורטים: פונקציונליים וטכניים. עבודה מול ממשקים מרובים מהצד העסקי ומערכות מידע:\nלפרטי המשרה והגשת מועמדות »\nמנתח.ת מערכות BI\nדרושים מתנתחי מערכות עם ניסיון בצד העסקי ובצד הטכני בעולמות ה – BI/DWH דרישות התפקיד:תואר ראשון במדעי המחשב /בהנדסת מחשבים /בהנדסת תעשיה וניהול בהתמחות מערכות\nלפרטי המשרה והגשת מועמדות »\nמנתח.ת מערכות ליבה\nבמסגר"
-        },
-        {
-          "company": "Gtech",
-          "title": "מנתח.ת מערכות ליבה",
-          "url": "https://gtech.co.il/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%9b%d7%a8-%d7%95%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa/",
-          "location": "תל אביב",
-          "experience": "2+ שנות ניסיון",
-          "text_snippet": "מנתח.ת מערכות ליבה – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמנתח.ת מערכות ליבה\n28/11/2021\nמנתחי מערכות\nבמסגרת התפקיד אפיון מערכות ברמת אפיון על ואפיון טכני, איסוף דרישות משתמשים תוך הבנה של תהליכים מקצועיים ויצירת אינטגרציה מהמידע.\nכתיבת מסמכי אפיון לצוותי הפיתוח, ליווי וניהול משימות בפיתוח.\nעבודה בסביבה מאתגרת על מערכות מרובות ממשקים ואינטגרציה.\nהזדמנות חד פעמית להצטרף לצוות מוביל ומתקדם!\nדרישות:\n· השכלה רלוונטית- חובה\n· 2-3 שנות ניסיון בניתוח מערכות מורכבות – כתיבת מסמכי אפיון (פונקציונלי וטכני)\n· שנה ניסיון בעבודה מול בסיסי נתונים שכ"
-        },
-        {
-          "company": "matrix",
-          "title": "דרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה לארגון פיננסי",
-          "url": "https://www.matrix.co.il/jobs/משרה/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%95%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%91%d7%9b/",
-          "location": "Israel",
-          "experience": "4+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה לארגון פיננסי | מטריקס משרות\nדלג לתוכן העמוד\nדרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה לארגון פיננסי\nהוספת משרה למשרות שלי\n75892\nדרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה לארגון פיננסי\nאיזור:\nגוש דן, השפלה, השרון\nדרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה לארגון פיננסי\nהתפקיד כולל  ליווי וניהול שלבי גיבוש הדרישות וייעול תהליך הפרויקט, תיאום מול ממשקים רבים והנעת השותפים בפרויקט, ניהול אפקטיבי של הממשקים עם הלקוחות הפנימיים\nניהול מטריציוני של גורמים רבים בארגון וניהול ממשק עם מגוון גורמים חיצוניים, עבודה צמודה עם לקוחות עסקיים, צוותי פיתוח, Q"
-        },
-        {
           "company": "Logica-it",
-          "title": "מנהל פרויקטים ומנתח מערכות",
-          "url": "https://logica-it.com/jobs/22391/",
-          "location": "מודיעין, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "דרוש/ה Technical Project Manager & System Analyst\nהזדמנות להוביל פרויקטים טכנולוגיים מורכבים בעולמות הפינטק והפיננסים, תוך שילוב ניהול פרויקטים, ניתוח ואפיון מערכות והובלת תהליכי מודרניזציה.\nמשרה מלאה במתכונת היברידית, במודיעין.\nמה בתפקיד?\nניהול פרויקטים טכנולוגיים מקצה לקצה, משלב הייזום ועד העלייה לאוויר.\nבניית תכניות עבודה, ניהול תכולות, לוחות זמנים, סיכונים ותלויות.\nעבודה מול צוותי פיתוח, ארכיטקטורה, QA, Data, גורמים עסקיים וספקים.\nניתוח תהליכי As-Is ו-To-Be וגיבוש דרישות עסקיות וטכנולוגיות.\nכתיבת מסמכי אפיון פונקציונליים וטכניים ואפיון ממשקי REST API ו-JSON.\nליווי תהליכי בדיקות, הטמעה, הסב"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנהל/ת פרויקטים ומנתח/ת מערכות",
-          "url": "https://logica-it.com/jobs/22386/",
-          "location": "חיפה, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "לחברה מובילה דרוש/ה מנהל/ת פרויקטים ומנתח/ת תהליכים ומערכות עסקיות לאגף מחשוב ודיגיטל. התפקיד משלב ניהול פרויקטים מקצה לקצה עם ניתוח תהליכים, אפיון פתרונות ועבודה מול גורמים עסקיים וטכנולוגיים.\nמה בתפקיד?\nניהול פרויקטים משלב הגדרת הצרכים ועד ליישום, בדיקות והטמעה\nניתוח תהליכי AS-IS, זיהוי פערים וגיבוש תהליכי יעד\nאיסוף דרישות, כתיבת אפיונים פונקציונליים והגדרת ממשקים וקריטריוני קבלה\nבחינת חלופות טכנולוגיות והתאמת פתרונות למערכות הארגון\nעבודה מול לקוחות פנימיים, צוותי פיתוח, מיישמים וספקים חיצוניים\nעבודה בסביבת מערכות ארגוניות, לרבות SAP או Salesforce\nדרישות חובה\nתואר ראשון בהנדסת תעשייה וניהול,"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות ומנהל/ת פרויקטים",
-          "url": "https://logica-it.com/jobs/22363/",
-          "location": "רמת גן, Israel",
-          "experience": "4+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות ומנהל/ת פרויקטים בכיר/ה\nהזדמנות לתפקיד בכיר המשלב ניתוח מערכות וניהול פרויקטים רוחביים ומורכבים. התפקיד כולל הובלת תהליכים ומוצרים דיגיטליים משלב גיבוש הדרישות ועד להשקה, בשיתוף היחידות העסקיות והצוותים המקצועיים.\nמה בתפקיד?\nניהול והובלת פרויקטים מקצה לקצה, כולל תכולה, לוחות זמנים ומשימות\nגיבוש דרישות עסקיות, חקר מצב קיים ומיפוי פערים\nכתיבת אפיונים טכניים ותרגום דרישות ל-User Stories\nעבודה שוטפת עם צוותי פיתוח, QA, UX ולקוחות עסקיים\nניהול ותעדוף Backlog ובדיקת אינטגרציות וממשקים\nתיאום והנעת ממשקים פנימיים וחיצוניים בסביבה מטריציונית\nדרישות חובה\nלפחות 4 שנות ניסיון בניתוח מ"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות מחשב מרכזי",
-          "url": "https://logica-it.com/jobs/21637/",
+          "title": "מנתח/ת מערכות תשתית",
+          "url": "https://logica-it.com/jobs/22403/",
           "location": "ירושלים, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתחי מערכות מחשב מרכזי M.F\nהזדמנות להצטרף לתפקיד מנתח/ת מערכות מחשב מרכזי בסביבת M.F, באגף מערכות בסניפים ומשכנתאות. התפקיד כולל ניתוח, תכנון ותכנות בשפת NATURAL.\nמה בתפקיד?\nניתוח, תכנון ותכנות בשפת NATURAL בסביבת מחשב מרכזי M.F\nעבודה עם מערכות מחשב מרכזי ותמיכה בתהליכים טכנולוגיים בארגון פיננסי\nדרישות חובה\nלפחות 5 שנות ניסיון בניתוח, תכנון ותכנות בשפת NATURAL בסביבת מחשב מרכזי M.F\nיכולת עבודה במשרה מלאה\nנכונות לשעות נוספות בהתאם לצורך\nיתרון משמעותי\nניסיון בעבודה עם בסיס הנתונים DB2\nניסיון בעבודה עם TSO או MVS\nידע וניסיון בכתיבת תוכניות ריצה ב-JCL\nניסיון בעבודה במערכות בנקאיות\nתואר ראש"
-        },
-        {
-          "company": "Logica-it",
-          "title": "ראש/ת צוות מנתחי/ות מערכות",
-          "url": "https://logica-it.com/jobs/22148292/",
-          "location": "בני ברק, Israel",
           "experience": "6+ שנות ניסיון",
-          "text_snippet": "דרוש/ה ראש צוות מנתחי מערכות\nהזדמנות להוביל צוות מנתחי מערכות ולנהל פרויקטי מחשוב וטכנולוגיה מורכבים, משלב האפיון ועד לקידום יישומם, בסביבת מערכות מידע.\nמה בתפקיד?\nהובלת צוות מנתחי מערכות וניהול מקצועי של פעילות הצוות\nניהול פרויקטי מחשוב וטכנולוגיה מורכבים\nניתוח ואפיון מערכות מידע\nניהול מספר פרויקטים במקביל\nעבודה מול גורמי פיתוח וספקים חיצוניים\nהובלה מקצועית והדרכת עמיתים\nדרישות חובה\nלפחות 6 שנות ניסיון בניהול פרויקטי מחשוב וטכנולוגיה מורכבים\nניסיון בתפקיד ניהולי או מוביל בתחום ניהול פרויקטים טכנולוגיים\nתואר ראשון במדעי המחשב, בהנדסת תוכנה, בהנדסת תעשייה וניהול בהתמחות מערכות מידע או בניהול מע"
+          "text_snippet": "דרוש/ה מנתח מערכות\nהתפקיד כולל אפיון ותכנון מערכות ושירותים בסביבות On-Prem ובענן AWS, משלב הניתוח ועד העלייה לייצור, במתכונת עבודה היברידית.\nמה בתפקיד?\nניתוח מערכות ושירותי תשתית ותכנון מעבר לסביבת AWS\nזיהוי ואפיון רכיבי תשתית, ממשקים וזרימות נתונים\nתכנון פתרונות אינטגרציה בין מערכות\nכתיבת מסמכי אפיון פונקציונליים וטכניים, HLD ו-LLD\nליווי צוותי פיתוח, בדיקות ו-DevOps עד העלייה לייצור\nעבודה מול צוותי פיתוח, DBA, אבטחת מידע וארכיטקטורה\nדרישות חובה\nלפחות 6 שנות ניסיון בניתוח מערכות בפרויקטים טכנולוגיים מורכבים\nלפחות 5 שנות ניסיון בניתוח מערכות תשתית בארגונים גדולים\nניסיון בעבודה עם AWS\nניסיון בב"
         },
         {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות טכני/ת",
-          "url": "https://logica-it.com/jobs/22148284/",
-          "location": "תל אביב - יפו, Israel",
+          "company": "Riskified",
+          "title": "Software Engineer ",
+          "url": "https://www.riskified.com/careers/job-description/?gh_jid=8785367002",
+          "location": "Tel Aviv",
+          "experience": "3+ שנות ניסיון",
+          "text_snippet": "About Us\nRiskified empowers businesses to unleash ecommerce growth by taking risk off the table. Many of the world’s biggest brands and publicly traded companies selling online rely on Riskified for guaranteed protection against chargebacks, to fight fraud and policy abuse at scale, and to improve customer retention. Developed and managed by the largest team of ecommerce risk analysts, data scientists and researchers, Riskified’s AI-powered fraud and risk intelligence platform analyzes the individual behind each interaction to provide real-time decisions and robust identity-based insights.\nRis"
+        },
+        {
+          "company": "Palo Alto Networks",
+          "title": "Senior/Principal Cloud Posture Security Researcher - Identity, Data & AI (Cortex Cloud)",
+          "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Cloud-Posture-Security-Researcher---Identity--Data---AI--Cortex-Cloud-_JR-025979-1",
+          "location": "Office - Israel - Tel Aviv, Israel",
           "experience": "4+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות טכני/ת\nמנתח/ת מערכות טכני/ת ולהוביל ניתוח מערכות מקצה לקצה עבור מערכת רשומה רפואית אלקטרונית (EMR) מורכבת ורחבת היקף.\nמה בתפקיד?\nהובלת ניתוח מערכות בפרויקטים מורכבים ורחבי היקף\nניתוח, תכנון ותיעוד אפיונים טכניים ופונקציונליים\nאפיון ממשקים ואינטגרציות, כולל פתרונות API ו-ESB\nניתוח מבני נתונים, אינטראקציות עם מסדי נתונים וזרימות מידע\nעבודה עם צוותי פיתוח, ארכיטקטורה, תשתיות ובעלי עניין עסקיים\nליווי תהליכי הניתוח משלב איסוף הדרישות ועד ההטמעה\nדרישות חובה\nלפחות 4 שנות ניסיון בניתוח מערכות מידע בסביבות ארגוניות מורכבות\nניסיון בכתיבת מסמכי אפיון טכניים ופונקציונליים\nניסיון בניתו"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות",
-          "url": "https://logica-it.com/jobs/21684/",
-          "location": "ראשון לציון, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "מנתח/ת מערכות פונקציונלי/ת וטכני/ת\nמנתח/ת מערכות פונקציונלי/ת וטכני/ת למשרה מלאה בראשון לציון. התפקיד כולל ניתוח מערכות, הבנת תהליכים עסקיים ועבודה עם ממשקים וטכנולוגיות אינטגרציה.\nמה בתפקיד?\nניתוח מערכות בהיבטים פונקציונליים וטכניים\nהבנת תהליכים עסקיים ותרגומם לדרישות מערכת\nעבודה עם ממשקי REST או SOAP ופורמטים XML או JSON\nשיתוף פעולה בתהליכי אינטגרציה\nדרישות חובה\nלפחות 5 שנות ניסיון בניתוח מערכות\nניסיון בעבודה עם XML או JSON\nניסיון בעבודה עם REST או SOAP\nיכולת להבין תהליכים עסקיים\nיתרון משמעותי\nניסיון בהובלת תהליכי אינטגרציה\nניסיון בתחום הבנקאות או הפיננסים, כגון הלוואות, משכנתאות, הנהלת חשבו"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות",
-          "url": "https://logica-it.com/jobs/21641/",
-          "location": "מודיעין, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות להשתלבות בתפקיד מקצועי העוסק בניתוח ואפיון מערכות, בסביבה טכנולוגית הכוללת ארכיטקטורת Microservices.\nדרישות חובה\nלפחות 3 שנות ניסיון בניתוח מערכות\nהבנה בארכיטקטורת Microservices\nיתרון משמעותי\nניסיון בפרויקטי הסבה או מודרניזציה, כולל הסבת נתונים\nניסיון בעבודה עם מערכות פיננסיות ובארגונים פיננסיים\nהיכרות עם מערכות Mainframe, הלוגיקה ומבני הנתונים שלהן\nניסיון באפיון מערכות Web\nניסיון בעולמות Data, כגון DWH, ETL, Data Lake, BI או מידול נתונים\nמלל חופשי\nמשרה מלאה במודיעין\nהיברידיות: פעמיים בשבוע מהבית"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות פיננסיות",
-          "url": "https://logica-it.com/jobs/21489/",
-          "location": "Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות פיננסיות\nהזדמנות להשתלב בתפקיד מנתח/ת מערכות פיננסיות, הכולל ניתוח דרישות עסקיות, הובלת משימות מקצה לקצה וקידום תהליכים משלב האפיון ועד העלייה לאוויר.\nמה בתפקיד?\nניתוח דרישות ותהליכים עסקיים וכתיבת מסמכי אפיון פונקציונליים.\nעבודה מול גורמים עסקיים, צוותי פיתוח וצוותי בדיקות.\nליווי הפיתוח, הבדיקות העסקיות וההעברה לייצור.\nניתוח תהליכים, מודלים עסקיים וממשקים בין מערכות.\nכתיבת שאילתות SQL והובלת משימות ופרויקטים.\nדרישות חובה\nניסיון של 5 שנים לפחות בניתוח מערכות פיננסיות.\nניסיון בניתוח תהליכים עסקיים ובכתיבת מסמכי אפיון.\nשליטה ב-SQL.\nראייה מערכתית ויכולת ירידה לפרטים.\nיכולת לה"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות",
-          "url": "https://logica-it.com/jobs/21449/",
-          "location": "תל אביב - יפו, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות למערך מערכות ליבה\nהתפקיד עוסק בניתוח מערכות בתחום מערכות הליבה ובסביבת AS/400.\nמה בתפקיד?\nניתוח מערכות בתחום הזכאות ומערכות הליבה\nעבודה בסביבת AS/400\nדרישות חובה\nניסיון מקצועי בניתוח מערכות\nמלל חופשי\nמיקום המשרה: תל אביב-יפו\nהיברידיות של פעמיים בשבוע מהבית לאחר חפיפה של 3 חודשים"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות תשתיות דיגיטל",
-          "url": "https://logica-it.com/jobs/21404/",
-          "location": "ראשון לציון, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "מיקום: ראשון לציון\nמודל היברידי: יום 1 בשבוע מהבית\nהזדמנות להצטרף לצוות תשתיות הדיגיטל כמנתח/ת מערכות מנוסה, בתפקיד טכנולוגי ומאתגר הכולל אפיון פתרונות מורכבים מקצה לקצה והפיכת דרישות עסקיות לארכיטקטורה פונקציונלית וטכנית.\nמה בתפקיד?\nאפיון פתרונות בסביבות Distributed Systems ו-Microservices.\nכתיבת מסמכי אפיון פונקציונליים וטכניים, כולל ממשקי Web ו-Mobile.\nעבודה משותפת עם צוותי פיתוח, אבטחת מידע, ארכיטקטים ומנהלי מוצר.\nתכנון מודלים של נתונים בסביבות SQL ו-NoSQL.\nליווי מחזור חיי הפיתוח משלב הייזום ועד העלייה לאוויר.\nדרישות חובה\nלפחות 3 שנות ניסיון בניתוח מערכות.\nניסיון באפיון מערכות מבוססות Micr"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות AS/400",
-          "url": "https://logica-it.com/jobs/21402/",
-          "location": "תל אביב - יפו, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח/ת מערכות AS/400\nהזדמנות להצטרף לצוות פיתוח כמנתח/ת מערכות AS/400, ולעסוק באפיון, פיתוח, הטמעה ותחזוקה של מערכות ליבה ארגוניות.\nמיקום: תל אביב, עבודה במתכונת היברידית\nמה בתפקיד?\nאפיון ותחזוקת מערכות ליבה בתחומי חיוב וגבייה, ניהול לקוחות וביטוחים\nהגדרת תהליכים חדשים, ממשקים עסקיים וטכנולוגיים\nריכוז דרישות משתמשים ועבודה מול מנהלים ומשתמשי מפתח\nכתיבת מסמכי אפיון ותיקי תכנות\nעבודה אינטגרטיבית עם צוותי פיתוח, מערכות משיקות ולקוחות המערכת\nהגדרת פתרונות מערכתיים ואפיון שינויים במערכות המידע\nדרישות חובה\nתואר אקדמי במדעי המחשב, הנדסת מחשבים או הנדסת תעשייה וניהול בהתמחות מערכות מידע\nלפחות 3"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח/ת מערכות דיגיטל",
-          "url": "https://logica-it.com/jobs/20951/",
-          "location": "לוד, Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "מיקום: איירפורט סיטי\nמודל היברידי: יום 1 בשבוע מהבית\nמנתח.ת מערכות מנוסה בעולמות הדיגיטל, בתפקיד הכולל ניתוח צרכים, גיבוש פתרונות טכנולוגיים ואפיון מערכות ותהליכים בדגש על Back End ו־API.\nמה בתפקיד?\nניתוח צרכים וגיבוש פתרונות טכנולוגיים למערכות ותהליכים דיגיטליים\nכתיבת מסמכי אפיון פונקציונליים וטכניים ברמת High Level ו־Detail Design\nליווי צוותי פיתוח ובדיקות לאורך מחזור חיי המערכת ועד העלייה לייצור\nהובלת דרישות, שינויים, גרסאות ושיפורים במערכת\nעבודה שוטפת מול ממשקים עסקיים וטכנולוגיים ותחקור תקלות\nדרישות חובה\nלפחות 5 שנות ניסיון בניתוח מערכות, בדגש על מערכות דיגיטל ו־Back End\nניסיון בכתיבת מסמ"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מנתח מערכות ותהליכים",
-          "url": "https://logica-it.com/jobs/20153/",
-          "location": "ראשון לציון, Israel",
-          "experience": "2+ שנות ניסיון",
-          "text_snippet": "דרוש/ה מנתח מערכות ותהליכים בתחום האשראי\nהזדמנות להצטרף לתפקיד מנתח/ת מערכות ותהליכים בתחום האשראי, הכולל ניתוח צרכים עסקיים ורגולטוריים, אפיון פתרונות והובלת תהליכים מול ממשקים עסקיים וטכנולוגיים.\nמיקום: ראשון לציון, עבודה במתכונת היברידית.\nמה בתפקיד?\nניתוח ואפיון תהליכים עסקיים מקצה לקצה.\nהגדרת דרישות ותרגום צרכים עסקיים ורגולטוריים למסמכי אפיון פונקציונליים.\nהובלת נושאים מקצועיים, גיבוש תהליכי עבודה ובחינת חלופות.\nעבודה שוטפת מול גורמים עסקיים, טכנולוגיים ורגולטוריים ותיאום בין ממשקים.\nליווי צוותי פיתוח ובדיקות לאורך מחזור חיי הפרויקט.\nכתיבת נהלי עבודה והנעת משימות בתחומי האחריות.\nדרישות חו"
-        },
-        {
-          "company": "Ness",
-          "title": "מנתח/ת מערכות ליבה",
-          "url": "https://www.ness-tech.co.il/careers/job/43653",
-          "location": "אזור המרכז, Israel",
-          "experience": "3+ שנות ניסיון",
-          "text_snippet": "לנס (NESS) דרוש/ה מנתח/ת מערכות.\nהתפקיד כולל ניתוח מערכות בפלטפורמות מגוונות ומרובות ממשקים.\nבנוסף, כתיבת מסמכי אפיון טכניים ופונקציונליים HLD.\nמשרה מלאה, בתל אביב.\nדרישות:\nהשכלה רלוונטית - חובה.\nניסיון של 3 שנים ומעלה בניתוח מערכות - חובה.\nניסיון בעבודה על פלטפורמות מבוססות שירותים עסקיים (WS, REST, SOAP) - חובה.\nניסיון בעבודה עם SQL ברמה גבוהה - חובה.\nניסיון בפיתוח תוכנה - חובה.\nניסיון בעבודה עם כלי AI - יתרון."
-        },
-        {
-          "company": "Ness",
-          "title": "מנתח/ת מערכות ומפתח/ת תוכנה",
-          "url": "https://www.ness-tech.co.il/careers/job/43876",
-          "location": "ירושלים והסביבה, Israel",
-          "experience": "2+ שנות ניסיון",
-          "text_snippet": "חברת Ness מגייסת מנתח/ת מערכות ומפתח/ת תוכנה\nהתפקיד משלב בין ניתוח ואפיון מערכות לבין פיתוח תוכנה וכולל הבנת הצרכים העסקיים, ניתוח ואפיון מערכות ותהליכים עסקיים, כתיבה ותחזוקה של מסמכי אפיון פונקציונליים וטכניים ועבודה שוטפת עם צוותי הפיתוח.\nמשרה מלאה במתכונת היברידית בירושלים.\nדרישות:\nניסיון של שנתיים לפחות בפיתוח תוכנה וניתוח מערכות- חובה\nניסיון בפיתוח בסביבת NET.- חובה\nניסיון בפיתוח באמצעות Angular או React - חובה\nניסיון בכתיבת מסמכי אפיון – חובה"
-        },
-        {
-          "company": "Ness",
-          "title": "מנתח/ת מערכות דיגיטל",
-          "url": "https://www.ness-tech.co.il/careers/job/43770",
-          "location": "אזור השפלה, Israel",
-          "experience": "לא צוינו שנות ניסיון",
-          "text_snippet": "לנס (NESS) דרוש/ה מנתח/ת מערכות דיגיטל.\nהתפקיד כולל עבודה בסביבה טכנולוגית מתקדמת, הובלת תהליכי אפיון מורכבים מקצה לקצה (End-to-End) והפיכת דרישות עסקיות לארכיטקטורה פונקציונלית וטכנית מדויקת.\nזוהי הזדמנות להשפיע על המערכות הקריטיות ביותר בארגון, תוך שימוש בטכנולוגיות ענן, Microservices ופתרונות AI.\nמשרה מלאה, בראשון לציון.\nדרישות התפקיד:\nניסיון מעשי קודם בפיתוח תוכנה (Hands-on) – חובה.\nניסיון מוכח באפיון מערכות מבוססות Microservices, כולל הבנה בתכנון API (REST/gRPC) ואינטגרציות מורכבות – חובה.\nניסיון בתכנון ואפיון מול מסדי נתונים רלציוניים (SQL) ולא-רלציוניים (NoSQL) – חובה.\nניסיון באפיון מער"
-        },
-        {
-          "company": "Shavit Software",
-          "title": "מנתח/ת מערכות מחשב מרכזי M.F",
-          "url": "https://shavit-soft.co.il/jobs/%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%91-%d7%9e%d7%a8%d7%9b%d7%96%d7%99-m-f/",
-          "location": "Israel",
-          "experience": "5+ שנות ניסיון",
-          "text_snippet": "מנתח/ת מערכות מחשב מרכזי M.F - שביט סופטוור\nדלג לתוכן\n03-6485828\n[email protected]\nהירקון 5, בני ברק, קומה 33\nמנתח/ת מערכות מחשב מרכזי M.F\nמרכז\nמלאה\nתיאור משרה\nדרישות\nמנתח/ת מערכות בעל/ת 5 שנות ניסיון (מינימום) בעבודה בתכנון וניתוח, בתכנות שפת NATURAL בסביבת מחשב מרכזי (M.F)\nניסיון בעבודה עם בסיס נתונים DB2 - יתרון\nניסיון בעבודה עם TSO/MVS - יתרון\nידע וניסיון בכתיבת תוכניות ריצה JCL - יתרון\nניסיון בעבודה במערכות בנקאיות - יתרון\nבוגר/ת תואר ראשון בתחומים רלוונטיים - יתרון\nהשאירו את הפרטים\nונחזור אליכם בהקדם\nשם מלא\nמייל\nמדינה\nקורות חיים\nקראתי ואני מסכים/ה ל\nמדיניות הפרטיות\nולשמירת קורות החיים של"
+          "text_snippet": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work a"
         }
       ],
       "rejected_sample": [
@@ -511,20 +356,20 @@
           "reason": "Explicit non-Israel location: US - Remote"
         },
         {
-          "company": "Amazon",
-          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
-          "location": "Tel Aviv, Israel",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-        },
-        {
           "company": "Axonius",
           "title": "Product Security Architect- 9-month temp position",
           "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
           "location": "United Kindom",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: United Kindom"
+        },
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+          "location": "Tel Aviv, Israel",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
         },
         {
           "company": "Buildots",
@@ -543,7 +388,7 @@
           "reason": "Explicit non-Israel location: Portland"
         }
       ],
-      "final_approved_count": 21
+      "final_approved_count": 3
     },
     "demoted_false_positives": [],
     "conclusions": "",
@@ -551,1208 +396,6 @@
     "audit_status": "skipped_no_ai_key"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-26T21:15:40.846041+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 352,
-        "successful_scrapes": 312,
-        "failed_scrapes": 40,
-        "scrape_methods": {
-          "ats_api": 141,
-          "html": 163,
-          "playwright": 8,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 12,
-          "Network exception: ConnectionError": 4,
-          "SPA": 4,
-          "LinkedIn": 5,
-          "Network exception: SSLError": 2,
-          "Timeout": 3,
-          "HTTP error 400": 1,
-          "429": 7,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [],
-        "failed": [
-          {
-            "name": "Akamai Technologies",
-            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "AllCloud",
-            "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Ben-Gurion University of the Negev",
-            "url": "http://bgu.wanted.co.il/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Bluevoyant",
-            "url": "https://www.bluevoyant.com/company/careers",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Cambium",
-            "url": "https://cambium.co.il/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Datwise",
-            "url": "https://www.linkedin.com/company/d-b-datwise-ltd/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Dentsu",
-            "url": "https://www.linkedin.com/company/dentsuil/about/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Depoint",
-            "url": "https://www.linkedin.com/company/depoint/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "DRS Rada",
-            "url": "https://www.drsrada.com/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "eBay Israel",
-            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Engineering Software Lab (ESL)",
-            "url": "https://esl.co.il/careers/",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "Amarel",
-            "url": "https://www.amarel.net/careers1/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "Harel",
-            "url": "https://www.harel-group.co.il/careers",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "IAI",
-            "url": "https://jobs.iai.co.il/jobs/",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Horizon Technologies (EMET group)",
-            "url": "https://horizontech.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94/",
-            "reason": "Network exception: ReadTimeout"
-          },
-          {
-            "name": "Malam Team",
-            "url": "https://www.malamteam.com/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "maccabi health",
-            "url": "https://maccabi4u.co.il/careers/search-job-positions/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "MEMO Global",
-            "url": "https://www.memoglobal.com/jobs/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Meta",
-            "url": "https://www.metacareers.com/",
-            "reason": "HTTP error 400"
-          },
-          {
-            "name": "nsKnox",
-            "url": "https://nsknox.net/career/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Pantera",
-            "url": "https://pantera.co.il/careers/",
-            "reason": "Network exception: ConnectionError"
-          },
-          {
-            "name": "Partner company",
-            "url": "https://www.linkedin.com/company/partner-israel/jobs/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Cadence Israel",
-            "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Peax software (EMET group)",
-            "url": "https://peax.co.il/career/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "FLEX",
-            "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Rafael",
-            "url": "https://career.rafael.co.il/",
-            "reason": "HTTP error 491"
-          },
-          {
-            "name": "Marvell Israel",
-            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Mastercard",
-            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Medtronic",
-            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "SB0",
-            "url": "https://sb0.tech/",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "Sheba hospital",
-            "url": "https://www.sheba.co.il/89400",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "SodaStream",
-            "url": "https://www.pepsicojobs.com/main/jobs?keywords=sodastream",
-            "reason": "Network exception: ConnectTimeout"
-          },
-          {
-            "name": "tech19",
-            "url": "https://www.linkedin.com/company/tech-19/",
-            "reason": "LinkedIn profile/company page (direct outreach recommended)"
-          },
-          {
-            "name": "Taldor Consultants",
-            "url": "https://www.taldor.co.il/careers",
-            "reason": "Network exception: SSLError"
-          },
-          {
-            "name": "intel",
-            "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
-            "reason": "SPA opened in a browser, but no job links found"
-          },
-          {
-            "name": "philips",
-            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-            "reason": "Blocked by server (HTTP 429)"
-          },
-          {
-            "name": "Walnut",
-            "url": "https://www.walnut.io/jobs/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "Zap group",
-            "url": "https://zapgroup.co.il/careers/",
-            "reason": "Blocked by server (HTTP 403)"
-          },
-          {
-            "name": "yael group",
-            "url": "https://yaelgroup.com/jobs/",
-            "reason": "HTTP error 502"
-          },
-          {
-            "name": "upwind",
-            "url": "https://www.upwind.io/careers",
-            "reason": "Blocked by server (HTTP 429)"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 1581,
-        "unseen_candidates": 561,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 5,
-        "rejected_location_gate": 180,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "apollo",
-          "title": "Senior Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
-        },
-        {
-          "company": "apollo",
-          "title": "Senior Data Scientist, Growth",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a"
-        },
-        {
-          "company": "apollo",
-          "title": "Partner Manager, AI Ecosystems",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
-        },
-        {
-          "company": "apollo",
-          "title": "Staff Application Security Engineer",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
-        },
-        {
-          "company": "apollo",
-          "title": "Principal Product Builder, Data",
-          "page_location": "US - Remote",
-          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Amazon",
-          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-          "matched_phrase": "15+ years of hands-on",
-          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
-        },
-        {
-          "company": "Qualcomm Israel",
-          "title": "Architecture Engineer, Senior Staff - Hod HaSharon",
-          "matched_phrase": "12+ years of",
-          "url": "https://careers.qualcomm.com/careers/job/446719863448"
-        },
-        {
-          "company": "Synopsys Israel",
-          "title": "SerDes IP's Applications Engineering, Architect Engineer",
-          "matched_phrase": "15+yrs of Industry",
-          "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
-        },
-        {
-          "company": "Synopsys Israel",
-          "title": "Applications Engineering, Principal Engineer",
-          "matched_phrase": "at least 15 years of experience",
-          "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
-        },
-        {
-          "company": "Salesforce",
-          "title": "Software Engineering Architect",
-          "matched_phrase": "12+ years of",
-          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Bluevoyant",
-          "url": "https://www.bluevoyant.com/company/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "IAI",
-          "url": "https://jobs.iai.co.il/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "intel",
-          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 0,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "AppsFlyer",
-            "title": "Business Applications System Analyst- Maternity Leave Cover ",
-            "url": "https://careers.appsflyer.com/jobs/position/8944605002?gh_jid=8944605002",
-            "location": "Herzliya",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Business Application System Analyst (Maternity Leave Cover)\nWe’re looking for a Business Application System Analyst to join our Business Applications AIOps Team on a temporary basis, covering a maternity leave. You’ll help keep our business systems efficient and scalable, with Salesforce at the center, and you’ll play a key role in supporting our global teams.\nThis role covers leading CRM projects end-to-end, hands-on implementation, and day-to-day system management and maintenance. Beyond Salesforce, you’ll work with a broader ecosystem of business applications, and use AI to work smarter and"
-          },
-          {
-            "company": "Aman Group",
-            "title": "מנתח/ת מערכות  BI",
-            "url": "https://www.aman.co.il/careers/bi-big-data-dba/%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-bi/",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "• ניתוח ואפיון מערכות ותהליכים עסקיים בעולמות ה־BI וה־Data.• איסוף דרישות וכתיבת מסמכי אפיון עסקיים, פונקציונליים וטכניים.• אפיון תהליכי ETL, מיפוי נתונים ואינטגרציות בין מערכות.• אפיון פתרונות BI, דוחות ודשבורדים.• תחקור נתונים, זיהוי פערים, טיוב ובקרת איכות נתונים.• עבודה מול גורמים עסקיים, צוותי פיתוח, אנליסטים וצוותים טכנולוגיים.• ליווי תהליכים משלב הדרישה ועד לפיתוח, בדיקות והטמעה."
-          },
-          {
-            "company": "apple",
-            "title": "User Data Operations Lead – Q",
-            "url": "https://jobs.apple.com/en-il/details/200699864-0865/user-data-operations-lead-q?team=MLAI",
-            "location": "Herzliya",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "User Data Operations Lead – Q - Jobs at Apple\nBack to search results\nUser Data Operations Lead – Q\nHerzliya, Tel Aviv District, Israel\nMachine Learning and AI\nSubmit Resume\nSummary\nPosted:\nDec 15, 2026\nRole Number:\n200699864-0865\nOur team is new, growing, and evolving quickly, and we are hiring across multiple disciplines. We work at the intersection of machine learning, hardware, and software to develop technologies that reshape how people communicate and experience the world around them. Join a multidisciplinary team of scientists and engineers translating research and engineering insights i"
-          },
-          {
-            "company": "Armis",
-            "title": "Staff Data Scientist (Armis/Veza)",
-            "url": "https://careers.servicenow.com/jobs/jbr0002282/staff-data-scientist-armisveza/",
-            "location": "Tel Aviv, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "About us\nIt all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for every"
-          },
-          {
-            "company": "Armis",
-            "title": "Staff Software Engineer (Armis/Veza)",
-            "url": "https://careers.servicenow.com/jobs/jbr0003121/staff-software-engineer-armisveza/",
-            "location": "Tel Aviv, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "About us\nIt all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for every"
-          },
-          {
-            "company": "Armis",
-            "title": "Staff Software Engineer (Armis/Veza)",
-            "url": "https://careers.servicenow.com/jobs/jbr0001998/staff-software-engineer-armisveza/",
-            "location": "Tel Aviv, Israel",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "About us\nIt all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for every"
-          },
-          {
-            "company": "Armis",
-            "title": "Staff Full Stack Engineer (Armis/Veza)",
-            "url": "https://careers.servicenow.com/jobs/jbr0001984/staff-full-stack-engineer-armisveza/",
-            "location": "Tel Aviv, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "About us\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow—helping 85% of the Fortune 500® work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable toget"
-          },
-          {
-            "company": "Armis",
-            "title": "Senior Staff Software Engineer (Armis/Veza)",
-            "url": "https://careers.servicenow.com/jobs/jbr0002726/senior-staff-software-engineer-armisveza/",
-            "location": "Tel Aviv, Israel",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "About us\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow—helping 85% of the Fortune 500® work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable toget"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "Senior Data Product Manager, AI",
-            "url": "https://www.comeet.com/jobs/alice/D5.005/senior-data-product-manager-ai/91.47E",
-            "location": "Ramat Gan, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nAlice secures AI apps, agents and models from build to production\n. Enterprises are shipping AI faster than they can secure it, attack techniques evolve constantly, and every company draws the line on acceptable behavior in a different place. No enterprise can keep up with that on its own, and Alice is how they do it. At the heart of the platform sit two engines: the attack engine finds the failures before attackers do, and the defense engine blocks them in production without breaking legitimate traffic.\nWe are hiring a Senior PM who will lead the strategy, vision, and execution o"
-          },
-          {
-            "company": "abra",
-            "title": "Technical Project Manager & Systems Analyst",
-            "url": "https://www.abra-it.com/en/career/p-m-system-analyst/technical-project-manager-systems-analyst/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Technical Project Manager & Systems Analyst\nOpen menu\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nP.M & System Analyst\nTechnical Project Manager & Systems Analyst\nCentral Area\nHybrid, Full-time\nתיאור התפקיד:\nabra professional services is seeking a\nTechnical Project Manager & Systems Analyst – FinTech & Financial Systems\nWe are looking for an experienced\nTechnical Project Manager & Systems Analyst\nto lead comple"
-          },
-          {
-            "company": "biocatch",
-            "title": "DevOps Engineer (Data Platform)",
-            "url": "https://www.comeet.com/jobs/biocatch/03.00E/devops-engineer-data-platform/29.47A",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nBioCatch is the leader in Behavioral Biometrics, a technology that leverages machine learning to analyze an online user’s physical and cognitive digital behavior to protect individuals online. BioCatch’s mission is to unlock the power of behavior and deliver actionable insights to create a digital world where identity, trust and ease seamlessly co-exist. Today, BioCatch counts over 35 of the top 100 global banks as customers who use BioCatch solutions to fight fraud, drive digital transformation, and accelerate business growth. BioCatch’s Client Innovation Board, an industry-led i"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "MDR Security Analyst (Threat Hunting)",
-            "url": "https://www.catonetworks.com/careers/careers-post/4839355101?gh_jid=4839355101",
-            "location": "Tel Aviv District, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "MDR Security Analyst (Threat Hunting) | Cato Networks\nProduct Demo\nContact us\nLogin\nLogin\nProduct Demo\nContact us\nSearch resources\nSearch\nHome\nJoin our Journey\nAt Cato Networks, we have a team of veteran technology and security experts, looking to change the world. We believe that while good engineers can create simple solutions for complex problems, great engineers can make complex problems – simple.\nAll Jobs\nEngineering - MDR\nMDR Security Analyst (Threat Hunting)\nLocation: Tel Aviv District, Israel\nCato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cyber"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "Product Manager - Data Platform & Data Sovereignty",
-            "url": "https://www.catonetworks.com/careers/careers-post/5077868101?gh_jid=5077868101",
-            "location": "Tel Aviv District, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Product Manager – Data Platform & Data Sovereignty | Cato Networks\nProduct Demo\nContact us\nLogin\nLogin\nProduct Demo\nContact us\nSearch resources\nSearch\nHome\nJoin our Journey\nAt Cato Networks, we have a team of veteran technology and security experts, looking to change the world. We believe that while good engineers can create simple solutions for complex problems, great engineers can make complex problems – simple.\nAll Jobs\nProduct\nProduct Manager - Data Platform & Data Sovereignty\nLocation: Tel Aviv District, Israel\nCato Networks is the converged network and security cloud for the AI era.\nAs A"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "Software Engineer Data Platform",
-            "url": "https://www.catonetworks.com/careers/careers-post/5028381101?gh_jid=5028381101",
-            "location": "Tel Aviv District, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Cato Networks is the converged network and security cloud for the AI era.\nAs AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.\nJoin us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.\nWe're looking fo"
-          },
-          {
-            "company": "Claroty",
-            "title": "BI Team Leader",
-            "url": "https://www.comeet.com/jobs/Claroty/F2.004/bi-team-leader/37.573",
-            "location": "Tel Aviv, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nWe’re growing and looking to hire a BI Team Lead who embodies our core values: People First, Customer Obsession, Strive for Excellence, and Integrity.\nAbout the Company: Claroty is a global leader in cyber-physical systems (CPS) protection, dedicated to securing the critical infrastructure that keeps the world running. We’re a fast-growing, award-winning team where innovation meets purpose—and we want you to help us define the future of cybersecurity.\nAbout the Role:\nBuild and scale Claroty’s corporate BI function within the Business Applications group, serving as the critical lin"
-          },
-          {
-            "company": "Connecteam",
-            "title": "Data Product Manager",
-            "url": "https://connecteam.com/careers/6271838004",
-            "location": "Tel Aviv District, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Careers at Connecteam\nAll open positions\nData Product Manager\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other.\nConnecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to t"
-          },
-          {
-            "company": "Connecteam",
-            "title": "Senior Data Platform Engineer",
-            "url": "https://connecteam.com/careers/6209551004",
-            "location": "Tel Aviv District, Israel",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "Careers at Connecteam\nAll open positions\nSenior Data Platform Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other.\nConnecteam brings daily operations and team communication into one intuitive app - from hiring and schedu"
-          },
-          {
-            "company": "Cyera",
-            "title": "Senior Data Engineer — Data Platform",
-            "url": "https://www.comeet.com/jobs/cyera/17.008/senior-data-engineer--data-platform/D6.E64",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nAbout Cyera\nCome join the company building the security operating model for the age of AI. AI has changed how data is used — and security must change with it. Cyera's mission is to empower businesses to accelerate AI adoption by defining a holistic approach to securing AI — from data to access to model. Instead of perimeter controls and static policies, Cyera provides a unified control plane that understands relationships between data, access, and behaviors across humans, systems, and AI. Backed by the world's leading investors and working with a large and growing list of Fortune "
-          },
-          {
-            "company": "co-impact",
-            "title": "אנליסט.ית מוצר-UNION MOTORS",
-            "url": "https://co-impact.org.il/jobs/5735-2/",
-            "location": "ראשון לציון",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "אנליסט.ית מוצר-UNION MOTORS - קו אימפקט\nדלג לתוכן\nFacebook-f\nInstagram\nYoutube\nLinkedin\nEnglish\nالعربية\nטל: 04-8888974\nדוא\"ל:\n[email protected]\nאנליסט.ית מוצר-UNION MOTORS\n#5735\nאנליסט.ית מוצר\nתיאור תפקיד:\nניהול קווי מוצר ואפיון מפרטים מקומיים (“גיור”) בהתאם לדרישות היצרן והשוק\nביצוע אנליזות רווחיות ותמחור, כולל הפקת מחירונים וניהול קבצי Excel מורכבים\nהובלת BI: ניתוח ביצועי מוצרים, זיהוי קורלציות ומחקרי שוק ומתחרים\nהפקת דוחות אסטרטגיים להנהלה וליצרן\nתמיכה שיווקית וטכנולוגית: ניהול מפרטים, קטלוגים, דפי מוצר ותשתיות נתונים (ERP ואתר)\nעבודה מול ממשקים פנים-ארגוניים וקשר שוטף עם גורמים בינלאומיים\n"
-          },
-          {
-            "company": "hiBob",
-            "title": "Salesforce Business Analyst (Q2C Domain) Permanent | Israel",
-            "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/46e7a06d-700d-4720-8550-5434bd8c35db",
-            "location": "Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Careers\nSalesforce Business Analyst (Q2C Domain)\nHybrid · IL\nOverview\nApplication\nAbout this job\nApply\nShare job\nEmployment type\nPermanent\nJob description\nAbout Us\nHiBob helps modern, mid-size businesses transform the way they manage people, giving HR and managers everything they need to connect, engage, develop, and retain top talent. Since 2015, we’ve achieved consecutive triple-digit year-over-year growth, backed by our incredible team of Bobbers worldwide. More than 1,500 midsize and multinational companies, including Monzo, Happy Socks, Gong, Fiverr, and VaynerMedia, trust Bob to enhance "
-          },
-          {
-            "company": "hiBob",
-            "title": "Salesforce Business Analyst (maternity leave) Temporary | Israel",
-            "url": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/838c6d60-72d9-4577-a7aa-44498b7e14ef",
-            "location": "Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Careers\nSalesforce Business Analyst (maternity leave)\nHybrid · IL\nOverview\nApplication\nAbout this job\nApply\nShare job\nEmployment type\nTemporary\nJob description\nAbout Us\nHiBob helps modern, mid-size businesses transform the way they manage people, giving HR and managers everything they need to connect, engage, develop, and retain top talent. Since 2015, we’ve achieved consecutive triple-digit year-over-year growth, backed by our incredible team of Bobbers worldwide. More than 1,500 midsize and multinational companies, including Monzo, Happy Socks, Gong, Fiverr, and VaynerMedia, trust Bob to enh"
-          },
-          {
-            "company": "Gtech",
-            "title": "מנתח.ת מערכות ליבה במערכות מידע",
-            "url": "https://gtech.co.il/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%99%d7%91%d7%94-%d7%91%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/",
-            "location": "תל אביב",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "מנתח.ת מערכות ליבה במערכות מידע – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמנתח.ת מערכות ליבה במערכות מידע\n12/07/2022\nמנתחי מערכות\nהתפקיד כולל עבודה מול לקוחות פנים ארגוניים, הגדרת צרכים ותרגומם לפתרונות טכניים, כתיבת אפיונים מפורטים: פונקציונליים וטכניים.\nעבודה מול ממשקים מרובים מהצד העסקי ומערכות מידע: לקוחות, פיתוח, QA, תשתיות ועוד.\nאחראיות על מודולים עסקיים רוחביים ומורכבים, עבודה אינטגרטיבית מול מנתחי מערכות ומנהלי פרויקטים מצוותים מקבלים, למידה של תהליכים עסקיים מורכבים וחוצי ארגון.\nדרישות:\nהשכלה אקדמאית- תואר במערכות מידע/ הנדסה תע"
-          },
-          {
-            "company": "Gtech",
-            "title": "מפתח.ת ETL מנוסה",
-            "url": "https://gtech.co.il/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-etl-%d7%9e%d7%a0%d7%95%d7%a1%d7%94/",
-            "location": "תל אביב",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "מפתח.ת ETL מנוסה – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמפתח.ת ETL מנוסה\n12/07/2022\nפיתוח תוכנה\nהתפקיד כולל:\nתכנון ופיתוח תהליכי ETL, הקמה ותחזוקה של מודלים במחסן נתונים DWH, יכולת הבנה ותחקור של תהליכים מורכבים.\nדרישות:\nהשכלה אקדמאית במערכות מידע / הנדסה תעשייה וניהול / דומה אחר- חובה\nלפחות 2-3 שנים ניסיון בפיתוח תהליכי ETL בסביבת DWH.\nניסיון בעבודה עם SQL ברמה גבוהה- חובה.\nהגשת מועמדות:\nטלפון\nאימייל\nצירוף קורות חיים *\nקובץ קורות חיים\nאישור מדיניות פרטיות\nאני מאשר שקראתי את\nמדיניות הפרטיות\nשליחה"
-          },
-          {
-            "company": "Gtech",
-            "title": "מפתח.ת BI ב- Informatica",
-            "url": "https://gtech.co.il/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-bi-%d7%91-informatica/",
-            "location": "תל אביב",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "מפתח.ת BI ב- Informatica – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמפתח.ת BI ב- Informatica\n12/07/2022\nאנשי BI/DWH\nחלק מצוות פיתוח הכולל מספר מפתחים אשר אחראים על איסוף הנתונים התפעולים ומאפייני הלקוחות. כמו כן אחראי על קיבוץ הנתונים במודלים תחקוריים , תפעוליים ועסקיים.\nהתפקיד כולל תכנון ופיתוח תהליכי ETL בINFORMATICA, תכנון ופיתוח תהליכי Streaming & NRT בכלי NIFI/ Kafka , תחזוקה של מודלים בDWH.\nדרישות:\n• השכלה אקדמאית – תואר בתחום מדעי המחשב/הנדסת תעשיה וניהול/ הנדסאי/ת בוגר מגמת מחשבים/קורסים מתקדמים בתחום- חובה\n• ניסיון של לפחות 2שנים"
-          },
-          {
-            "company": "Gtech",
-            "title": "מנתח.ת מערכות BI",
-            "url": "https://gtech.co.il/%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-bi/",
-            "location": "תל אביב",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "מנתח.ת מערכות BI – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמנתח.ת מערכות BI\n09/07/2022\nאנשי BI/DWH\nמנתחי מערכות\nדרושים מתנתחי מערכות עם ניסיון בצד העסקי ובצד הטכני בעולמות ה – BI/DWH\nדרישות התפקיד:\nתואר ראשון במדעי המחשב /בהנדסת מחשבים /בהנדסת תעשיה וניהול בהתמחות מערכות מידע –3 שנות ניסיון לפחות בניתוח מערכות מידע (DWH/BI) כתיבת מסמכי אפיון (פונקציונלי וטכני) חובה.\nניסיון בכתיבת שאילתות SQL מורכבות עבודה מול Sql Server .\nניסיון באיפיון דשבורדים ומודלי נתונים Power BI / Qlik Sense – חובה.\nניסיון בפיתוח בכלי ETL אינפורמטיקה או SSIS.\nהגשת "
-          },
-          {
-            "company": "Gtech",
-            "title": "מפתח.ת BI בכלי Qlik לצוות פיתוח BI",
-            "url": "https://gtech.co.il/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%9b%d7%a8-%d7%91%d7%a9%d7%a8%d7%95%d7%9f-%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-bi-%d7%91%d7%9b%d7%9c%d7%99-qlik-%d7%9c/",
-            "location": "תל אביב",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "מפתח.ת BI בכלי Qlik לצוות פיתוח BI – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמפתח.ת BI בכלי Qlik לצוות פיתוח BI\n28/11/2021\nאנשי BI/DWH\nהעבודה כחלק מצוות האחראי על פיתוח, הקמה ותחזוקה של מודלים ודוחות מורכבים- אחריות מקצה לקצה על התוצרים עבודה ישירה מול לקוחות להבנת צרכים עסקיים, מידול ופיתוח, הטמעה של המודל ומתן תמיכה.\nדרישות:\nהשכלה רלוונטית- חובה\nניסיון בפיתוח בכלי Qlik Sense -חובה\nהיכרות עם NPRINTING/SSIS- יתרון\nSQL ברמה טובה – חובה\nניסיון בפיתוח בכלי -Qlik View-יתרון משמעותי\nהגשת מועמדות:\nטלפון\nאימייל\nצירוף קורות חיים *\nקובץ קורות חיי"
-          },
-          {
-            "company": "Gtech",
-            "title": "מנתח.ת מערכות עם ניסיון ב-SQL",
-            "url": "https://gtech.co.il/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%a2%d7%9d-%d7%a0%d7%99%d7%a1%d7%99%d7%95%d7%9f-%d7%91-sql/",
-            "location": "תל אביב",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "מנתח.ת מערכות עם ניסיון ב-SQL – Gtech\nדלג לתוכן\nLinkedin\nשעות פעילות: ראשון - חמישי 8:30 - 18:30\nריב\"ל 18, תל אביב\n072-2502173/2\nמנתח.ת מערכות עם ניסיון ב-SQL\n28/11/2021\nמנתחי מערכות\nהזדמנות להיכנס לעולם ה-BI ללא ניסיון!\nהתפקיד כולל:\nאיסוף דרישות משתמשים, הבנת התהליכים העסקיים הקיימים והרצויים, הפקת תובנות עסקיות מהנתונים, יצירת אינטגרציה מהמידע כולו תוך הבנת הפרטים לעומקם וראיית התמונה הכוללת לצורך תכנון ארכיטקטורה שתהווה פתרון לצורך.\nכתיבת מסמכי אפיון, החל מ S2T וכלה בחשיבה ואפיון תצוגתי של אופן הנגשת המידע הנדרש.\nהובלה של פרויקטים בתחום ה Data, לרבות אחריות תפעולית כמנהל מערכת על מודלים ומע"
-          },
-          {
-            "company": "inManage",
-            "title": "PHP developer",
-            "url": "https://www.inmanage.co.il/משרת_php",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "משרת PHP DEVELOPER\nכותרת המשרה\nתת כותרת המשרה\nלחץ להעלאת קובץ קו”ח (PDF / Word)\nPHP developer\nדרישות התפקיד:\nExperience of 1-2 yeras as a full stack Experience with PHP\nMYSQL Experience with Javascript ,reactJs, JQuery, HTML, XML, CSS, responsive HTML\nKnowledge in Linux and apache- an advantage\nהגשת מועמדות"
-          },
-          {
-            "company": "inManage",
-            "title": "מפתח/ת REACT מתחיל/ה",
-            "url": "https://www.inmanage.co.il/משרת_מפתח_React_מתחיל",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "מפתח/ת_REACT_מתחיל/ה\nכותרת המשרה\nתת כותרת המשרה\nלחץ להעלאת קובץ קו”ח (PDF / Word)\nמפתח/ת REACT מתחיל/ה\nדרישות התפקיד:\nתואר ראשון BSc  במדעי המחשב או בכל תחום רלוונטי אחר – חובה\nידע ב javascript ו- react – חובה\nידע ב react native – יתרון משמעותי\nהיכרות בעבודה עם design pattern\nהיכרות בפיתוח ממשקי UI\nעבודה מול Rest APIs ,Web services ,JSON\n* פרויקטים אישיים יחשבו כניסיון בפיתוח\nהגשת מועמדות"
-          },
-          {
-            "company": "inManage",
-            "title": "מפתח/ת React Native מתחיל/ה",
-            "url": "https://www.inmanage.co.il/מפתח/ת_React_Native_מתחיל/ה",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "מפתח/ת_React_Native_מתחיל/ה\nכותרת המשרה\nתת כותרת המשרה\nלחץ להעלאת קובץ קו”ח (PDF / Word)\nמפתח/ת React Native מתחיל/ה\nדרישות התפקיד:\nידע בפיתוח ב-react ו-react native – חובה\nעבודה בסביבת הפיתוח Android Studio – חובה\nידע בפיתוח ב-javascript\nניסיון עם Xcode\nעבודה עם design pattern\nידע בפיתוח ממשקי UI\nעבודה מול Rest APIs ,Web services ,JSON\nעבודה עם ספריות חיצוניות - יתרון משמעותי\n* פרויקטים אישיים יחשבו כניסיון בפיתוח\nהגשת מועמדות"
-          },
-          {
-            "company": "Lemonade",
-            "title": "Data Warehouse Tech Lead",
-            "url": "https://jobs.ashbyhq.com/Lemonade/8fbb803d-fd4d-4472-b8e4-a4af6e0cd037",
-            "location": "TLV",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "We're looking for a Data Warehouse Tech Lead to drive the technical vision and execution of our data infrastructure that powers decision-making across all of Lemonade.\n\nYou'll lead both the technology and the business coordination for our data warehouse — architecting scalable solutions while working closely with stakeholders and data providers to ensure our platform serves the entire organization's needs. This role combines deep technical leadership with strategic business partnership as we build Lemonade's next-generation data stack.\n\nWe believe three things matter for every role at Lemonade"
-          },
-          {
-            "company": "KPMG",
-            "title": "Technical Data Project Manager",
-            "url": "https://www.comeet.com/jobs/somekhchaikin/F3.007/technical-data-project-manager/1B.37C",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Description:\nKPMG Israel's Digital Transformation team is looking for a\nTechnical Data Project Manager\nto join our growing practice.\nIn this role, you will work with leading Israeli and global organizations, helping them define, design, and implement data strategies and technology solutions. You will combine technical expertise, project management, and consulting skills to help organizations build modern data infrastructures, improve data flows, and maximize the value of their data assets.\nWhat you'll do:\nLead and support data strategy and data transformation projects.\nAnalyze existing data ar"
-          },
-          {
-            "company": "matrix",
-            "title": "DBA",
-            "url": "https://www.matrix.co.il/jobs/משרות/data/",
-            "location": "Israel",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "מטריקס דרושים | דרושים dba | משרות data\nדלג לתוכן העמוד\nמילות מפתח\nלפי תחום\nDBA ORACLE\nDBA SQL\nהוספת משרה למשרות שלי\n80190\nהמשרה הוספה בהצלחה\nאיזור:\nגוש דן\nמחפשים את מובילי הנתונים הבאים!\nרוצים להוביל את ליבת הנתונים של ארגון טכנולוגי מתקדם? אנחנו מחפשים DBA/ית תשתיתי/ת חזק/ה ומנוסה להובלת מערך ה-Databases שלנו!\nניהול, הקמה ותחזוקה של בסיסי נתונים בסביבות On-premise ו-Cloud\nאחריות על שרידות המערכות, הגדרת מנגנוני גיבוי, שחזור וארכיטקטורת AlwaysOn).\nניטור, זיהוי ופתרון בעיות ביצועים מורכבות ברמת ה-Engine וה-OS.\nניהול ותחזוקת סביבות PostgreSQL, MySQL כולל Replication ו-Optimization.\nדרישות\n7 שנו"
-          },
-          {
-            "company": "matrix",
-            "title": "DBA SQL",
-            "url": "https://www.matrix.co.il/jobs/משרות/data/dba-sql/",
-            "location": "Israel",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "משרות בתחום DBA SQL | מטריקס משרות\nדלג לתוכן העמוד\nDBA SQL\nמילות מפתח\nלפי תחום\nDBA ORACLE\nDBA SQL\nהוספת משרה למשרות שלי\n80190\nהמשרה הוספה בהצלחה\nאיזור:\nגוש דן\nמחפשים את מובילי הנתונים הבאים!\nרוצים להוביל את ליבת הנתונים של ארגון טכנולוגי מתקדם? אנחנו מחפשים DBA/ית תשתיתי/ת חזק/ה ומנוסה להובלת מערך ה-Databases שלנו!\nניהול, הקמה ותחזוקה של בסיסי נתונים בסביבות On-premise ו-Cloud\nאחריות על שרידות המערכות, הגדרת מנגנוני גיבוי, שחזור וארכיטקטורת AlwaysOn).\nניטור, זיהוי ופתרון בעיות ביצועים מורכבות ברמת ה-Engine וה-OS.\nניהול ותחזוקת סביבות PostgreSQL, MySQL כולל Replication ו-Optimization.\nדרישות\n7 "
-          },
-          {
-            "company": "matrix",
-            "title": "DBA ORACLE",
-            "url": "https://www.matrix.co.il/jobs/משרות/data/dba-oracle/",
-            "location": "Israel",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "משרות בתחום DBA ORACLE | מטריקס משרות\nדלג לתוכן העמוד\nDBA ORACLE\nמילות מפתח\nלפי תחום\nDBA ORACLE\nDBA SQL\nהוספת משרה למשרות שלי\n80190\nהמשרה הוספה בהצלחה\nאיזור:\nגוש דן\nמחפשים את מובילי הנתונים הבאים!\nרוצים להוביל את ליבת הנתונים של ארגון טכנולוגי מתקדם? אנחנו מחפשים DBA/ית תשתיתי/ת חזק/ה ומנוסה להובלת מערך ה-Databases שלנו!\nניהול, הקמה ותחזוקה של בסיסי נתונים בסביבות On-premise ו-Cloud\nאחריות על שרידות המערכות, הגדרת מנגנוני גיבוי, שחזור וארכיטקטורת AlwaysOn).\nניטור, זיהוי ופתרון בעיות ביצועים מורכבות ברמת ה-Engine וה-OS.\nניהול ותחזוקת סביבות PostgreSQL, MySQL כולל Replication ו-Optimization.\nדרי"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מנתח/ת מערכות Data Platform",
-            "url": "https://logica-it.com/jobs/21705/",
-            "location": "ראשון לציון, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "מיקום: ראשון לציון\nמודל היברידי: יום 1 בשבוע מהבית\nדרוש/ה מנתח/ת מערכות – פלטפורמת Data בענן (GCP)\nלקבוצת פלטפורמת הדאטה דרוש/ה מנתח/ת מערכות טכנולוגי/ת לתכנון וניהול פתרונות ואוטומציות בסביבת ענן, עבור צוותי פיתוח רבים. התפקיד משלב אפיון מערכות Backend, תהליכי Data ועבודה בסביבת GCP.\nמה בתפקיד?\nמיפוי צרכים טכנולוגיים מול צוותי פיתוח וזיהוי צווארי בקבוק.\nאפיון תהליכים אוטומטיים, תבניות עבודה וממשקים.\nכתיבת מסמכי אפיון טכניים ופונקציונליים.\nעבודה משותפת עם צוות פיתוח הפלטפורמה משלב התכנון ועד העלייה לייצור.\nליווי צוותי פיתוח בהטמעת תהליכים ואיסוף משוב לשיפור הפלטפורמה.\nדרישות חובה\nלפחות 3 שנות "
-          },
-          {
-            "company": "Logica-it",
-            "title": "מנהל/ת פרויקט BI",
-            "url": "https://logica-it.com/jobs/22148261/",
-            "location": "ירושלים, Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "למשרד ממשלתי מוביל בירושלים דרוש/ה אחראי/ת פרויקט להובלת פרויקטי מחשוב וטכנולוגיה, בדגש על מערכות מידע ופתרונות BI.\nמה בתפקיד?\nניהול והובלת פרויקטי מחשוב וטכנולוגיה.\nעבודה מול צוותי פיתוח, אנליטיקה ומערכות מידע.\nאחריות על קידום משימות ותהליכים בפרויקט.\nדרישות חובה\nלפחות 4 שנות ניסיון בניהול פרויקטי מחשוב וטכנולוגיה.\nתואר ראשון במדעי המחשב, הנדסת תוכנה, מערכות מידע או תחום רלוונטי; יישקלו גם חלופות מקצועיות מתאימות.\nיכולת ניהול, תיאום ועבודה בסביבה טכנולוגית.\nיתרון משמעותי\nניסיון בניהול צוותים או מערכים בתחומי BI, אנליטיקה או מערכות מידע.\nניסיון בפיתוח מערכות BI ובניהול פרויקטי BI מקצה לקצה.\nני"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מנתח/ת מערכות BI",
-            "url": "https://logica-it.com/jobs/21514/",
-            "location": "ראשון לציון, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "דרוש/ה מנתח/ת מערכות BI\nלארגון פיננסי מוביל דרוש/ה מנתח/ת מערכות BI להשתלבות בצוות מקצועי. התפקיד כולל ניתוח ואפיון פתרונות BI ודאטה מקצה לקצה, משלב איסוף הדרישות ועד תכנון המענה הטכנולוגי.\nמה בתפקיד?\nאיסוף וניתוח דרישות מול גורמים עסקיים וטכנולוגיים\nניתוח ואפיון מערכות BI, מודלי נתונים ופתרונות DWH\nאפיון תהליכי ETL, אינטגרציות ומיפויי Source-to-Target\nאפיון דוחות, דשבורדים ומדדים עסקיים\nכתיבת מסמכי אפיון פונקציונליים וטכניים\nעבודה משותפת עם צוותי פיתוח וממשקים טכנולוגיים\nדרישות חובה\nלפחות 3 שנות ניסיון בניתוח מערכות BI\nניסיון מוכח בעבודה עם מחסני נתונים גדולים (DWH)\nניסיון באפיון תהליכי ETL ו"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מיישם/ת ומפתח/ת BI",
-            "url": "https://logica-it.com/jobs/21446/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "דרוש/ה מיישם/ת BI\nהבורסה לניירות ערך מגייסת מיישם/ת BI לפיתוח פתרונות BI, דוחות ותהליכי נתונים באמצעות Qlik Sense, MS SQL Server ו-ETL.\nמה בתפקיד?\nפיתוח ויישום פתרונות BI באמצעות Qlik Sense\nפיתוח תהליכי ETL\nכתיבת שאילתות ופרוצדורות ב-MS SQL Server\nהגדרת טבלאות ומפתחות במסדי נתונים\nדרישות חובה\nלפחות 3 שנות ניסיון מעשי בפיתוח Qlik Sense\nניסיון בעבודה עם MS SQL Server, כולל כתיבת פרוצדורות ושאילתות והגדרת טבלאות ומפתחות\nידע וניסיון בפיתוח תהליכי ETL\nיתרון משמעותי\nניסיון בעבודה עם Qlik Sense בענן\nניסיון בעבודה עם Confluence\nניסיון בעבודה עם Jira\nניסיון בעבודה עם Git"
-          },
-          {
-            "company": "Logica-it",
-            "title": "DBA DB2",
-            "url": "https://logica-it.com/jobs/21415/",
-            "location": "תל אביב - יפו, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "לגוף פיננסי גדול ומוביל במרכז הארץ דרוש/ה DBA DB2 Mainframe להשתלבות בצוות תשתיות בסיסי נתונים, בסביבה טכנולוגית מורכבת ומרובת ממשקים.\nתיאור התפקיד:\nתכנון, הקמה, ניהול ותחזוקה של בסיסי נתונים DB2 בסביבת Mainframe.\nהתקנה, תפעול ותחזוקה של תשתיות DB2, מוצרי מדף נלווים וכלי ניטור.\nתמיכה בפרויקטים טכנולוגיים מורכבים בסביבת MF ועבודה מול צוותי פיתוח ותשתיות.\nתכנון מבני נתונים, ביצוע שינויי סכמות ואופטימיזציה ושיפור ביצועים.\nניטור מערכות, איתור תקלות, טיפול ומניעה של תקלות תשתית וביצועים.\nפיתוח כלים ואוטומציות לתמיכה בתהליכי עבודה ובצוותי הפיתוח.\nעבודה מול ממשקים טכנולוגיים מגוונים ושילוב בין מערכות"
-          },
-          {
-            "company": "Mobileye",
-            "title": "3D Deep Learning Algorithm Developer",
-            "url": "https://jobs.eu.lever.co/mobileye/7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a",
-            "location": "Ramat Gan, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "In our group, we research, develop, and deploy state-of-the-art lidar and radar-based techniques to achieve world-class results which will allow the safe development of Autonomous Driving features and Advanced Driver Assistant Systems.\nWe’re looking for a Deep Learning Algorithm Developer to help us build cutting-edge 3D object detection algorithms.\n\nWhat will your job look like:\nDesign, develop, and implement lidar and radar based algorithms in both C++ and python for solving complex problems.\nCollaborate with cross-functional teams to understand requirements and develop solutions.\nConduct re"
-          },
-          {
-            "company": "Mobileye",
-            "title": "AI Algorithm Engineer - Vision Localization Group",
-            "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
-            "location": "Ramat Gan, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Algorithm Engineer Senior Technical Expert - Objects Perception",
-            "url": "https://jobs.eu.lever.co/mobileye/6e32e4d7-2df4-4ff2-b404-a6dba0444e84",
-            "location": "Ramat Gan, Israel",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "We are Object Perception group at Mobileye, developing deep learning–based perception systems for autonomous driving. Our work spans scene understanding, multi-camera reasoning, 3D modeling, and behavior prediction. \n \nWe are looking for a senior computer vision engineer: a hands on individual contributor whose work will be broad and touch many projects across the group, to lead long-term research initiatives and POCs that shape the technical direction of our technology.\n\nWhat will your job look like:\nLead long-term applied research and POCs that determine the direction of our perception and a"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Algorithm Group Manager - Close Range 3D Perception",
-            "url": "https://jobs.eu.lever.co/mobileye/0b514132-2134-473a-bc28-9a7d55ebf0e7",
-            "location": "Ramat Gan, Israel",
-            "experience": "10+ שנות ניסיון",
-            "text_snippet": "We are the Close Range 3D Perception group at Mobileye, made up of multiple teams of ML engineers and researchers.\nWe own HawkEye, Mobileye's next-generation model for close-range perception: an end-to-end 3D perception model that understands the area close to the autonomous vehicle. It fuses multiple surround cameras into a single 3D representation of the scene, and from it outputs the 3D structure of the environment, parking spots, road layout and markings, and road and camera conditions.\nHawkEye is a transformer-based model built on a BEVFormer-based architecture. It is the perception layer"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
-            "url": "https://jobs.eu.lever.co/mobileye/055a3a86-a6d4-42ae-a09c-8adb41c5b383",
-            "location": "Ramat Gan, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "The CTO Group is a small, elite team focused on the decision-making module of Mobileye's autonomous driving system.\nOur mission is to solve some of the hardest problems in autonomous driving by combining the full spectrum of modern computer science - from rigorous mathematical modeling, optimization, and algorithm design to deep learning.\nThe team develops the driving policies that translate system-wide inputs into safe, efficient, and human-like driving behavior. Our work spans classical algorithms, optimization under constraints, probabilistic reasoning, reinforcement & supervised learning, "
-          },
-          {
-            "company": "Mobileye",
-            "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
-            "url": "https://jobs.eu.lever.co/mobileye/99456421-9f43-4f5b-98d1-4f2e0695ba04",
-            "location": "Jerusalem, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "The CTO Group is a small, elite team focused on the decision-making module of Mobileye's autonomous driving system.\nOur mission is to solve some of the hardest problems in autonomous driving by combining the full spectrum of modern computer science - from rigorous mathematical modeling, optimization, and algorithm design to deep learning.\nThe team develops the driving policies that translate system-wide inputs into safe, efficient, and human-like driving behavior. Our work spans classical algorithms, optimization under constraints, probabilistic reasoning, reinforcement & supervised learning, "
-          },
-          {
-            "company": "Mobileye",
-            "title": "Backend Team Lead - REM Engineering",
-            "url": "https://jobs.eu.lever.co/mobileye/73a2fc5d-ed55-4bd5-b421-ba40955d8247",
-            "location": "Jerusalem, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "As the Backend Team Lead for REM Ingestion, you will spearhead the design, development, and scaling of the critical entry point for Mobileye’s Road Experience Management (REM) platform. Your team is responsible for capturing, processing, and validating massive streams of crowdsourced data from millions of vehicles worldwide in real time.This is a hybrid leadership and technical role. You will lead a squad of engineers while remaining hands-on in architecting resilient, ultra-high-throughput distributed systems that power the future of autonomous driving and advanced mapping.\n\nWhat will your jo"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
-            "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521",
-            "location": "Jerusalem, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "We are looking for a Deep Learning Algorithm Engineer to join the Sensing group, where you will take on real-world problems using Computer Vision. Our mission in the algorithms department has a significant impact on autonomous vehicle technologies, external customers, and advanced driver-assistance systems (ADAS).\nIn this role, you will join a team of experienced algorithm developers and take part in the full deep learning R&D cycle, from data and modeling to training, evaluation and delivery. You will work on new solutions, help improve the performance of existing ones, and grow your skills o"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Deep Learning Algorithm Team Lead - Object Perception",
-            "url": "https://jobs.eu.lever.co/mobileye/321986fe-7c0c-4373-a33c-5c487cf4ed35",
-            "location": "Ramat Gan, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "We are the Object Perception group at Mobileye, developing advanced deep learning–based perception systems for autonomous driving.\nOur group addresses complex challenges in object detection, scene understanding, and 3D perception, leveraging large-scale, real-world datasets and advanced deep learning architectures.\nWe are looking for a hands-on Deep Learning Algorithm Team Lead to combine technical and managerial leadership, driving the development of innovative perception algorithms from research and experimentation through model development, validation, and production delivery.\n\nWhat will yo"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Experienced Data Project Manager",
-            "url": "https://jobs.eu.lever.co/mobileye/ebef8b2d-9655-4fa8-a4b2-618291b9281e",
-            "location": "Jerusalem, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Mobileye's Development Infrastructure group builds the cloud platforms, data services, and AI-powered tooling that Mobileye & OEM customers depend on to develop autonomous-driving systems.\nOur Data Management team sits at the core of how the company works with data. We receive raw, complex data collected from driving sessions and various automotive systems, and we are responsible for the end-to-end process that transforms it into clean, structured, and usable data for the rest of the company.\nThe team values proactive ownership, continuous improvement, and people who can see the bigger picture"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Experienced Deep Learning Algorithm Developer",
-            "url": "https://jobs.eu.lever.co/mobileye/878a21c9-1159-4c3d-957d-d278de51b202",
-            "location": "Ramat Gan, Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "The road algorithm team is responsible for the critical and challenging task of detecting the drivable lanes on the road. We focus on Deep Learning algorithms, classical Computer Vision and Geometric Modeling algorithms. \nWe are looking for an Algorithm Developer to help us advance our technology and push the boundaries of what's possible in autonomous driving.\n\nWhat will your job look like:\nResearch and develop state-of-the-art computer vision and deep learning algorithms for ADAS and autonomous driving.\nParticipate in the entire development cycle, from initial research and prototyping to dep"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-            "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-            "location": "Jerusalem, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Experienced DFT Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/31956c05-66e8-41a4-bed7-08e3e07425a4",
-            "location": "Haifa, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Mobileye's Automated Driving group is looking for an experienced DFT Engineer.\nThis is an exciting opportunity to join a team of highly talented engineers, working on one of the most cutting-edge technologies - Autonomous Vehicle (AV) SoC.\nAt Mobileye's Automated Driving group, we know that the idea of a fully autonomous car is no longer science fiction, but a reality that we are creating!\nWe have spent more than 15 years developing the world's most Advanced Driver Assistance Systems (ADAS) and we are now leading the computer vision and machine learning domain, reaching fully automated driving"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Experienced Software Engineer - Data Systems & Tools",
-            "url": "https://jobs.eu.lever.co/mobileye/cf198663-8759-4f08-96c3-e564aca85d8d",
-            "location": "Jerusalem, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Mobileye is looking for an experienced Software Engineer to join our Algorithms organization and help build the systems, tools, and workflows that support large-scale data operations and analysis.\nIn this role, you will take ownership of designing and developing solutions that streamline data request management, pipeline monitoring, reporting, and operational workflows across multiple products and systems.\nYou will work closely with algorithm developers, analysts, product stakeholders, and infrastructure teams to transform ad-hoc processes into scalable, maintainable systems. The systems and t"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Junior DFT Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
-            "location": "Haifa, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Mobileye's Automated Driving group in Haifa is looking for a Junior DFT Engineer. \nThis is an exciting opportunity to join a team of highly talented engineers, working on one of the most cutting edge technologies - Autonomous Vehicle (AV) SoC.\n \nAt Mobileye's Automated Driving group, we know that the idea of a fully autonomous car is no longer science fiction, but a reality that we are creating! \nWe have spent more than 15 years developing the world's most Advanced Driver Assistance Systems (ADAS) and we are now leading the computer vision and machine learning domain, reaching fully automated "
-          },
-          {
-            "company": "Mobileye",
-            "title": "Junior Release Integrator",
-            "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
-            "location": "Jerusalem, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "You will join Mobileye’s Release Integration team. The team owns the Release lifecycle, includes scheduling, coordinating and management of the ADAS & AV SW releases.\nYou will be responsible for developing integration scripts and tools, implementing and managing release processes for code through development, integration, and test environments, collaborating with all participants in Algo/Software Development, Product Management, and Projects.\n\\n\nWhat will your job look like:\nMeasure and monitor progress to ensure releases are delivered on time and within quality, and meet or exceed expectation"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
-            "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
-            "location": "Jerusalem, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s"
-          },
-          {
-            "company": "Mobileye",
-            "title": "NOC Service Analyst (Student Position)",
-            "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-            "location": "Jerusalem, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
-            "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
-            "location": "Ramat Gan, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Reliability Testing Expert Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/65414a97-b739-474c-bbea-8785f6534f2a",
-            "location": "Haifa, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "We are seeking an experienced Reliability Testing Expert Engineer to lead the  planning, execution, and analysis of reliability and qualification tests for products and components.\nThe engineer will translate product requirements and operating conditions into test programs and provide technical guidance to the laboratory team.\nThe ideal candidate combines hands-on laboratory expertise with reliability analysis and failure investigation skills, working closely with development and quality teams to improve product durability and support qualification decisions.\n\nWhat will your job look like:\nDev"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Research Engineer, Model Interpretability & Multimodal AI",
-            "url": "https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc",
-            "location": "Ramat Gan, Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "We are looking for a Research Engineer with strong algorithmic research and software engineering skills to develop and improve AI-based solutions for analyzing complex real-world driving scenarios. \nOur team develops Meteor Analysis, an internal tool that helps Mobileye’s algorithm teams understand where their production models fail. By analyzing driving videos, model predictions, and internal representations, we identify recurring failure patterns, investigate their underlying causes, and provide supporting evidence to help improve model performance.\nOur work combines model interpretability r"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Senior Data & ML Engineer - 3D Perception Team",
-            "url": "https://jobs.eu.lever.co/mobileye/0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
-            "location": "Ramat Gan, Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "Join PUMA, the team developing the deep-learning perceptions solutions at the heart of Mobileye's autonomous-driving system. Our work powers advanced, large-scale multi-task models.\n\nWe are looking for an ML Data Engineer to own the engineering foundations behind its development and training. You will build pipelines and tools that process images, video, geometric information, and evaluate model outputs. Working alongside deep-learning researchers, you will eliminate resource-intensive bottlenecks and reduce computation costs and iteration time.\n\nWhat will your job look like?\nOptimize distribu"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Senior Deep Learning Algorithm Engineer – Sensing Group",
-            "url": "https://jobs.eu.lever.co/mobileye/7953d28e-5ad5-4fa8-b59b-320ffd41c0cf",
-            "location": "Ramat Gan, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "We are looking for a Senior Deep Learning Algorithm Engineer for the Sensing group, who will be challenged by solving real-world problems using Computer Vision. Our mission in the algorithms department has a significant impact on autonomous vehicle technologies, external customers, and advanced driver-assistance systems (ADAS).\nIn this role, you will work hands-on across the full deep learning R&D cycle, from modeling new solutions to improving the performance of existing ones. You will own significant parts of the algorithm end to end, bring strong technical depth to the team, and find creati"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Senior IC Test Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/6adda8cd-5563-4747-96de-305cd96ee5dd",
-            "location": "Haifa, Israel",
-            "experience": "7+ שנות ניסיון",
-            "text_snippet": "We are Mobileye's Production Test team - responsible for the definition, development, and deployment of production test operations for the world’s most advanced SoC’s for ADAS and self-driving vehicles.\nThis is your opportunity to join a team during its initial forming stage and leave your mark as Mobileye assumes full ownership for its silicon production operations to enable high volume manufacturing for cutting-edge automotive products.\n\nWhat will your job look like?\nWork closely with the design teams from early stages of the design process to review DFX architecture and define test requirem"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Senior Logic Design Engineer (SoC AI Accelerators)",
-            "url": "https://jobs.eu.lever.co/mobileye/8bb5bf21-568d-4398-b4e6-3393fac9c34b",
-            "location": "Haifa, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "We're looking for an experienced Logic Design Engineer to join Mobileye's SoC R&D group and help build the next generations of EyeQ, our family of SoCs for ADAS and autonomous driving. You'll own complex blocks from micro-architecture through RTL to tape-out. You'll work closely with architecture, verification, DFT, CAD, and backend teams to deliver high-performance, low-power, safety-critical silicon.\n\nWhat will your job look like:\nDefine the micro-architecture and write specifications for complex digital blocks and subsystems (compute engines, accelerators, interconnect, memory subsystems).\n"
-          },
-          {
-            "company": "Mobileye",
-            "title": "Signal and Power Integrity Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
-            "location": "Haifa, Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "You will join a relatively small team of talented and experienced Signal/Power Integrity (SI/PI) & Electrical Validation engineers with wide scope of responsibility, from Pre-Silicon SI/PI simulations to Post-Silicon Electrical validation and debugging, covering all High-Speed interfaces and Power Delivery of Mobileye EyeQ ASIC products.\n\nWhat will your job look like:\nYou will deal with design, simulations, optimization and debugging of high-speed interfaces - like LPDDR4/5/6, PCIe Gen4/5, M/C/DPHY, Multi Giga-Bit Ethernet, High-Speed interfaces over Power Cables, Power Delivery Networks.\nYou "
-          },
-          {
-            "company": "Mobileye",
-            "title": "Support & Reliability Engineer- Temporary Position",
-            "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
-            "location": "Jerusalem, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "About the team\nThe Annotation Department's R&D group builds and runs the pipelines, services, tools and applications behind Mobileye's manual annotation. The DM team owns production health for the whole department ecosystem: incident handling, monitoring, data investigations and deep technical support for Operations.\nThe role\nWe're looking for an engineer who enjoys solving hard production problems  and preventing them before they happen. You'll be the last line of technical escalation (Tier 3/4), find root causes in code, data and infrastructure, and make sure problems don't come back by buil"
-          },
-          {
-            "company": "Ness",
-            "title": "איש/ת DBA",
-            "url": "https://www.ness-tech.co.il/careers/job/43892",
-            "location": "ירושלים והסביבה, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "חברת Ness מגייסת מנהל/ת בסיסי נתונים (DBA)\nהתפקיד כולל ניהול, תחזוקה, שדרוג ואופטימיזציה של שרתי SQL Server, ניטור ושיפור ביצועי בסיסי נתונים, כתיבת סקריפטים ופיתוח תהליכים אוטומטיים, ניהול תשתיות בסיסי נתונים וטיפול בתקלות מורכבות, לרבות פעולות התאוששות ושחזור.\nמשרה מלאה וזמנית.\nדרישות התפקיד:\nניסיון מעשי בהתקנה, בהגדרת תצורה, בתחזוקה ובשדרוג של שרתי Microsoft SQL Server מגרסה 2008 ואילך - חובה\nניסיון בניהול ובתפעול של תשתיות בסיסי נתונים בסביבות ייצור ופיתוח - חובה\nניסיון בהקמה, ביישום ובתחזוקה של פתרונות High Availability (Always On) - חובה\nניסיון בניהול ובתחזוקה של SSRS, לרבות שדרוג דוחות,"
-          },
-          {
-            "company": "Ness",
-            "title": "אנליסט/ית מערכות מידע",
-            "url": "https://www.ness-tech.co.il/careers/job/43237",
-            "location": "אזור השרון, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "ס (NESS) דרוש/ה אנליסט/ית מערכות מידע .\nהתפקיד כולל אפיון דרישות עסקיות ומחקריות, הפקת, עיבוד וניתוח נתונים ממגוון מקורות מידע, כתיבת שאילתות SQL ופרוצדורות, זיהוי מגמות ותובנות, בניית דוחות וביצוע ניתוחים\nבנוסף, עבודה שוטפת מול צוותים רפואיים, חוקרים וממשקים פנים-ארגוניים.\nמשרה זמנית כהחלפה לחל\"ד,  בכפר סבא.\nדרישות התפקיד:\nתואר ראשון רלוונטי -  חובה.\nניסיון בעיבוד וניתוח נתונים - חובה.\nניסיון בעבודה עם SQL כולל שאילתות ופרוצדורות - חובה.\nניסיון בעבודה עם דאטה רפואי ומערכות בריאות - יתרון."
-          },
-          {
-            "company": "Ness",
-            "title": "איש/ אשת DBA אפליקטיבי/ת ותשתיתי/ת",
-            "url": "https://www.ness-tech.co.il/careers/job/42960",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "לנס (Ness) דרוש/ה איש/ אשת DBA אפליקטיבי/ת ותשתיתי/ת לארגון רפואי גדול, משמעותי ומתקדם טכנולוגית!\nהתפקיד כולל ניהול בסיס הנתונים לרבות בניית המודל, עיצוב ופיתוח בסיסי נתונים.\nבנוסף, התקנות, שדרוגים, תחזוקה, תמיכה וייעוץ למפתחי המערכות.\nמשרה מלאה, באזור מרכז.\nדרישות:\nניסיון של 3 שנים ומעלה כ- DBA אפליקטיבי/ת ותשתיתי/ת - חובה.\nניסיון של 3 שנים ומעלה בעבודה עם SQL, פונקציות, פרוצדורות מורכבות ובדיקות קוד - חובה.\nנסיון עם מסדי נתונים Oracle - יתרון."
-          },
-          {
-            "company": "opisoft",
-            "title": "BI Systems Analyst & Project Manager",
-            "url": "https://opisoft.com/career/bi-systems-analyst-project-manager/",
-            "location": "Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "ארגון רפואי באזור המרכז מגייס מנתח/ת מערכות ומנהל/ת פרויקטים BI\nהתפקיד כולל: ניתוח וניהול פרויקטים טכנולוגיים בתחום ה-BI, הכנת תכניות עבודה, לוחות זמנים וניהול משאבים, ניהול והובלה של פרויקטים גדולים או מספר פרויקטים קטנים במקביל, תוך השגת מטרות מקצועיות, טכנולוגיות וכלכליות.\n– 4 שנות ניסיון בניתוח וניהול פרויקטים בתחום ה-BI\n– ניסיון בעבודה עם כלים ETL ו-DWH\n– ניסיון ב-SQL ברמה גבוהה\n– ניסיון בעבודה עם כלי Front יתרון ל-Business Objects\n– ניסיון באפיון קוביות OLAP של מיקרוסופט והיכרות עם מערכות BI תפעוליות"
-          },
-          {
-            "company": "opisoft",
-            "title": "חברה טכנולוגית באזור מרכז הארץ מגייסת מפתח/ת BI",
-            "url": "https://opisoft.com/career/%d7%97%d7%91%d7%a8%d7%94-%d7%98%d7%9b%d7%a0%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%aa-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%90%d7%a8%d7%a5-%d7%9e%d7%92%d7%99%d7%99%d7%a1%d7%aa/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "אחריות על פיתוח פתרונות BI מקצה לקצה משלב האפיון מול הלקוח, דרך בניית תהליכי ETL / ELT, מודלי DWH ושכבות נתונים, פיתוח דשבורדים והטמעה, עבודה עם נתונים ברמה טכנית ועסקית ועוד..\nשלוש שנות ניסיון בפיתוח BI\nניסיון עם תהליכי ETL/ELT וכלי ETL כגון: SSIS, Data Factory, dbt, Airflow, Informatica, Glue\nניסיון עם כלי ויזואליזציה כגון: Power BI, Tableau, Qlik, Looker\nהבנה מעמיקה ב-DWH ועבודה עם מקורות נתונים מגוונים\nתואר ראשון/קורס BI רלוונטי בתחום"
-          },
-          {
-            "company": "opisoft",
-            "title": "BI Systems Analyst",
-            "url": "https://opisoft.com/career/bi-systems-analyst/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "ארגון רפואי גדול במרכז הארץ מגייס מנתח/ת מערכות BI\nהתפקיד כולל: ניתוח והובלת פרויקטים בתחום BI ו-DWH, הגדרת דרישות מול רפרנטים עסקיים, כתיבת מסמכי אפיון, ניהול הפיתוח מול צוותי פיתוח שונים ב-BI ועוד.\n– 3 שנות ניסיון בניתוח מערכות והובלת פרויקטים בתחום BI ו-DWH\n– ניסיון בניתוח צרכים ועבודה עם משתמשים\n– ניסיון ב-SQL\n– ניסיון בעבודה עם כלי Front, יתרון ל-Objects Business"
-          },
-          {
-            "company": "opisoft",
-            "title": "BI Solution Analyst",
-            "url": "https://opisoft.com/career/bi-solution-analyst/",
-            "location": "Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "מנתח/ת מערכות BI עבור ארגון רפואי גדול במרכז הארץ\nהתפקיד כולל: הובלת תהליכי ניתוח ואיפיון תוך הבנת צרכים ומתן פתרונות טכנולוגיים מתקדמים, כתיבת מסמכי איפיון למערכות Data, עבודה מול לקוחות עסקיים ועוד.\n– 4 שנות ניסיון כמנתח/ת מערכות BI\n– ניסיון בעבודה עם Tabular\n– ניסיון ב-SQL ומתודולוגיות DWH\n– ניסיון בכתיבת מסמכי אפיון עסקיים, טכניים ופונקציונאליים\n– היכרות כלים כגון: SSIS, SSRS, Pyramid"
-          },
-          {
-            "company": "opisoft",
-            "title": "מפתח/ת Senior Full Stack עבור ארגון רפואי באזור המרכז",
-            "url": "https://opisoft.com/career/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-senior-full-stack-%d7%a2%d7%91%d7%95%d7%a8-%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%94%d7%9e%d7%a8%d7%9b%d7%96/",
-            "location": "Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "ארגון רפואי באזור המרכז מגייס מפתח/ת Senior Full Stack\nהתפקיד כולל: עבודה עם פיתוח מערכות רפואיות מתקדמות מאפס בטכנולוגיות חדשניות, פיתוח לצד ה-Backend וה-Frontend, עבודה בסביבת Startup בתוך ארגון רפואי מוביל,\nפיתוח Microservices ועבודה בסביבות Cloud ו-On Prem.,  עבודה כחלק מצוות טכנולוגי חזק, הובלת תהליכים מקצה לקצה והשפעה ישירה על מוצרים בעלי אימפקט משמעותי בעולם הבריאות ועוד.\nשנתיים ניסיון בפיתוח Full Stack\nניסיון בפיתוח בשפות Python, React ו-TypeScript\nניסיון בעבודה עם Kubernetes וארכיטקטורת Microservices\nניסיון בעבודה בסביבות Cloud ו-On Prem\nניסיון בעבודה עם Amazon Web Services (AWS) ו-Mi"
-          },
-          {
-            "company": "opisoft",
-            "title": "Data Project Manager",
-            "url": "https://opisoft.com/career/data-project-manager/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "ארגון רפואי באזור המרכז מגייס Data Project Manager\nהתפקיד כולל: ניהול פרויקטים בתחום טכנולוגיות הנתונים משלב אפיון הצרכים ועד ליישום, עבודה מול מנהלים, אנליסטים, מפתחים וצוותי IT, שיתוף פעולה עם חברות טכנולוגיה וסטרטאפים, בחינת פתרונות חדשניים והובלת פיילוטים, תרגום צרכים עסקיים לדרישות טכנולוגיות וניהול יעדים, לוחות זמנים, תקציבים ומשאבים ועוד\n– 3 שנות ניסיון בניהול פרויקטים בתחומי הדאטה, הטכנולוגיה או מערכות המידע\n– היכרות עם עולמות DATA, BI, ענן ותהליכי AI/ML\n– ידע בבסיסי נתונים, כלי BI וטכנולוגיות ענן כגון AWS, Azure או GCP\n– ניסיון בהובלת תהליכים מורכבים ובהנעת ממשקים מרובים, לצד תקשורת ב"
-          },
-          {
-            "company": "opisoft",
-            "title": "ארגון רפואי במרכז מגייס מנתח/ת מערכות BI",
-            "url": "https://opisoft.com/career/%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%9e%d7%92%d7%99%d7%99%d7%a1-%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-bi/",
-            "location": "Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "הובלת תהליכי ניתוח ואפיון תוך הבנת צרכים ומתן פתרונות טכנולוגיים מתקדמים, כתיבת מסמכי אפיון למערכות Data, עבודה מול לקוחות עסקיים ועוד.\nשלוש שנות ניסיון כמנתח/ת מערכות BI\nניסיון בעבודה עם Tabular\nניסיון ב-SQL ומתודולוגיות DWH\nניסיון בכתיבת מסמכי אפיון עסקיים, טכניים ופונקציונאליים S2T\nהיכרות עם כלים כגון: SSIS, SSRS, Pyramid\nתואר ראשון/קורס BI רלוונטי בתחום"
-          },
-          {
-            "company": "opisoft",
-            "title": "תוכניתן/ית BI עבור ארגון רפואי מוביל באזור המרכז",
-            "url": "https://opisoft.com/career/%d7%aa%d7%95%d7%9b%d7%a0%d7%99%d7%aa%d7%9f-%d7%99%d7%aa-bi-%d7%a2%d7%91%d7%95%d7%a8-%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%91%d7%90%d7%96/",
-            "location": "Israel",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "ארגון רפואי מוביל במרכז הארץ מגייס תוכניתן/ית BI\nהתפקיד כולל:פתרונות Data מקצה לקצה, פיתוח תהליכי נתונים מורכבים, עבודה בסביבת Cloud מתקדמת, פיתוח ואופטימיזציה של תשתיות נתונים,\nותמיכה בצרכים אנליטיים ועסקיים של הארגון ועוד.\nשנתיים ניסיון בפיתוח BI / Data Engineering\nניסיון מוכח בעבודה עם Databricks\nניסיון בפיתוח באמצעות Python ו-PySpark\nשליטה גבוהה ב-SQL ויכולת כתיבת שאילתות מורכבות\nניסיון בפיתוח תהליכי ETL/ELT"
-          },
-          {
-            "company": "opisoft",
-            "title": "Data, Cloud & AI Product Manager",
-            "url": "https://opisoft.com/career/data-cloud-ai-product-manager/",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "יחידת דאטה ובינה מלאכותית מגייסת מנהל/ת מוצר Data, Cloud & AI.\nהתפקיד כולל: ניהול מוצרי דאטה מורכבים מקצה לקצה משלב האסטרטגיה וה-Roadmap ועד Delivery, הטמעה ומדידת הערך העסקי, בניית Roadmap, ניהול Backlog והגדרת KPI, עבודה בסביבת Agile, עבודה עם צוותי Data, פיתוח, ארכיטקטורה, UX, QA וענן, קידום פתרונות Data, Cloud ו-AI ועבודה מול משרדי ממשלה, ספקים ובעלי עניין מרובים ועוד.\n– ניסיון בניהול מוצר טכנולוגי\n– ניסיון במוצרי Data – Data Platform / Data Lake / DWH / BI / AI\n– הבנה ב־Data Governance, Data Quality וארכיטקטורת נתונים\n– ניסיון עם AWS ו/או GCP\n– ניסיון בארגונים גדולים ומורכבים"
-          },
-          {
-            "company": "opisoft",
-            "title": "BI Project Manager",
-            "url": "https://opisoft.com/career/bi-project-manager/",
-            "location": "Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "ארגון באזור מרכז הארץ מגייס מנהל/ת פרויקטי BI\nהתפקיד כולל: אחריות על הובלת פרויקטי BI מורכבים מקצה לקצה, איסוף וניתוח דרישות, תכנון פתרון וארכיטקטורת נתונים, הובלת צוותי פיתוח ותיאום מול גורמי Business ו-IT ועוד.\n– 4 שנות ניסיון בניהול פרויקטי BI\n– ניסיון באפיון עסקי וטכני של תהליכי Data\n– תואר ראשון רלוונטי\n– יכולת הובלת תהליכים ועבודה מול הנהלה בכירה"
-          },
-          {
-            "company": "opisoft",
-            "title": "IT Project Manager & Systems Analyst",
-            "url": "https://opisoft.com/career/it-project-manager-systems-analyst/",
-            "location": "Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "ארגון בירושלים מגייס IT Project Manager & Systems Analyst\nהתפקיד כולל: ניהול פרויקטים טכנולוגיים בתחום משאבי האנוש, ניתוח צרכים ואפיון מערכות תפעוליות ומערכות BI, הכנת מוק-אפים, עיצוב ובדיקות, עבודה עם מוצרי Microsoft, פתרונות Low-Code / No-Code ופיתוח Full Stack, וניהול הפעילות באמצעות Azure DevOps ועוד\n– 4 שנות ניסיון בניהול פרויקטי מחשוב וטכנולוגיה\n– תואר ראשון במדעי המחשב, הנדסת מחשבים, הנדסת תעשייה וניהול בהתמחות מערכות מידע או ניהול מערכות מידע\n– תואר ראשון בתחום אחר וקורסים מתקדמים במערכות מידע ממוחשבות בהיקף של 300 שעות\n– הנדסאי בוגר מגמת מחשבים או טכנולוגיה"
-          },
-          {
-            "company": "Papaya Gaming",
-            "title": "Business Analyst",
-            "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Description:\nPapaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide.\nDriven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions.\nLocated in the heart of Tel Aviv, we offer a fast-moving environment, a culture of innovation, professional growth, and the opportunity to make a true impact.\nWe're looking for a\nBusines"
-          },
-          {
-            "company": "Papaya Global",
-            "title": "Business Analyst -  Temporary for 3 months",
-            "url": "https://www.comeet.com/jobs/papayaglobal/16.005/business-analyst----temporary-for-3-months/07.771",
-            "location": "Herzliya, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nPapaya Global is a rapidly growing, award-winning B2B tech unicorn with an ambitious mission to revolutionize the payroll & payments industry. With over $400M raised from multiple tier-one investors, our innovative technology provides a comprehensive solution for managing global workforces, encompassing everything from hiring and onboarding to managing and paying employees in over 160 countries.\nWe're looking for a Strategic Business Analyst - someone who takes a complex business question, digs into the data, and comes back with a clear point of view and direction. You'll work clo"
-          },
-          {
-            "company": "Payoneer",
-            "title": "Senior Data Product Manager - Temp position",
-            "url": "https://www.payoneer.com/careers/position/8258564/?gh_jid=8258564",
-            "location": "Herzliya, Tel Aviv District, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "About Payoneer\nFounded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and territories.\nBy taking the complexity out of the financial workflows–including everything from global payments and compliance to multi-currency and workforce management, to providing working capital and business intelligence–we give businesses the"
-          },
-          {
-            "company": "Pecan AI",
-            "title": "Analytics Predictive Analytics Solution Engineer Ramat Gan, Tel Aviv District, Israel",
-            "url": "https://www.pecan.ai/careers/career-job/customer-facing-data-analyst/",
-            "location": "Ramat Gan",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Predictive Analytics Solution Engineer | Pecan AI\nBook a demo\nAnalytics\nPredictive Analytics Solution Engineer\nPecan Ai (View all jobs)\nPecan is an automated AI-based predictive analytics platform. It simplifies and accelerates the process of building and deploying machine learning models in various business use-cases, such as life-time value, Churn, demand forecast and more. Pecan connects to the raw data and completely automates the data preparation, engineering and prepossessing phases, as well as the model training and evaluation lifecycle. It was acknowledged as one of Israel’s 50 most pr"
-          },
-          {
-            "company": "Pecan AI",
-            "title": "Analytics Solution Engineer Ramat Gan, Tel Aviv District, Israel",
-            "url": "https://www.pecan.ai/careers/career-job/solution-engineer/",
-            "location": "Ramat Gan",
-            "experience": "2+ שנות ניסיון",
-            "text_snippet": "Solution Engineer | Pecan AI\nBook a demo\nAnalytics\nSolution Engineer\nPecan Ai (View all jobs)\nPecan is an automated AI-based predictive analytics platform. It simplifies and accelerates the process of building and deploying machine learning models in various business use-cases, such as life-time value, Churn, demand forecast and more. Pecan connects to the raw data and completely automates the data preparation, engineering and prepossessing phases, as well as the model training and evaluation lifecycle. It was acknowledged as one of Israel’s 50 most promising startups two years in a row\nCompan"
-          },
-          {
-            "company": "SimilarWeb LTD",
-            "title": "Data & Solutions Team Lead",
-            "url": "https://job-boards.greenhouse.io/similarweb/jobs/8365427",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "At Similarweb, we are revolutionizing the way businesses interact with the digital world by revealing to them everything that happens online.\nOur unique data and solutions empower over 4,300 customers globally, including industry giants like Google, Meta, OpenAI, to make game-changing decisions that drive their digital strategies.\nIn 2021, we went public on the New York Stock Exchange, and we continue to reach new heights! Come work alongside Similarwebbers across the globe who are bright, curious, practical, and good people.\nWe’re looking for a sharp and driven Data & Solutions Team Lead to j"
-          },
-          {
-            "company": "SimilarWeb LTD",
-            "title": "Senior Data Product Manager",
-            "url": "https://job-boards.greenhouse.io/similarweb/jobs/8505970",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "About Similarweb\nEvery business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.\nFrom websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we've built a strong global foundation while cont"
-          },
-          {
-            "company": "SimilarWeb LTD",
-            "title": "Senior Product Analyst",
-            "url": "https://job-boards.greenhouse.io/similarweb/jobs/7548388",
-            "location": "Tel Aviv, Israel",
-            "experience": "4+ שנות ניסיון",
-            "text_snippet": "About Similarweb\nEvery business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.\nFrom websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we've built a strong global foundation while cont"
-          },
-          {
-            "company": "WalkMe",
-            "title": "Senior Software Engineer - Big Data Platform",
-            "url": "https://jobs.lever.co/walkme/523740d8-98cd-43a2-8c2a-a94fa1c24705",
-            "location": "Tel Aviv",
-            "experience": "6+ שנות ניסיון",
-            "text_snippet": "Industry leader? Well, how about an industry creator?!\n \nWalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stays fragmented across applications, and that fragmentation compounds as AI advances. Traditional training and vendor-provided help leave organizations managing change one application at a time. WalkMe guides people through change, brings AI into the flow of work, automates tasks and shows executives"
-          },
-          {
-            "company": "BigID",
-            "title": "Sr. Data Platform Engineer",
-            "url": "https://bigid.com/company/careers/job-details/8976039002?gh_jid=8976039002",
-            "location": "Tel Aviv",
-            "experience": "8+ שנות ניסיון",
-            "text_snippet": "Who we are:\nBigID is an innovative tech startup that focuses on solutions for data security, compliance, privacy, and AI data management. We're leading the market in all things data: helping our customers reduce risk, drive business innovation, achieve compliance, build customer trust, make better decisions, and get more value from their data.\nWe are building a global team passionate about innovation and next-gen technology. BigID has been recognized for:\nBigID named one of Forbes America's Best Startup Employers 2026 - ranked #15 overall and #1 in Security\nBigID named Hot Company in Artificia"
-          },
-          {
-            "company": "Wix",
-            "title": " Business Analyst - Premium Platform",
-            "url": "https://jobs.smartrecruiters.com/Wix2/744000164785479",
-            "location": "Tel Aviv, Israel",
-            "experience": "3+ שנות ניסיון",
-            "text_snippet": "Wix makes it possible for anyone to succeed online. Since 2006, we’ve grown to around 4,400 employees in 22 countries, launched over 40 products, and serve over 299 million users and their visitors worldwide. At Wix, we push you to innovate and evolve in non-traditional ways. We operate in collaborative, high-performing teams, building cutting-edge products and leveraging AI to redefine how our users create, manage and grow their dreams online.\nAlthough we’re already industry leaders in web creation and business, our work is nowhere near done. Our goal is to become the main engine of the Inter"
-          },
-          {
-            "company": "Nebius",
-            "title": "Senior Site Reliability Engineer (Data Platform)",
-            "url": "https://careers.nebius.com/?gh_jid=5040676101",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "About Nebius:\nNebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\nBuilt by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\nListed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs acro"
-          },
-          {
-            "company": "Guesty",
-            "title": "Data & Information Systems Head of Finance Applications Israel",
-            "url": "https://www.guesty.com/careers-open-positions/co/israel/0D.F6D/head-of-finance-applications/",
-            "location": "Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo,\nBooking.com\n, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across 16 countries"
-          },
-          {
-            "company": "Act Security",
-            "title": "Software Engineer (Data Platform)",
-            "url": "https://jobs.ashbyhq.com/act-security/e27cb891-b723-4401-99e4-2fd80618f2f8",
-            "location": "Tel Aviv",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "BUILDING A NEW FOUNDATION FOR CLOUD SECURITY\n\nThe best security control doesn't detect a bad action. It removes the ability to perform it in the first place.\n\nThat's what Act does. We're an action-centric cloud security company focused on reducing cloud risk by removing excessive and unintended access across cloud environments. As AI is making attacks faster and less predictable, patching and detection can only go so far. So we make sure every identity in the cloud, human or machine, has only the access it actually needs, without turning security into an operational burden.\n\nWe're early-stage,"
-          },
-          {
-            "company": "Kela Technologies",
-            "title": "Data / ML Platform Engineer",
-            "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/data--ml-platform-engineer/2D.37A",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Description:\nKela is a defense technology startup pioneering next-generation command & control and data infrastructure systems. We empower defense organizations with robust, scalable, and secure platforms that integrate diverse sensors and AI to deliver real-time battlefield intelligence. Backed by leading investors, Kela combines Israeli innovation with global mission impact.\nThe Platform as a Service team is Kela's customer-facing engineering function: it delivers customer projects on the Kela platform and turns what it learns into reusable products.\nWe are looking for a\nData / ML Platform E"
-          },
-          {
-            "company": "Kela Technologies",
-            "title": "Field Test & Integration Engineer",
-            "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/field-test--integration-engineer/B7.778",
-            "location": "Tel Aviv-Yafo, Israel",
-            "experience": "לא צוינו שנות ניסיון",
-            "text_snippet": "Description:\nKela is a defense technology startup pioneering next-generation command-and-control and data infrastructure systems. We empower defense organizations with robust, scalable, and secure platforms that integrate diverse sensors and AI to deliver real-time battlefield intelligence. Backed by leading investors, Kela combines Israeli innovation with global mission impact.\nWe are looking for a hands-on, very independent engineer who builds the RF and sensor rigs, installs them on cars and drones, and runs our field tests. You own the hardware side of every field day, from the bench to th"
-          },
-          {
-            "company": "Comblack",
-            "title": "Senior Infrastructure DBA",
-            "url": "https://comblack.co.il/careers/position-26017/",
-            "location": "ירושלים",
-            "experience": "5+ שנות ניסיון",
-            "text_snippet": "Senior Infrastructure DBA - קומבלק comblack\nLinkedIn\nFacebook\nInstagram\nכתובת: דוד בן גוריון 1 בני ברק מגדלי לייף בניין B קומה 33 | 073-2363118    |\nצור קשר\nקריירה\nגיוס עובדים\nתחום:\nמקצוע:\nתחום:\nBI + BIG DATA\nמקצוע:\nאזור:\nגוש דן\nSenior Infrastructure DBA\nחברת Comblack מגייסת DBA תשתיתי/ת בכיר/ה לארגון גדול ויציב במרכז!\nהתפקיד כולל הובלה טכנית, ניהול, הקמה ותחזוקה של מערך בסיסי הנתונים הארגוני בסביבות On-Premise, ענן והיברידיות, אחריות על שרידות וזמינות גבוהה (HA/DR), ניטור ופתרון בעיות ביצועים מורכבות, תכנון מיגרציות לענן ופיתוח אוטומציות תשתיתיות.\nמה אנחנו מחפשים?\n✔️ ניסיון מוכח של לפחות 5–7 "
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "apollo",
-            "title": "Senior Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Senior Data Scientist, Growth",
-            "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Partner Manager, AI Ecosystems",
-            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Application Security Engineer",
-            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Principal Product Builder, Data",
-            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "apollo",
-            "title": "Staff Data Scientist, Fraud ",
-            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
-            "location": "US - Remote",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: US - Remote"
-          },
-          {
-            "company": "Axonius",
-            "title": "Product Security Architect- 9-month temp position",
-            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
-            "location": "United Kindom",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: United Kindom"
-          },
-          {
-            "company": "Amazon",
-            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
-            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
-            "location": "Tel Aviv, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
-          },
-          {
-            "company": "Buildots",
-            "title": "Schedule Integration Specialist Full-time London, UK Read more",
-            "url": "https://buildots.com/careers/E7.67A/",
-            "location": "London, GB",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: London, GB"
-          },
-          {
-            "company": "Cato Networks",
-            "title": "Order Management Specialist - West Coast",
-            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
-            "location": "Portland",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Portland"
-          }
-        ],
-        "final_approved_count": 98
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "skipped_no_ai_key"
-    },
     {
       "timestamp": "2026-12-27T08:52:29.136100+00:00",
       "status": "completed",
@@ -3873,6 +2516,402 @@
           }
         ],
         "final_approved_count": 21
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "skipped_no_ai_key"
+    },
+    {
+      "timestamp": "2026-12-27T13:58:23.925123+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 344,
+        "successful_scrapes": 312,
+        "failed_scrapes": 32,
+        "scrape_methods": {
+          "ats_api": 146,
+          "html": 159,
+          "playwright": 7,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 12,
+          "SPA": 3,
+          "Network exception: SSLError": 2,
+          "HTTP error 400": 1,
+          "429": 10,
+          "HTTP error 491": 1,
+          "Timeout": 1,
+          "Job list could not be read": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [],
+        "failed": [
+          {
+            "name": "Akamai Technologies",
+            "url": "https://jobs.akamai.com/en/sites/CX_1/jobs?location=Israel&locationId=300000000469279&locationLevel=country&mode=location",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "AllCloud",
+            "url": "https://allcloud.io/careers/?_gl=1*1ml028f*_up*MQ..&gclid=Cj0KCQjwlqTRBhCBARIsANrkrxi-r9lXNL7HBAMkHFbW-udh-MBqYMmOMQUHd8ZzZNCAG9DiCEG6HVoaAji-EALw_wcB&gbraid=0AAAAADRW_Gj0TLX6qBwy7JUJcXuKEleRE",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Bluevoyant",
+            "url": "https://www.bluevoyant.com/company/careers",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "Cambium",
+            "url": "https://cambium.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "DRS Rada",
+            "url": "https://www.drsrada.com/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "eBay Israel",
+            "url": "https://jobs.ebayinc.com/search-jobs/Israel",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Engineering Software Lab (ESL)",
+            "url": "https://esl.co.il/careers/",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "Harel",
+            "url": "https://www.harel-group.co.il/careers",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "IAI",
+            "url": "https://jobs.iai.co.il/jobs/",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "Malam Team",
+            "url": "https://www.malamteam.com/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Meta",
+            "url": "https://www.metacareers.com/",
+            "reason": "HTTP error 400"
+          },
+          {
+            "name": "nsKnox",
+            "url": "https://nsknox.net/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Broadcom Israel",
+            "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Cadence Israel",
+            "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "FLEX",
+            "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Dentsu",
+            "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Peax software (EMET group)",
+            "url": "https://peax.co.il/career/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "intel",
+            "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Rafael",
+            "url": "https://career.rafael.co.il/",
+            "reason": "HTTP error 491"
+          },
+          {
+            "name": "Recruitx",
+            "url": "https://www.recruitx.co.il/jobs",
+            "reason": "Network exception: ConnectTimeout"
+          },
+          {
+            "name": "Qualcomm Israel",
+            "url": "https://careers.qualcomm.com/careers",
+            "reason": "Job list could not be read"
+          },
+          {
+            "name": "Mastercard",
+            "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Medtronic",
+            "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "SB0",
+            "url": "https://sb0.tech/",
+            "reason": "SPA opened in a browser, but no job links found"
+          },
+          {
+            "name": "PayPal Israel",
+            "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Sheba hospital",
+            "url": "https://www.sheba.co.il/89400",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "philips",
+            "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "Taldor Consultants",
+            "url": "https://www.taldor.co.il/careers",
+            "reason": "Network exception: SSLError"
+          },
+          {
+            "name": "Walnut",
+            "url": "https://www.walnut.io/jobs/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "Zap group",
+            "url": "https://zapgroup.co.il/careers/",
+            "reason": "Blocked by server (HTTP 403)"
+          },
+          {
+            "name": "upwind",
+            "url": "https://www.upwind.io/careers",
+            "reason": "Blocked by server (HTTP 429)"
+          },
+          {
+            "name": "yael group",
+            "url": "https://yaelgroup.com/jobs/",
+            "reason": "HTTP error 502"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 1634,
+        "unseen_candidates": 462,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 11,
+        "rejected_location_gate": 166,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "apollo",
+          "title": "Senior Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd"
+        },
+        {
+          "company": "apollo",
+          "title": "Senior Data Scientist, Growth",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a"
+        },
+        {
+          "company": "apollo",
+          "title": "Partner Manager, AI Ecosystems",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc"
+        },
+        {
+          "company": "apollo",
+          "title": "Staff Application Security Engineer",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246"
+        },
+        {
+          "company": "apollo",
+          "title": "Principal Product Builder, Data",
+          "page_location": "US - Remote",
+          "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Amazon",
+          "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+          "matched_phrase": "15+ years of hands-on",
+          "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "SerDes IP's Applications Engineering, Architect Engineer",
+          "matched_phrase": "15+yrs of Industry",
+          "url": "https://careers.synopsys.com/job/raanana/serdes-ip-s-applications-engineering-architect-engineer/44408/100672041360"
+        },
+        {
+          "company": "Synopsys Israel",
+          "title": "Applications Engineering, Principal Engineer",
+          "matched_phrase": "at least 15 years of experience",
+          "url": "https://careers.synopsys.com/job/raanana/applications-engineering-principal-engineer/44408/100642008336"
+        },
+        {
+          "company": "Salesforce",
+          "title": "Software Engineering Architect",
+          "matched_phrase": "12+ years of",
+          "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Optomechanics-Thermal Senior Staff Engineer",
+          "matched_phrase": "15+ years of",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Optomechanics-Thermal-Senior-Staff-Engineer_2604880"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Bluevoyant",
+          "url": "https://www.bluevoyant.com/company/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IAI",
+          "url": "https://jobs.iai.co.il/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 0,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Logica-it",
+            "title": "מנתח/ת מערכות תשתית",
+            "url": "https://logica-it.com/jobs/22403/",
+            "location": "ירושלים, Israel",
+            "experience": "6+ שנות ניסיון",
+            "text_snippet": "דרוש/ה מנתח מערכות\nהתפקיד כולל אפיון ותכנון מערכות ושירותים בסביבות On-Prem ובענן AWS, משלב הניתוח ועד העלייה לייצור, במתכונת עבודה היברידית.\nמה בתפקיד?\nניתוח מערכות ושירותי תשתית ותכנון מעבר לסביבת AWS\nזיהוי ואפיון רכיבי תשתית, ממשקים וזרימות נתונים\nתכנון פתרונות אינטגרציה בין מערכות\nכתיבת מסמכי אפיון פונקציונליים וטכניים, HLD ו-LLD\nליווי צוותי פיתוח, בדיקות ו-DevOps עד העלייה לייצור\nעבודה מול צוותי פיתוח, DBA, אבטחת מידע וארכיטקטורה\nדרישות חובה\nלפחות 6 שנות ניסיון בניתוח מערכות בפרויקטים טכנולוגיים מורכבים\nלפחות 5 שנות ניסיון בניתוח מערכות תשתית בארגונים גדולים\nניסיון בעבודה עם AWS\nניסיון בב"
+          },
+          {
+            "company": "Riskified",
+            "title": "Software Engineer ",
+            "url": "https://www.riskified.com/careers/job-description/?gh_jid=8785367002",
+            "location": "Tel Aviv",
+            "experience": "3+ שנות ניסיון",
+            "text_snippet": "About Us\nRiskified empowers businesses to unleash ecommerce growth by taking risk off the table. Many of the world’s biggest brands and publicly traded companies selling online rely on Riskified for guaranteed protection against chargebacks, to fight fraud and policy abuse at scale, and to improve customer retention. Developed and managed by the largest team of ecommerce risk analysts, data scientists and researchers, Riskified’s AI-powered fraud and risk intelligence platform analyzes the individual behind each interaction to provide real-time decisions and robust identity-based insights.\nRis"
+          },
+          {
+            "company": "Palo Alto Networks",
+            "title": "Senior/Principal Cloud Posture Security Researcher - Identity, Data & AI (Cortex Cloud)",
+            "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Cloud-Posture-Security-Researcher---Identity--Data---AI--Cortex-Cloud-_JR-025979-1",
+            "location": "Office - Israel - Tel Aviv, Israel",
+            "experience": "4+ שנות ניסיון",
+            "text_snippet": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work a"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "apollo",
+            "title": "Senior Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Senior Data Scientist, Growth",
+            "url": "https://jobs.ashbyhq.com/apollo/d991e7e2-4e88-45c6-af1e-79c21bf4f27a",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Partner Manager, AI Ecosystems",
+            "url": "https://jobs.ashbyhq.com/apollo/f7ed7508-a6bb-41e5-ab5a-89b72e779adc",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Application Security Engineer",
+            "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Principal Product Builder, Data",
+            "url": "https://jobs.ashbyhq.com/apollo/4eab9f2c-d0d6-4581-a9cf-c83c94f15d16",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "apollo",
+            "title": "Staff Data Scientist, Fraud ",
+            "url": "https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1",
+            "location": "US - Remote",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: US - Remote"
+          },
+          {
+            "company": "Axonius",
+            "title": "Product Security Architect- 9-month temp position",
+            "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8004181003",
+            "location": "United Kindom",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: United Kindom"
+          },
+          {
+            "company": "Amazon",
+            "title": "Principal Analog/Mixed Signal Engineer, Annapurna Labs",
+            "url": "https://www.amazon.jobs/en/jobs/10586201/principal-analog-mixed-signal-engineer-annapurna-labs",
+            "location": "Tel Aviv, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 10: 15+ years of hands-on"
+          },
+          {
+            "company": "Buildots",
+            "title": "Schedule Integration Specialist Full-time London, UK Read more",
+            "url": "https://buildots.com/careers/E7.67A/",
+            "location": "London, GB",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: London, GB"
+          },
+          {
+            "company": "Cato Networks",
+            "title": "Order Management Specialist - West Coast",
+            "url": "https://www.catonetworks.com/careers/careers-post/5079789101?gh_jid=5079789101",
+            "location": "Portland",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Portland"
+          }
+        ],
+        "final_approved_count": 3
       },
       "demoted_false_positives": [],
       "conclusions": "",

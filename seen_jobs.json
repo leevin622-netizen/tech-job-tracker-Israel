@@ -27252,7 +27252,8 @@
     ],
     "discovered_at": "2026-12-22T17:05:59.804278+00:00",
     "about": "",
-    "requirements": "תואר ראשון במדעי המחשב/ הנדסת תוכנה - חובה.\nניסיון של 5 שנים ומעלה בפיתוח תוכנה - חובה.\nניסיון בפיתוח אפליקציות Android ב-Java ו-Kotlin - חובה.\nניסיון בפיתוח אפליקציות Flutter - חובה.\nניסיון בעבודה עם כלי MCP/ Agents/ Gen-AI - חובה."
+    "requirements": "תואר ראשון במדעי המחשב/ הנדסת תוכנה - חובה.\nניסיון של 5 שנים ומעלה בפיתוח תוכנה - חובה.\nניסיון בפיתוח אפליקציות Android ב-Java ו-Kotlin - חובה.\nניסיון בפיתוח אפליקציות Flutter - חובה.\nניסיון בעבודה עם כלי MCP/ Agents/ Gen-AI - חובה.",
+    "closed_at": "2026-12-27T13:54:20.702868+00:00"
   },
   {
     "company": "Ness",
@@ -28321,7 +28322,7 @@
   },
   {
     "company": "Experis (Manpower)",
-    "title": "מפתח תוכנה Real Time Embedded – יוסי",
+    "title": "מפתח תוכנה Real Time Embedded ביהוד",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "תל אביב",
@@ -29219,7 +29220,7 @@
   },
   {
     "company": "Experis (Manpower)",
-    "title": "מהנדס/ת תוכנה Embedded לינוקס – דני",
+    "title": "דרוש/ה מהנדס/ת תוכנה Embedded Linux | יהוד",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "תל אביב",
@@ -33418,5 +33419,72 @@
     "about": "",
     "requirements": "מנתח/ת מערכות בעל/ת 5 שנות ניסיון (מינימום) בעבודה בתכנון וניתוח, בתכנות שפת NATURAL בסביבת מחשב מרכזי (M.F)\nניסיון בעבודה עם בסיס נתונים DB2 - יתרון\nניסיון בעבודה עם TSO/MVS - יתרון\nידע וניסיון בכתיבת תוכניות ריצה JCL - יתרון\nניסיון בעבודה במערכות בנקאיות - יתרון\nבוגר/ת תואר ראשון בתחומים רלוונטיים - יתרון\nהשאירו את הפרטים\nונחזור אליכם בהקדם\nשם מלא\nמייל\nמדינה\nקורות חיים\nקראתי ואני מסכים/ה ל\nמדיניות הפרטיות\nולשמירת קורות החיים שלי במאגר לצורך התאמה למשרות.\nהשאירו את הפרטים\nונחזור אליכם בהקדם\nשם מלא\nמייל\nמדינה\nקורות חיים\nקראתי ואני מסכים/ה ל\nמדיניות הפרטיות\nולשמירת קורות החיים שלי במאגר לצורך התאמה למשרות.\nשליחת קו\"ח\nשליחת קו\"ח",
     "discovered_at": "2026-12-27T12:52:12.628865+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מנתח/ת מערכות תשתית",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22403/",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "NoSQL",
+      "AWS",
+      "SQL Server"
+    ],
+    "about": "התפקיד כולל אפיון ותכנון מערכות ושירותים בסביבות On-Prem ובענן AWS, משלב הניתוח ועד העלייה לייצור, במתכונת עבודה היברידית.",
+    "requirements": "לפחות 6 שנות ניסיון בניתוח מערכות בפרויקטים טכנולוגיים מורכבים\nלפחות 5 שנות ניסיון בניתוח מערכות תשתית בארגונים גדולים\nניסיון בעבודה עם AWS\nניסיון בבניית מתודולוגיות לאפיון וניתוח והטמעתן\nהשכלה רלוונטית במערכות מידע, מחשבים, הנדסה או טכנולוגיה, בהתאם לחלופות המקובלות\nיתרון משמעותי\nניסיון בניתוח מערכות מבוססות Microservices\nהיכרות עם סביבות On-Prem, IIS, תורים ורכיבי AWS\nניסיון עם SQL Server ו-DynamoDB\nניסיון בהגדרת ממשקי REST, SOAP או File Based\nניסיון בכתיבת מסמכי אפיון טכנולוגיים למפתחים\nשליטה ב-draw.io, Visio או Mermaid\nהכשרה בניתוח מערכות או הסמכות בתחום הענן",
+    "discovered_at": "2026-12-27T13:58:23.437385+00:00"
+  },
+  {
+    "company": "Riskified",
+    "title": "Software Engineer ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv",
+    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8785367002",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Java",
+      "TypeScript",
+      "Kotlin",
+      "Scala",
+      "Ruby",
+      "Node.js",
+      "AWS",
+      "Kubernetes",
+      "Kafka"
+    ],
+    "about": "Riskified empowers businesses to unleash ecommerce growth by taking risk off the table. Many of the world’s biggest brands and publicly traded companies selling online rely on Riskified for guaranteed protection against chargebacks, to fight fraud and policy abuse at scale, and to improve customer…",
+    "requirements": "3+ years of hands-on server-side development experience.\nProficiency in at least one modern backend language, such as Scala, Node.js, Ruby, Java or Kotlin, and willingness to work across our stack.\nExperience building and running microservices or distributed systems in production.\nExperience designing APIs or event-driven integrations between services.\nExperience with CI/CD tools and a cloud environment such as AWS.\nPractical experience using AI tools in your development work, and curiosity about new ones.\nAn independent self-learner and strong team player who communicates clearly across teams, with technical and non-technical colleagues.\nB.Sc. in Computer Science, or equivalent education, military training or experience.\nLife at Riskified\nWe are a fast-growing and dynamic tech company with 750+ team members globally. We value collaboration and innovative thinking. We’re looking for bright,…",
+    "discovered_at": "2026-12-27T13:58:23.598978+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Senior/Principal Cloud Posture Security Researcher - Identity, Data & AI (Cortex Cloud)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv, Israel",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Senior-Principal-Cloud-Posture-Security-Researcher---Identity--Data---AI--Cortex-Cloud-_JR-025979-1",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Machine Learning",
+      "LLM"
+    ],
+    "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
+    "requirements": "",
+    "discovered_at": "2026-12-27T13:58:23.879406+00:00"
   }
 ]

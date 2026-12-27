@@ -29325,8 +29325,7 @@
     ],
     "discovered_at": "2026-12-23T14:06:30.011328+00:00",
     "about": "Pagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive…",
-    "requirements": "2 years of proven track record in analyzing data using Python and SQL.\nBachelor's degree in Information Systems Management, Computer Science, or another quantitative discipline.\nExperience with Pandas and NumPy.\nExperience using BI systems, and an understanding of software systems architecture and databases.\nHands-on experience using AI coding tools such as Cursor (or similar) in day-to-day work, and a strong drive to keep learning new AI tools and practices.\nProven track record of handling large, complex datasets while staying detail-oriented and accurate.\nAbility to multitask and prioritize effectively, thriving in high-pressure environments.\nAbility to step outside an existing process and redefine it, and to implement processes where none exist, including automating them.\nExperience building automations, scripts, or AI agents and skills: an advantage.\nExperience with Looker: an advantage.\nOur…",
-    "closed_at": "2026-12-27T12:39:57.737636+00:00"
+    "requirements": "2 years of proven track record in analyzing data using Python and SQL.\nBachelor's degree in Information Systems Management, Computer Science, or another quantitative discipline.\nExperience with Pandas and NumPy.\nExperience using BI systems, and an understanding of software systems architecture and databases.\nHands-on experience using AI coding tools such as Cursor (or similar) in day-to-day work, and a strong drive to keep learning new AI tools and practices.\nProven track record of handling large, complex datasets while staying detail-oriented and accurate.\nAbility to multitask and prioritize effectively, thriving in high-pressure environments.\nAbility to step outside an existing process and redefine it, and to implement processes where none exist, including automating them.\nExperience building automations, scripts, or AI agents and skills: an advantage.\nExperience with Looker: an advantage.\nOur…"
   },
   {
     "company": "wolt",
@@ -33628,8 +33627,32 @@
       "Machine Learning",
       "LLM"
     ],
-    "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
-    "requirements": "",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…",
+    "requirements": "Required Qualifications\n4+ years of experience\nin cloud security research, vulnerability research, or offensive/defensive cloud security.\nBachelor’s degree\nin Computer Science, Software Engineering, or a related field\nor equivalent experience from an IDF technology/cyber unit\n.\nDeep hands-on expertise\nin at least one major cloud platform (AWS, Azure, or GCP), with a strong appetite to explore how cloud services work internally.\nProven experience analyzing\nidentity and access management (IAM)\n, data security risks, or complex\nmulti-step attack paths\nin cloud environments.\nStrong analytical and programming/scripting skills (e.g., Python) for building research labs, automating experiments, validating hypotheses, and analyzing data.\nHigh attention to detail and a pragmatic, outcome-driven mindset you care about delivering accurate, high-impact results in production.\nStrong team player with excellent…",
     "discovered_at": "2026-12-27T13:58:23.879406+00:00"
+  },
+  {
+    "company": "G-stat",
+    "title": "מנתח.ת מערכות בתחום דאטה ואנליטיקה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://g-stat.com/careers/#job-JB-3273",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Qlik",
+      "SSIS",
+      "Informatica",
+      "ETL",
+      "DWH",
+      "SQL Server"
+    ],
+    "about": "אנחנו מגייסים מנתח.ת מערכות BI מנוסה למערך הדיגיטל והדאטה, במחלקת Data & AI של ארגון גדול ומוכר באזור המרכז!תצטרפו לחטיבת טכנולוגיות המשלבת חדשנות, עשייה משמעותית ועבודה עם טכנולוגיות מתקדמות, בהן ענן, בינה מלאכותית ופתרונות דיגיטליים חוצי ארגון. כל זאת לצד סביבת עבודה נעימה, שיתוף פעולה בין צוותים…",
+    "requirements": "תואר ראשון במדעי המחשב, הנדסת מחשבים או הנדסת תעשייה וניהול בהתמחות מערכות מידע – חובה.•\tהכשרה רלוונטית בתחום ה-BI, בדגש על DWH – חובה.\nלפחות 3 שנות ניסיון בניתוח מערכות BI/DWH ובכתיבת מסמכי אפיון פונקציונליים וטכניים – חובה.\nניסיון של 3 שנים לפחות בסביבת DWH – חובה.\nשליטה בכתיבת שאילתות SQL מורכבות, בעבודה מול SQL Server – חובה.\nניסיון באפיון Dashboards ב-Power BI או Qlik Sense – חובה.\nניסיון בפיתוח תהליכי ETL באמצעות Informatica או SSIS – יתרון משמעותי.\nהיכרות עם מתודולוגיית Agile בעולמות ה-BI.\nיכולת עבודה על מספר משימות במקביל, עמידה בלוחות זמנים ותקשורת בין-אישית מצוינת.",
+    "discovered_at": "2026-12-27T19:04:35.596602+00:00"
   }
 ]

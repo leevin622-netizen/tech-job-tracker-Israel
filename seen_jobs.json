@@ -10021,8 +10021,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:04.587267+00:00",
-    "about": "The opportunity Want to make a real difference in the mobile industry? Join Unity Aura's cutting-edge data science team as a Senior Data Scientist and be part of the team that personalizes experiences for over 400 million mobile users worldwide. We're looking for someone who's genuinely excited by…",
-    "requirements": ""
+    "about": "Want to make a real difference in the mobile industry? Join Unity Aura's cutting-edge data science team as a Senior Data Scientist and be part of the team that personalizes experiences for over 400 million mobile users worldwide.",
+    "requirements": "5+ years of hands-on experience as a data scientist or applied ML researcher/engineer\nA builder's mindset: you've taken ML projects from idea to production, across domains and problem types, and you care about what ships\nStrong Python and PyTorch skills, with solid grounding in deep learning theory\nStrong analytical skills and product sense — you can frame a business problem and choose the right ML solution for it, not just the fanciest one\nA track record of being the person others come to: you've guided less experienced teammates and driven projects that spanned more than one person\nYou might also have\nExperience with applied recommender systems, ranking, or ads/marketplace ML\nExperience with large-scale training and serving (distributed training, low-latency inference)\nExperience with GenAI/LLM applications, embeddings, or multimodal models\nFamiliarity with JAX or other ML frameworks beyond…"
   },
   {
     "company": "Ironsource (Unity)",
@@ -12312,7 +12312,8 @@
     "seniority": "lead",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:08.360702+00:00",
-    "requirements": ""
+    "requirements": "Educational background - BS and 3+ years of related experience; Degree in\nElectrical\nEngineering\n.\n3+ years’ experience as\nElectrical\nEngineer\ndesigning\nhigh\nspeed\ndigital or analog\ncircuitry on complex\nhigh\ndensity printed circuit board assemblies including\nEthernet\nswitches, microcontrollers and processors\n3+ years’ experience in working with ODMs\n3+ years of experience in designing\nhigh\ndensity boards with fine pitch components and high density connections. –\nExpertise in\nHigh\nSpeed\ndesigns, Interfaces such as\nDDR\n4,\nPCIe\nGen3/4,\n10G\n/\n25G/ 50G\n/\n100G\nEthernet\n, using medium to\nhigh-\nend CPUs (advantage) –\nGood knowledge of power supply designs, hands on measurement experience - Proven track record leading small teams of design engineers to successfully complete design deliverables - Understanding mechanical and thermal components and their usage in board design is required\nFamiliarity with Cadence Allegro schematics and\nl…",
+    "about": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities."
   },
   {
     "company": "Marvell Israel",
@@ -12336,12 +12337,13 @@
     "referral_type": "הגשה ישירה",
     "location": "Yokneam",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Senior-Staff-Signal-Integrity-Engineer_2605442",
-    "experience": "7+ שנות ניסיון",
-    "min_yoe": 7,
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
     "seniority": "lead",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:08.578624+00:00",
-    "requirements": ""
+    "requirements": "BSc. in Electrical Engineering or Physics with 3+ years or more of experience in high-speed signal integrity challenges.\nA deep understanding of electromagnetic principles - Must\nA deep understanding of signal and power integrity - Must\nKnowledge in 3D extractors such as HFSS -\nMust\nKnowledge in Spice simulations - Advantage\nKnowledge of high-speed lab equipment usage and measurements - Advantage\nKnowledge of Ethernet high-speed standards - Advantage\n&#xa;This role is eligible to participate in Marvell's bonus and equity plans, including a new hire equity grant and annual equity refreshers, ensuring you are rewarded for your contributions and remain invested in the company's long-term success.&#xa;\nAdditional Compensation and Benefit Elements\nWith competitive compensation and great benefits, you will enjoy our workstyle within an environment of shared collaboration, transparency, and inclusivity.…",
+    "about": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities."
   },
   {
     "company": "Marvell Israel",
@@ -13188,13 +13190,13 @@
     "referral_type": "הגשה ישירה",
     "location": "Haifa",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Haifa/Board-Design-Engineer_585359-1",
-    "experience": "7+ שנות ניסיון",
-    "min_yoe": 7,
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:10.056921+00:00",
-    "about": "Job Title Experienced System Engineer Job Description We are looking for an Experienced System Engineer to join our CT R&D team within the DMS department. In this role, you will take a central role in driving system development activities, translating complex system needs into effective solutions,…",
-    "requirements": ""
+    "about": "We are looking for an Experienced System Engineer to join our CT R&D team within the DMS department. In this role, you will take a central role in driving system development activities, translating complex system needs into effective solutions, and collaborating with multidisciplinary teams across…",
+    "requirements": "At least 5+years of experience in System Engineering within a multidisciplinary R&D environment.\nStrong system-level understanding and proven experience working with complex products, preferably within the medical device industry or other highly regulated or technically complex industries.\nExperience working with system requirements, technical specifications, system interfaces, and engineering documentation.\nStrong analytical and technical troubleshooting skills, with hands-on experience in system integration, debugging, and root-cause analysis.\nFluent in English (written and spoken)."
   },
   {
     "company": "philips",
@@ -13527,7 +13529,8 @@
       "Computer Vision"
     ],
     "discovered_at": "2026-12-12T22:56:10.812095+00:00",
-    "requirements": ""
+    "requirements": "We are seeking a researcher with a strong theoretical and hands-on background in optics  and experience applying machine learning, computer vision, and deep learning to imaging problems.\n, demonstrated through academic research or relevant industry experience.\nSolid theoretical knowledge of wave and geometrical optics, diffraction, optical image formation, and light–sensor interactions.\nHands-on experience with optical or electro-optical systems, including experimental setup, measurement, characterization, and analysis.\n2–5 years of relevant research experience in electro-optics, computational imaging, or physics-based imaging, in academia or industry.\nPractical experience applying machine learning, computer vision, or deep learning to imaging problems.\nProficiency in scientific programming and numerical analysis using Python and/or MATLAB, with experience in a deep learning framework such as PyTorch or TensorFlow.\nExperience in computational photography, inverse imaging problems, or joint optimization of optical systems and reconstruction algorithms.",
+    "about": "Samsung Research Israel (SRIL), part of Samsung Electronics (SET), operates at the forefront of technological innovation through its two main hubs: Advanced R&D & Open Innovation. These activities focus on developing cutting-edge technologies to shape the future of Samsung Electronics."
   },
   {
     "company": "Shavit Software",
@@ -14012,8 +14015,8 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-12T22:56:11.753242+00:00",
-    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Product Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition…",
-    "requirements": ""
+    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.",
+    "requirements": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nThe Experience\nThis is a role for someone who can perform offensive security testing at scale, combining deep security expertise with the judgment to direct and improve AI-driven tooling.\n6+ years (Senior) / 8+ years (Lead) hands-on offensive security experience such as pentesting, red teaming, or app/security research, with proven complex engagement delivery.\nDeep, must-have vulnerability knowledge in cloud and web application security: OWASP Top 10+ vulnerability classes, identity/authz attack vectors, and cloud/hybrid attack surfaces.\nHands-on experience using internal AI tools and frontier models to perform or accelerate security testing, not just conceptual familiarity!\nExperience with agentic frameworks, prompt optimization, agent evaluation, or lightweight model fine-tuning.\nFamiliarity with MITRE ATT&CK/ATLAS and offensive AI/ML attack surfaces (prompt injection, agentic privilege abuse)."
   },
   {
     "company": "Salesforce",
@@ -18452,7 +18455,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:19.688755+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's degree or higher in Computer Science, Computer Engineering, Electrical Engineering, or a related technical field.\n5+ years of professional software development experience in complex systems environments.\n3+ years of hands-on software development proficiency in modern C++ (C++14/17/20) or embedded systems programming.\nSolid understanding of object-oriented design, data structures, algorithms, memory management, and multi-threaded programming.\nDemonstrated experience collaborating with hardware teams or working with hardware-near software abstractions (e.g., device drivers, SDKs, ASIC interfaces).\nPreferred Qualifications\nProficiency in Python for test automation, simulation, and developer tooling.\nPractical understanding of computer networking concepts, L2/L3 protocols, and packet-processing architectures.\nExperience with ASIC development workflows, silicon bring-up, or hardware…",
+    "about": "The Cisco Silicon One™ team is pioneering a unified, programmable silicon architecture that powers the world's largest web-scale cloud data centers, AI infrastructure, and service provider networks. Our organization offers a unique engineering environment, combining the global scale, resources, and…"
   },
   {
     "company": "Cisco",
@@ -18466,7 +18470,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:19.951741+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or equivalent practical experience.\n3+ years of experience as a PCB Power Engineer, with a proven track record of designing, delivering, and validating complex power systems.\nStrong experience in PCB Power Simulations\nExperience with Power Distribution Network (PDN) design, decoupling strategies, and PCB Power principles.\nExperience designing high-current, low-voltage power delivery solutions for ASICs, FPGAs, CPUs, or high-performance processors.\nExperience analyzing and optimizing transient response, output voltage ripple, power losses, and loop stability.\nExperience in power sequencing, voltage/current monitoring, telemetry, and fault protection mechanisms.\nExperience with lab power test equipment, including high-bandwidth oscilloscopes, electronic loads, and precision current probes.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18480,7 +18485,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:19.952480+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or equivalent practical experience.\n5+ years of experience as a PCB Power Engineer, with a proven track record of designing, delivering, and validating complex power systems.\nStrong experience in PCB Power Simulations.\nExperience with Power Distribution Network (PDN) design, decoupling strategies, and PCB Power principles.\nExperience designing high-current, low-voltage power delivery solutions for ASICs, FPGAs, CPUs, or high-performance processors.\nExperience analyzing and optimizing transient response, output voltage ripple, power losses, and loop stability.\nExperience in power sequencing, voltage/current monitoring, telemetry, and fault protection mechanisms.\nExperience with lab power test equipment, including high-bandwidth oscilloscopes, electronic loads, and precision current probes.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18497,7 +18503,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:19.952480+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or M.Sc. in Computer Science, Computer Engineering, or Software Engineering from a leading Israeli university with GPA of 85+.\nFluent English Proficiency\nPreferred Qualifications\nBrilliant ambitious and motivated individual, regardless of previous experience\nTeam players who enjoy big challenges\nPeople who can quickly ramp on multiple, interdisciplinary domains",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Cisco",
@@ -18511,7 +18518,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:19.967512+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or equivalent practical experience.\n3+ years of experience as a hardware/board design engineer, with a consistent record of designing and delivering complex hardware projects.\nExperience with lab equipment, board bring-up, hardware characterization, and systematic debugging.\nExperience in power architecture design, including voltage regulation, power distribution, and power sequencing.\nExperience in high-speed, high-density, and multi-layer PCB design\nSolid understanding of high-speed digital interfaces such as PCIe, Ethernet, and SerDes, with a preference for experience with data rates of 25 Gbps and above.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18527,7 +18535,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:19.967512+00:00",
-    "requirements": ""
+    "requirements": "B.Sc./M.Sc. in Electrical Engineering from a top university\n3 +  years of RTL design experience\nFamiliarity with UVM and functional verification methodologies\nPreferred Qualifications\nExperience with MATLAB simulations and bit-exact modeling environments\nFamiliarity with mixed-signal systems and environments\nKnowledge and hands-on experience with Clock Domain Crossing (CDC)",
+    "about": "Join the Cisco Silicon One Front-End Design team, at the core of Cisco’s silicon development. Our engineers cover the full spectrum of chip design: definition, architecture, micro-architecture, RTL design, verification, signoff, and validation."
   },
   {
     "company": "Cisco",
@@ -18543,7 +18552,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:19.974094+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's degree in electrical/computer science/computer engineering/related degree and 3+ years of related experience or Master's in electrical/computer science/computer engineering/related degree and 1+ years of related experience, or PhD in electrical/computer science/computer engineering/related degree + 1 year of related experience.\nExperience in System Verilog/UVM.\nExperience with ASIC design and verification processes, debugging, methodology, and tools.\nExperience in verifying blocks/clusters/full chip level for ASIC.",
+    "about": "The Common Hardware Group (CHG) creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms—like Silicon One—are shaping the technology industry.…"
   },
   {
     "company": "Cisco",
@@ -18579,7 +18589,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:19.983533+00:00",
-    "requirements": ""
+    "requirements": "9+ years of hands-on software development experience, or equivalent practical experience.\nStrong experience with cloud-native architectures, microservices, APIs, and production operations, including designing and operating scalable, reliable distributed systems.\nHands-on experience with SQL and NoSQL databases, message queues, and event-driven architectures.\nExperience with modern software development practices, including CI/CD, observability, and production system integration.\nDemonstrated ability to set technical direction, make architecture decisions, and guide delivery across multiple engineers or teams; strong communication skills to explain trade-offs and build alignment across engineering and product teams.\nPreferred Qualifications\nFull-stack software development experience.\nExperience integrating AI capabilities into production software.\nExperience using AI coding assistants or…",
+    "about": "The Cisco AI Software & Platform Group builds Generative AI solutions that transform Cisco products and customer experiences. The group is also developing offerings that help customers adopt Generative AI responsibly and at scale. Its platforms support Cisco teams and partners across Security,…"
   },
   {
     "company": "Cisco",
@@ -18597,7 +18608,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:20.332920+00:00",
-    "requirements": ""
+    "requirements": "B.Sc or higher degree in Computer Science or a related field\n3+ years of working or academic experience in Software Development\n2+ years of experience in C++ or Embedded Development or Knowledge of ASIC design and familiarity with hardware development processes\nPreferred Qualifications\nExperience in CPP and Python\nAbility to quickly ramp on multiple, interdisciplinary domains\nLove for solving complex problems",
+    "about": "We are excited to announce that the Cisco Silicon One team is undergoing rapid growth, and we are looking for a C++ Software Developer."
   },
   {
     "company": "Cisco",
@@ -18609,9 +18621,12 @@
     "experience": "3+ שנות ניסיון",
     "min_yoe": 3,
     "seniority": "mid",
-    "skills": [],
+    "skills": [
+      "Oracle"
+    ],
     "discovered_at": "2026-12-12T22:56:20.341916+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or Practical Engineering degree in Electrical, Industrial, Electronics, or Mechanical Engineering (or equivalent practical experience).\n3+ years of experience in hardware NPI, product lifecycle management (PLM), or transfer to production within high-tech hardware or semiconductor environments.\nStrong experience leading multi-level electronic BOMs and routing Engineering Change Orders (ECOs) in Oracle Agile PLM or equivalent enterprise PLM systems.\nPractical experience with electronic hardware configuration, revision control, part numbering schemas, and Approved Manufacturer List (AML/AVL) management.\nExperience coordinating Transfer to Production (TTP) and manufacturing release packages with electronics contract manufacturers (EMS).\nKnowledge of Surface Mount Technology (SMT) processes, PCBA assembly, and Design for Manufacturing and Assembly (DFM/DFA) principles.\nExperience supporting high-complexity networking hardware, optical platforms, or ASIC evaluation boards.\nWorking knowledge of ERP system integrations (e.g., SAP, Oracle) with enterprise PLM platforms.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18625,7 +18640,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.347446+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or equivalent practical experience.\n3+ years of experience as a hardware/board design engineer, with a proven track record of designing, delivering, and bringing up complex electronic hardware projects.\nExperience in high-speed, high-density, and multi-layer PCB design.\nExperience designing complex boards incorporating ASICs, FPGAs, or high-performance processors across the full hardware development lifecycle.\nSolid understanding of high-speed digital interfaces such as PCIe, Ethernet, and SerDes, with a preference for experience with data rates of 25 Gbps and above.\nExperience in power architecture design, including voltage regulation, power distribution, and power sequencing.\nExperience with lab equipment, board bring-up, hardware characterization, and systematic debugging.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18639,7 +18655,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.355435+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering, Electronics Engineering, or a related field, or equivalent practical experience.\n3+ years of PCB layout and CAD experience in an R&D environment.\nExperience designing multilayer PCBs for complex electronic products.\nProficiency with PCB design tools such as Cadence Allegro and OrCAD.\nPREFERRED QUALIFICATIONS\nStrong understanding of PCB stack-ups, routing constraints, component placement, and manufacturing requirements.\nExperience working with schematic, mechanical, SI/PI, and manufacturing teams.\nExperience with high-speed interfaces and design constraints, such as SerDes, PCIe, Ethernet, or DDR.\nFamiliarity with signal integrity and power integrity design practices.\nExperience supporting EVB bring-up, lab debug, and board failure analysis.\nExperience with Siemens Xpedition or other PCB CAD tools.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations around the world. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry."
   },
   {
     "company": "Cisco",
@@ -18651,11 +18668,10 @@
     "experience": "לא צוינו שנות ניסיון",
     "min_yoe": null,
     "seniority": "junior",
-    "skills": [
-      "Embedded"
-    ],
+    "skills": [],
     "discovered_at": "2026-12-12T22:56:20.355435+00:00",
-    "requirements": ""
+    "requirements": "B.Sc or M.Sc Electrical/Computer Engineering graduate from leading Israeli Universities with average grades above 85.\nTeam players who enjoy big challenges.\nPeople who can quickly ramp on multiple, interdisciplinary domains.\n​Strong self-discipline, perseverance, and proven ability to execute complex tasks autonomously under tight deadlines.​\nExceptional teamwork and communication skills, with a track record of driving collaborative success in high-pressure environments",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Cisco",
@@ -18669,7 +18685,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.378347+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering\nor a related field.\n5+ years of hands-on experience with\none or more DFT domains\n, such as\nscan insertion, BIST, or boundary scan, silicon debug\n.\nExperience with\nAutomatic Test Pattern Generation (ATPG)\nmethodologies.\nPreferred Qualifications\nStrong ability to\nestablish and refine DFT methodologies\nfrom\ndesign phase to high-volume production\n.\nAbility to\nquickly learn new concepts and adapt to evolving technologies\n.\nExcellent\ncommunication and presentation skills\n.\nStrong attention to detail and\nsystem-level understanding\nof networking and silicon solutions.\nStrong self-discipline, perseverance, and proven ability to execute complex tasks autonomously under tight deadlines.\nExceptional teamwork and communication skills, with a track record of driving collaborative success in high-pressure environments",
+    "about": "Cisco Silicon One is looking for a Senior DFT Engineer to join our team in Israel."
   },
   {
     "company": "Cisco",
@@ -18699,7 +18716,8 @@
     "seniority": "junior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.395058+00:00",
-    "requirements": ""
+    "requirements": "B.Sc or M.Sc Electrical Engineering or Computer Engineering graduate from leading Israeli Universities.\nGPA above 87 (Please attach your grade sheet when applying to expedite the recruitment process).\nYou are an ambitious and motivated individual, who enjoys big challenges and can quickly ramp on multiple domains.",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Cisco",
@@ -18713,7 +18731,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.684276+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or a related field.\n3+ years of hands-on experience with one or more DFT domains, such as scan insertion, BIST, or boundary scan, silicon debug.\nExperience with Automatic Test Pattern Generation (ATPG) methodologies.\nPreferred Qualifications\nStrong ability to establish and refine DFT methodologies from design phase to high-volume production.\nAbility to quickly learn new concepts and adapt to evolving technologies.\nExcellent communication and presentation skills.\nStrong attention to detail and system-level understanding of networking and silicon solutions.",
+    "about": "The Silicon One team creates innovative hardware platforms central to the AI era, powering Cisco’s core Switching, Routing, and Wireless products for organizations globally. Our innovations in silicon, optics, and hardware platforms are shaping the technology industry. We're a global team of…"
   },
   {
     "company": "Cisco",
@@ -18727,7 +18746,8 @@
     "seniority": "junior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.688280+00:00",
-    "requirements": ""
+    "requirements": "B.Sc\n. in Electrical Engineering.\n1-2 years of experience as a Hardware / Board Design Engineer.\nKnowledge of high-speed and multi-layer PCB design.\nPreferred Qualifications\nStrong project management abilities, self-driven, with excellent interpersonal and collaboration skills.\nStrong system orientation with a multi-disciplinary approach and multitasking capabilities.",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Cisco",
@@ -18745,7 +18765,8 @@
       "Selenium"
     ],
     "discovered_at": "2026-12-12T22:56:20.693064+00:00",
-    "requirements": ""
+    "requirements": "Bachelor’s degree in Computer Science, Computer Engineering, or Electrical Engineering and at least 3 years of experience in an engineering role, or a Master's degree.\n3+ years of experience using continuous integration and continuous deployment (CI/CD) practices and tools (e.g., Jenkins, GitLab CI, etc.).\n3+ years of experience coding in C++ or Python.\n3+ years of experience using regression testing tools or frameworks (e.g., Selenium, pytest, etc.).\n3+ years of experience performing both manual and automated software testing.\nPreferred Qualifications\nExperience with quality assurance (QA) processes, testing methodologies, and test automation.\nFamiliarity with various testing scenarios, including performance, functional, stress, and security testing.\nExperience documenting testing processes, adhering to defined procedures and test plans, and reporting test results.\nAbility to effectively…",
+    "about": "products. We encompass thoughtful release process planning and monitoring, detailed testing, and implementing automation through release processes. Part of our everyday work includes ensuring the stability of the development branch and testing supervision. We bridge the gap between our customers…"
   },
   {
     "company": "Cisco",
@@ -18761,7 +18782,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:20.697611+00:00",
-    "requirements": ""
+    "requirements": "•    B.Sc./M.Sc. in Electrical Engineering from a top university\n•    4+ years of experience in the filed\n•    knowledge with UVM and functional verification methodologies\nPreferred Qualifications\n•    Experience with MATLAB simulations and bit-exact modeling environments\n•    Familiarity with mixed-signal systems and environments\n•    Knowledge and hands-on experience with Clock Domain Crossing (CDC)",
+    "about": "Join the Cisco Silicon One Front-End Design team, at the core of Cisco’s silicon development. Our engineers cover the full spectrum of chip design: definition, architecture, micro-architecture, RTL design, verification, signoff, and validation."
   },
   {
     "company": "Cisco",
@@ -18796,7 +18818,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:20.709411+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering\n7\n+ years of technical experience in a large corporate environment\nStrong background in logic design and system-level architecture\nSoftware engineering experience in C++\nSolid understanding of networking principles and protocols\nPreferred Qualifications\nExperience with ASIC-related software such as SDKs, firmware, or low-level system software\nHands-on experience in ASIC development (architecture, design, or verification)\nProficiency\nin Python\nAbility to quickly learn\nnew technologies\nand complex systems\nStrong technical documentation and presentation skills\nHigh attention to detail and a system-level mindset for networking solutions",
+    "about": ". We work in a dynamic environment that combines the scale of a global company with the agility and innovation of a startup."
   },
   {
     "company": "Cisco",
@@ -18814,7 +18837,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:20.709411+00:00",
-    "requirements": ""
+    "requirements": "7+ years of hands-on software development experience, including 2+ years in a technical leadership role.\nProven experience designing, building, and operating scalable, reliable distributed systems.\nStrong experience with cloud-native architectures, microservices, APIs, and production operations.\nHands-on experience with SQL and NoSQL databases, message queues, and event-driven architectures.\nExperience with modern software development practices, including CI/CD, observability, and production system integration.\nPreferred Qualifications\nProven experience managing high-performing, geographically distributed full-stack teams.\nStrong communication and cross-functional collaboration skills.\n“Can-do” attitude, resilience, and the ability to thrive in a dynamic corporate environment.\nFull-Stack Software development experience\nExperience integrating AI capabilities into production software.\nStrong written…",
+    "about": "Cisco Cloud Control group is looking for a Software Engineering Technical Leader to shape the user experience of Cisco Cloud Control."
   },
   {
     "company": "Cisco",
@@ -18828,7 +18852,8 @@
     "seniority": "junior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:20.729755+00:00",
-    "requirements": ""
+    "requirements": "B.Sc or M.Sc Electrical Engineer graduate from leading Israeli Universities with average grades above 85.\nPhysics background.\nBrilliant ambitious and motivated individual, regardless of previous experience.\nTeam players who enjoy big challenges.\nPeople who can quickly ramp on multiple, interdisciplinary domains.\nPreferred Qualifications\nExperience in ASIC package design, including optimizing pinouts, stack-ups, and high-speed routing.\nKnowledge of silicon floor planning, signal integrity (SI), and power integrity (PI) considerations.\nHands-on experience with advanced testing and measurement equipment, including oscilloscopes and TDR/VNA analyzers.\nStrong understanding of high-speed signal design and power distribution networks (PDN).\nExperience in package design.",
+    "about": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens."
   },
   {
     "company": "Cisco",
@@ -18842,7 +18867,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:21.019413+00:00",
-    "requirements": ""
+    "requirements": "A VLSI Design with extensive experience in backend design\nB.Sc./M.Sc. in Electrical Engineering.\nStrong understanding of Place & Route flow.\n7+ years of hands-on experience in a relevant domain\nPreferred/Adva\nntageous Qualifications\nDeep understanding of all aspects of Physical construction and Integration.\nKnowledge in Physical Design Verification methodology LVS/DRC.\nFamiliarity with physical design EDA tools (such as Synopsys, Cadence, etc.).\nGreat teammate, self-learning skills, and ability to work autonomously.\n#li-as6",
+    "about": "Physical Design team within Cisco Silicon One is responsible for the entire backend methodology and flow development from RTL to GDS. This is a critical part of the group leading the development of high-quality VLSI designs."
   },
   {
     "company": "Cisco",
@@ -18858,7 +18884,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:21.022112+00:00",
-    "requirements": ""
+    "requirements": "•    B.Sc./M.Sc. in Electrical Engineering from a top university\n•    4+ years of experience in the filed\n•    knowledge with UVM and functional verification methodologies\nPreferred Qualifications\n•    Experience with MATLAB simulations and bit-exact modeling environments\n•    Familiarity with mixed-signal systems and environments\n•    Knowledge and hands-on experience with Clock Domain Crossing (CDC)",
+    "about": "Join the Cisco Silicon One Front-End Design team, at the core of Cisco’s silicon development. Our engineers cover the full spectrum of chip design: definition, architecture, micro-architecture, RTL design, verification, signoff, and validation."
   },
   {
     "company": "Cisco",
@@ -18872,7 +18899,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:21.027249+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering\nor equivalent practical experience.\n3+ years of experience\nas a hardware/board design engineer, with a strong background in executing complex hardware projects.\nExperience in high-speed and multi-layer PCB design.\nHardware-oriented, with experience in measurements, characterization, and using lab equipment and hands-on experience in PCB bring-up and systematic debugging.\nPreferred Qualifications:\nDemonstrated success in leading multi-disciplinary projects.\nStrong project management abilities, self-driven, with excellent interpersonal skills.\nSystem orientation with a multi-disciplinary approach and multitasking capabilities.",
+    "about": "Our Board Design Team is growing! You’ll collaborate with top industry engineers within the fast-growing Cisco Silicon One group worldwide."
   },
   {
     "company": "Cisco",
@@ -18891,7 +18919,8 @@
       "Git"
     ],
     "discovered_at": "2026-12-12T22:56:21.034648+00:00",
-    "requirements": ""
+    "requirements": "B.Sc or M.Sc in Electrical Engineering, Computer Science, or equivalent\nExperience in PHY/SerDes validation (high‑speed SerDes characterization, link stability, PVT corners)\nand/or other PHY layer of communication systems\nProven ability in system‑level debugging to isolate faults across HW/SW/Silicon\nStrong scripting/programming skills in Python\nor\nC++\nPractical experience with lab instrumentation: oscilloscopes, BERTs, spectrum analyzers\nPreferred Qualifications\nKnowledge of signal processing / communication theory (DSP, modulation, link‑layer communication)\nLinux proficiency, Git, and experience with Jenkins/DevOps automation frameworks\nGUI development experience and database familiarity\nUnderstanding of PCIe and Ethernet standards\nSystem orientation with a multi‑disciplinary approach and strong multitasking capability",
+    "about": "You’ll be joining the post silicon validation team in PHY system group at Cisco Silicon One group as part of the silicon development at Cisco ."
   },
   {
     "company": "Cisco",
@@ -18905,7 +18934,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:21.038528+00:00",
-    "requirements": ""
+    "requirements": "A VLSI Design Engineer with extensive experience in backend design\nB.Sc./M.Sc. in Electrical Engineering or Computer Engineering with relevant background.\n2+ years of hands-on experience in a relevant domain\nStrong understanding of Place & Route flow\nPreferred Qualifications\nDeep understanding of Physical construction and Integration.\nKnowledge of Physical Design Verification methods like LVS/DRC and formal verification.\nExperience with PD CAD and Physical Design EDA tools (e.g., Synopsys, Cadence).\nAbility to support technology adoption and new tool integration.\nGreat teammate, self-learner, and able to work independently.\n#li-as6",
+    "about": "Silicon One is seeking a CAD Engineer to join the Cisco Silicon One Physical Design team."
   },
   {
     "company": "Cisco",
@@ -18921,7 +18951,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:21.038528+00:00",
-    "requirements": ""
+    "requirements": "· B.Sc./M.Sc. in Electrical Engineering from a top university\n· 6+ years of experience in a relevant field\n· RTL design experience\n· Familiarity with UVM and functional verification methodologies\nPreferred Qualifications\n· Experience with MATLAB simulations and bit-exact modeling environments\n· Familiarity with mixed-signal systems and environments\n· Knowledge and hands-on experience with Clock Domain Crossing (CDC)",
+    "about": "Join the Cisco Silicon One Front-End Design team, at the core of Cisco’s silicon development. Our engineers cover the full spectrum of chip design: definition, architecture, micro-architecture, RTL design, verification, signoff, and validation."
   },
   {
     "company": "Palo Alto Networks",
@@ -18948,7 +18979,8 @@
       "Kubernetes"
     ],
     "discovered_at": "2026-12-12T22:56:21.047094+00:00",
-    "requirements": ""
+    "requirements": "Experience: 6+ years of software engineering experience, including deep expertise in backend distributed systems.\nArchitecture Fundamentals: Strong understanding of software engineering architecture fundamentals, with a proven track record designing secure, high-throughput APIs and solving complex system-level bottlenecks.\nBackend Mastery: Strong mastery of at least one backend language (Ruby, Go, Java, or Python) and the ability to ramp up quickly on new technologies.\nFrontend Experience: Solid understanding and hands-on experience with React or Angular (alongside TypeScript).\nAI Mastery: Able to work efficiently within an AI-driven development lifecycle (ADLC) while balancing velocity, quality and security aspects.\nLeadership & Collaboration: Proactive, self-driven communicator who thrives in cross-functional environments and raises the technical bar for the team.\nEducation: B.Sc. in…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -18964,7 +18996,8 @@
       "C++"
     ],
     "discovered_at": "2026-12-12T22:56:21.047094+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nMinimum of 5 years of proven experience as a software engineer.\nDemonstrated experience with multi-threaded development under Windows environments.\nHighly proficient in system-level C++ programming, including C++ 17 and above features.\nStrong attention to detail with high standards for secure coding practices.\nPreferred Qualifications\nExperience in low-level development in kernel mode.\nStrong Windows Networking knowledge, including NDIS, WFP, Filter, Miniport, File System, and Winsock.\nExperience with networking protocols such as TCP/UDP, QUIC, MASQUE, ICE, and Proxy PAC.\nExperience working with undocumented APIs and reverse engineering.\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -18984,7 +19017,8 @@
       "Terraform"
     ],
     "discovered_at": "2026-12-12T22:56:21.304471+00:00",
-    "requirements": ""
+    "requirements": "Our Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at\naccommodations@paloaltonetworks.com\n.\nPalo Alto Networks is an equal opportunity employer. We celebrate diversity in our workplace, and all qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy),…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19003,7 +19037,8 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-12T22:56:21.304471+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\n5+ years\nof professional experience as a Software Engineer.\nWorking knowledge of Rust, C, or C++, or demonstrated experience working professionally with three or more programming languages.\nBSc degree in Computer Science, or equivalent background.\nProven ability to design and deliver complex systems end-to-end.\nStrong algorithmic thinking, including the ability to design efficient solutions under real-world constraints such as scale, latency, and resource usage.\nFamiliarity with CI/CD pipelines and cloud infrastructure.\nAbility to “make things work” beyond writing good code - hands-on, practical, and execution-oriented.\nStrong ownership, communication skills, and a proactive mindset.\nPreferred Qualifications\nProfessional experience with Rust - a significant advantage, though willingness to work in Rust is also relevant.\nExperience integrating AI/ML models into production…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19028,7 +19063,8 @@
       "Selenium"
     ],
     "discovered_at": "2026-12-12T22:56:21.304471+00:00",
-    "requirements": ""
+    "requirements": "Qualifications\n8+ years of experience in software engineering, SDET, or quality engineering roles.\nProven experience designing and building automation frameworks and infrastructure at scale.\nStrong programming skills in Python, TypeScript/JavaScript, Java, C#, or similar languages.\nExperience with cloud-native technologies such as Kubernetes, Docker, and distributed systems.\nExperience with CI/CD pipelines and modern software development practices.\nStrong understanding of software testing methodologies, automation architecture, and quality engineering principles.\nExcellent technical communication, collaboration, and mentoring skills.\nYour Experience\nExperience with AWS and cloud-native SaaS platforms.\nExperience with Infrastructure-as-Code (AWS CDK, Terraform).\nExperience with UI automation frameworks such as Playwright.\nExperience with performance, scalability, and resilience testing.\nKnowledge of…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19049,7 +19085,8 @@
       "Kubernetes"
     ],
     "discovered_at": "2026-12-12T22:56:21.328700+00:00",
-    "requirements": ""
+    "requirements": "8+ years of experience in backend software engineering.\nDeep proficiency in modern backend languages.\nExtensive experience with Kubernetes (K8s) and microservices architecture.\nDeep understanding of both SQL and NoSQL databases, including complex data modeling and performance optimization for massive datasets.\nExpertise in scaling high-availability environments while championing a culture of engineering excellence and continuous operational improvement.\nExperience leading technical projects or mentoring high-performing teams.\nA track record of taking full ownership of production systems and solving high-stakes engineering bottlenecks.\nB.Sc. in Computer Science, Software Engineering, or equivalent practical experience (e.g., alumni of elite technological military units).\nPreferred Qualifications\nExperience in high-scale SaaS or cybersecurity environments.\nDeep proficiency in Go or Python.\nPractical…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19065,7 +19102,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:21.336238+00:00",
-    "requirements": ""
+    "requirements": "Your Experience\nThe ideal candidate will bring proven excellence in at least two of the following core areas:\nStrong Core Engineering: Extensive background in software development and system design, with a proven track record of architecting scalable, high-performance systems from the ground up.\nHands-On AI in Production: 2+ years building real-world AI systems—focusing on LLM pipelines, autonomous agents, and core infrastructure, well beyond basic prompting or productivity tools like Claude and ChatGPT.\nAgentic Transformation: Proven ability to lead engineering teams through the shift from traditional software development to agentic workflows, driving measurable business and architectural impact.\nLeadership & Mindset:\nCross-Functional Leadership: Demonstrated ability to lead complex, cross-team technical initiatives, building strong collaborative partnerships and fostering positive working…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19087,7 +19125,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:21.342524+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nAt least 8 years of hands-on experience with a proven track record as a defensive cybersecurity expert mastering a number of domains (e.g., Threat Hunter, Senior Detection Engineer, Advanced SOC Investigator, Penetration Tester, or Endpoint Security Researcher).\nDeep understanding of the underlying mechanics of modern attacks, persistence mechanisms, and evasion techniques (MITRE ATT&CK).\nSolid software engineering background with proficient, hands-on Python skills for data parsing, tooling, and rapid prototyping, along with proficiency in SQL.\nStrong data-informed analytical mindset, with experience dissecting raw telemetry, logs, and behavioral artifacts to extract high-fidelity detection signals.\nDemonstrated ability to serve as a domain expert alongside non-security technical disciplines (such as Data Scientists and ML Engineers), translating complex security…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19129,7 +19168,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:21.614058+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nExperience:\n7+ years of hands-on experience designing and delivering production-grade machine learning systems and applied data science solutions.\nEducation:\nAdvanced degree (MSc or PhD) in Machine Learning, Computer Science, Electrical Engineering, Physics, Statistics, Applied Mathematics, or a closely related quantitative discipline.\nDeep Learning Expertise:\nProven track record in model design, training, and evaluation, with a focus on advanced transformer architectures across tasks such as text classification, token or span classification, and semantic embeddings.\nStatistical and Algorithmic Rigor:\nDeep theoretical and practical mastery of probability, statistics, and machine learning, with the ability to invent or adapt advanced algorithms to complex, real-world constraints.\nSoftware Engineering Standards:\nStrong proficiency in Python and solid working knowledge of…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19155,7 +19195,8 @@
       "Redis"
     ],
     "discovered_at": "2026-12-12T22:56:21.622059+00:00",
-    "requirements": ""
+    "requirements": "5+/ 8+ years of software engineering experience with a proven track record of delivering robust, high-scale distributed systems.\nServer-Side Mastery: Deep expertise in systems-level programming and modern backend languages (e.g., Go, Python) with a focus on building scalable server-side infrastructure.\nCloud Native Foundations: Extensive experience designing, deploying, and operating large-scale architectures on GCP, AWS, or Azure, including strong knowledge of Kubernetes, Docker and Helm.\nBidirectional Data Flow: Proven ability to architect systems that handle high-concurrency data ingestion and wide-scale data distribution/broadcasting.\nSystemic Problem Solving: Demonstrated experience in profiling, debugging, and optimizing complex distributed systems to eliminate performance bottlenecks.\nInfluence & Communication: Exceptional ability to communicate complex technical concepts to both…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19173,7 +19214,8 @@
       "Tableau"
     ],
     "discovered_at": "2026-12-12T22:56:21.628278+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nMinimum of 5+ years of hands-on experience in a BI, Product Analytics, or Data Analytics role.\nBachelor’s degree in Industrial Engineering, Information Systems, Computer Science, or a related quantitative field.\nAdvanced expertise in building, optimizing, and maintaining scalable Tableau dashboards and visual analytics solutions.\nExpert-level SQL skills and solid data modeling intuition for complex analytical tasks.\nOutstanding cross-functional communication skills to present complex findings to non-technical stakeholders.\nProven track record of independently managing end-to-end BI projects and taking complete ownership of deliverables.\nPreferred Qualifications\nProficiency in Python for basic data manipulation, scripting, or analysis.\nExperience creating AI-assisted prompts or custom workflows for automated data tasks and analytics generation.\nStrong interest or proven…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19195,7 +19237,8 @@
       "Kubernetes"
     ],
     "discovered_at": "2026-12-12T22:56:21.637861+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nExtensive experience building and scaling distributed systems\nStrong backend engineering skills, with ability to work across the full stack\nExperience with data-intensive systems and pipelines\nAbility to design systems that operate reliably at scale\nStrong problem-solving skills and ownership mindset\nExperience mentoring engineers and leading technical initiatives\nPreferred Qualifications\nExperience with public cloud platforms (AWS, GCP)\nFamiliarity with containerization and orchestration technologies (e.g., Docker, Kubernetes)\nProficiency in languages such as Python, or TypeScript\nExperience with modern frontend frameworks like React\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19214,7 +19257,8 @@
       "AWS"
     ],
     "discovered_at": "2026-12-12T22:56:21.637861+00:00",
-    "requirements": ""
+    "requirements": "Education:\nBachelor’s degree in Computer Science, Software Engineering, or a related technical field.\nExperience:\n4+ years of hands-on development experience, including strong proficiency in C++ alongside Java, C#, or Go.\nAI & Innovation:\nA strong passion for AI-driven development.\nCloud Infrastructure:\nExperience with the AWS technology stack.\nCore Technical Skills:\nSolid background in backend server programming (including multithreaded programming and performance tuning).\nSoft Skills:\nExcellent design and analytical skills.\nStrong ability to quickly learn, adopt, and deeply understand new technologies independently.\nA thorough, methodical approach to every task.\nProactive by nature, with an internal drive for excellence and continuous improvement.\nCreative, out-of-the-box thinker.Exceptional interpersonal skills and a true team player.\nWhat will make you stand out from the crowd:\nExperience using AI…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19231,7 +19275,8 @@
       "AWS"
     ],
     "discovered_at": "2026-12-12T22:56:21.904421+00:00",
-    "requirements": ""
+    "requirements": "10+ years of software engineering experience across modern, enterprise-grade technology stacks.\n5+ years of hands-on experience architecting and implementing highly available, fault-tolerant solutions on AWS.\nProven experience in agentic development, including the design and integration of AI-driven autonomous systems.\nProficiency in Python, with practical experience leveraging Python libraries in production environments.\nExceptional executive-level communication skills, with a demonstrated ability to translate complex technical decisions into clear, strategic narratives for senior stakeholders.\nComprehensive understanding of modern CI/CD pipelines and cloud deployment automation, including tooling such as Jenkins and related infrastructure-as-code practices.\nPreferred Qualifications\nProven experience in designing, optimizing, and scaling resilient AWS database solutions across relational and…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19248,7 +19293,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:21.922618+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nStrong experience building and operating AI agents or autonomous systems in production environments.\nHands-on experience with LLMs, agent frameworks, tool use, reasoning systems, retrieval, evaluations, or multi-agent orchestration.\nProven ability to rapidly design experiments, iterate on ideas, and turn research into reliable production systems.\nDeep familiarity with the rapidly evolving AI ecosystem; enthusiasm for continuously experimenting with new models, techniques, architectures, and research directions.\nStrong intuition for identifying which new AI capabilities are production-ready versus hype, and ability to quickly translate frontier advances into practical systems.\nStrong engineering skills, especially in Python and modern AI infrastructure.\nProven ability to own problems end-to-end, from research and prototyping through deployment, scaling, and reliability.\nEn…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19264,7 +19310,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:21.926737+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\n5+ years of hands-on experience in a Senior SOC, Detection Engineering, or Security Architecture role utilizing SIEMs, firewalls, EDR, sandboxes, and SOAR platforms in complex enterprise environments.\nProven mastery of the Detection Engineering lifecycle, including experience with rule testing frameworks, soft-deployment strategies, and continuous tuning.\nDemonstrated experience reviewing and QA-ing detection logic written by others, with the ability to provide constructive optimization feedback.\nExceptional consultative and communication skills, with the confidence to guide enterprise customers through complex architectural and workflow decisions.\nProactive engineering mindset with a track record of designing complex automation playbooks (Cortex XSOAR or similar) based on anticipated threat vectors, not just reactive requests.\nStrong background in incident response,…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19307,7 +19354,8 @@
       "Git"
     ],
     "discovered_at": "2026-12-12T22:56:21.944494+00:00",
-    "requirements": ""
+    "requirements": "Windows & PowerShell Foundations\n: Strong working knowledge of Windows operating systems and PowerShell internals (comfortable developing within the constraints of PowerShell 5.1 / .NET Framework).\nSQL Experience\n: Solid hands-on experience querying and working with relational databases. Comfortable writing queries, extracting or validating migration data, and interacting with databases programmatically via scripts.\nClean Code Advocate\n: Passion for code readability, maintainability, and refactoring. You take pride in making complex code easy to read and understand.\nTesting Mindset\n: Strong grasp of automated testing principles (unit testing, mocking external dependencies, regression testing). While you don't need experience with a specific test runner, you know how reliable software should be tested and are eager to help us establish that practice.\nSecurity Discipline\n: Strong awareness of…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19345,7 +19393,8 @@
       "Git"
     ],
     "discovered_at": "2026-12-12T22:56:21.954554+00:00",
-    "requirements": ""
+    "requirements": "At least 5 years of experience with C++ programming\nCapable and courageous to deep dive into complex areas in the application, analyze them, suggest solutions, and build solution\nProactive, highly motivated individual with a high work ethic and goal-oriented approach\nExcellent design and analytical skills, problem solver / extended troubleshooting capabilities\nEager to own and maintain code at the highest quality and security level, including UT and automation tests.\nTeam player\nAdditional information\nExperienced with development of kernel drivers on Windows - significant advantage.\nExperienced in the cyber industry and in development of Security Products for Windows\nSecurity principles and techniques OWASP / Encryption / Authentication\nExperience with CI/CD tools(Jenkins/Git/Artifactory)\nBSc in computer-science/engineering/Elite unit alumni\nOur Commitment\nWe’re trailblazers that dream big, take…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19388,7 +19437,8 @@
       "NLP"
     ],
     "discovered_at": "2026-12-12T22:56:22.228755+00:00",
-    "requirements": ""
+    "requirements": "Your Experience\nProven Leadership Track Record:\n5+ years of direct engineering management experience, with at least 2–3 years managing other managers or multi-team groups (Group Manager, Director, or equivalent) within complex R&D environments.\nDeep AI/ML & Data Engineering Depth:\nBroad, battle-tested technical expertise across modern AI domains (Generative AI, Agentic architectures, LLMs, NLP, traditional ML) combined with enterprise data engineering paradigms (distributed data processing, streaming, modern data lakehouse architectures).\nMLOps & Platform Scale:\nDemonstrated success designing and operating production-scale MLOps platforms, CI/CD for AI, model registries, automated evaluation benchmarks, and low-latency inference serving.\nCloud Architecture & Infrastructure:\nStrong architectural fluency with major public cloud ecosystems (AWS, GCP, or Azure), containerization (Kubernetes,…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19413,7 +19463,8 @@
       "AWS"
     ],
     "discovered_at": "2026-12-12T22:56:22.241867+00:00",
-    "requirements": ""
+    "requirements": "Your Experience:\nBachelor’s Degree in Computer Science or a related engineering field, or relevant experience from a technology elite unit.\nAt least 4 to 5 years of software development experience.\n3+ years of experience in a backend language such as Python, Go, Node.js, Ruby, or Java.\nExcellent communication skills, with fluency in written and spoken English.\nPreferred Qualifications (Advantages):\nProfessional experience with Python.\nFrontend Experience: Knowledge of modern frontend frameworks (React, Angular, or Vue), TypeScript, and RxJS (along with state management libraries like Redux or MobX) is considered a strong advantage.\nA passion for technology and a desire to learn and understand new things in depth.\nProactive nature with an internal drive for excellence and continuous improvement.\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo.…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19435,7 +19486,8 @@
       "Terraform"
     ],
     "discovered_at": "2026-12-12T22:56:22.250344+00:00",
-    "requirements": ""
+    "requirements": "Your experience:\n4-6 years of experience in SRE roles in production environments at scale\nStrong hands-on experience with Kubernetes and Terraform\nStrong hands-on experience with at least one major cloud platform (GCP or AWS required)\nExperience building and configuring monitoring systems (e.g., Prometheus, Grafana)\nFamiliarity with CI/CD and GitOps tools (GitLab CI, GitHub Actions, Jenkins, Flux)\nProficiency in Python for scripting and automation\nStrong troubleshooting and problem-solving skills with a passion for incident handling\nAbility to work in fast-paced environments with high context switching\nHighly responsive, proactive, and ownership-driven\nStrong collaboration and communication skills\nCurious mindset and eagerness to learn\n#LI-TD11\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19459,7 +19511,8 @@
       "Elasticsearch"
     ],
     "discovered_at": "2026-12-12T22:56:22.258283+00:00",
-    "requirements": ""
+    "requirements": "9+ years of software engineering experience - Must\nExperience in distributed cloud products\nExperienced with a variety of database technologies (Mysql / Cassandra / Google BigQuery Amazon Redshift / ElasticSearch)\nExperience in designing, building and maintaining a scalable server-side application\nExperience with Agentic tools (\nCursor, claude code, codex, opencode)\n- MUST\nBSc in Computer Science or equivalent knowledge or equivalent military experience required\nExperience in Go / Python - an advantage\nExperience with GCP - advantage\nKnowledge of graph databases - advantage\nExperience with Kubernetes/Docker - advantage\nKnowledge of the cyber field - advantage\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19475,7 +19528,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:22.266756+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nA minimum of 3 years of relevant experience in technology, data analytics, generative AI, business intelligence, automation, cybersecurity, software engineering, IT risk and controls, technical implementation, technical consulting, technical program management, or a related technical or technology-focused role.\nBachelor’s degree in Computer Science, Software Engineering, Information Systems, Industrial Engineering, Accounting, another engineering or technical field, or a related quantitative field.\nDemonstrated experience in building, configuring, or operationalizing GenAI or automation solutions.\nSolid understanding of software architecture, data pipelines, SDLC, and system logic. Willingness and ability to learn audit and risk evaluation methodologies. Excellent verbal and written English communication skills, with proven ability to translate complex technical…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19493,7 +19547,8 @@
       "Swift"
     ],
     "discovered_at": "2026-12-12T22:56:22.272795+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nIn-depth knowledge of some Unix-based operating system internals.\nExperience in security research - 3 years at least\nMinimum 2 years of development experience in C/C++.\nDevelopment knowledge in one or more scripting languages.\nAbility to work independently and as a part of a team.\nStrong attention to detail and ability to take initiative.\nPreferred Qualifications\nIn-depth knowledge of macOS internals.\nDevelopment experience in Swift or Objective C.\nExperience with python or Lua scripting languages.\nExperience in reverse engineering - both static and dynamic (arm/x86/64 architectures).\nExploitation experience (either application level security or memory corruptions).\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19519,7 +19574,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:22.284403+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nAt least 5+ years of hands-on software engineering experience focusing on backend or distributed systems.\nCloud Architecture & Scale: Proven track record in designing and building resilient, high-throughput cloud-native applications.\nMicroservices & Event-Driven Systems: Deep expertise in microservices architecture, asynchronous processing, and container orchestration (Kubernetes, Docker, EKS, GKE, or AKS).\nData Stores: Strong experience with relational and NoSQL databases (e.g., PostgreSQL, MongoDB, MySQL) and designing efficient schemas for high-volume event data.\nEducation: B.Sc. in Computer Science, Software Engineering, or equivalent practical experience.\nPreferred Qualifications / Advantage:\nHands-on experience in backend development using Java or Kotlin (with Spring Boot), or Go (Golang)\nHands-on experience integrating with multi-tenant SaaS APIs, webhooks, and…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19538,7 +19594,8 @@
       "GCP"
     ],
     "discovered_at": "2026-12-12T22:56:22.612275+00:00",
-    "requirements": ""
+    "requirements": "You bring 5+ years of experience in backend or systems development. Experience with Python or Go is an advantage.\nYou’ve built distributed, cloud-based systems that are scalable, secure, and high-performing, and you’re comfortable working with AWS, GCP, or Azure.\nYou’re naturally curious and passionate about exploring new technologies and tools, especially in AI and agentic AI, and you love turning emerging ideas into real systems.\nYou’re proactive, take ownership of your work, and constantly strive for excellence and improvement in everything you do.\nYou communicate and collaborate effectively, enjoying close partnerships with multiple engineering teams to design and deliver complete, secure solutions.\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nW…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19575,7 +19632,8 @@
     "seniority": "lead",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:22.624060+00:00",
-    "requirements": ""
+    "requirements": "Your Experience:\nManagement:\n2-3 years of proven experience managing software backend engineering teams.\nAI Domain:\nStrong orientation to AI with practical experience in RAG architectures (e.g., RAG Harness).\nSenior Technical Background:\nProven experience in highly senior individual contributor roles (e.g., Principal or Staff Engineer).\nTechnical Expertise:\nStrong backend background with deep knowledge of Cloud technologies, Databases, and complex system design.\nCore Skills:\nExceptional interpersonal and communication skills, high adaptability, and rapid learning capabilities.\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19594,7 +19652,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:22.632373+00:00",
-    "requirements": ""
+    "requirements": "Your Experience:\nMust have proven experience in building and deploying scaled AI systems in production environments.\n10+ years of software engineering experience with a deep architectural background in scalable server-side applications.\nPassion for coding at the POC level: You still love to get your hands dirty with code, but your focus is on rapid prototyping, evaluating new technologies, and building Proofs of Concept to guide the engineering teams.\nDemonstrated experience designing and integrating Generative AI solutions into enterprise backend architectures, backed by a strong grasp of models, frameworks, and prompting techniques.\nDeep expertise with a variety of database technologies and major distributed cloud platforms (GCP, AWS, Azure)\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19612,7 +19671,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:22.637891+00:00",
-    "requirements": ""
+    "requirements": "Your Experience:\n• Experience: 3+ years of professional software engineering experience delivering clean, maintainable code in a production environment.\n• Proven AI/Automation Impact: Demonstrated experience in at least\none\nof the following areas:\nSupported or led an AI transformation/adoption effort within an engineering team.\nDeveloped and deployed a major AI-powered feature or internal productivity tool.\nBuilt CI/CD workflows or developer tooling that utilizes autonomous AI agents.\n• Collaborative Mindset: Experience building tooling meant for other technical stakeholders (engineers/TPMs) and incorporating user feedback into future iterations.\n• Core Engineering Skills: Solid understanding of software design, API development, and data workflows.\nNice to Have:\nPython Proficiency: Strong experience with Python and its associated libraries or AI frameworks (e.g., FastAPI, LangChain, or similar…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19632,7 +19692,8 @@
       "Terraform"
     ],
     "discovered_at": "2026-12-12T22:56:22.650561+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\n4+ years of hands-on experience in cloud security engineering or CNAPP technical roles across AWS, Azure, or GCP.\nDeep knowledge of CNAPP disciplines, including CSPM, CWPP, CIEM, KSPM, and Cloud Detection and Response (CDR).\nStrong foundation in cloud-native platforms, modern application architectures like Kubernetes, and cloud networking or identity models.\nPractical experience with Infrastructure-as-Code (e.g., Terraform) and integrating security checks into modern CI/CD pipelines.\nStrong communication skills with proven ability to engage cloud security practitioners and executive decision-makers.\nProven track record of managing cross-functional projects and competing priorities in a fast-paced enterprise environment.\nStrong work ethic, organizational discipline, and a high degree of integrity.\nPreferred Qualifications\nExperience collaborating with Product Management or…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19651,7 +19712,8 @@
       "Terraform"
     ],
     "discovered_at": "2026-12-12T22:56:22.657729+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications:\n4+ years of experience with endpoint platforms, including forensics, EDR/SIEM, and incident response systems.\n2+ years of hands-on experience with major cloud platforms (AWS, Azure, GCP) and cloud-native security principles.\nExperience building SOC workflows, supporting incident response, and integrating security tools into enterprise environments.\nExperience with automation, AI tools, scripting, and integrating security technologies in cloud and on-prem environments.\nProven ability to collaborate across functions and execute effectively in complex, fast-paced enterprise settings.\nStrong verbal and written communication skills to engage both technical and executive stakeholders.\nPreferred Qualifications:\nFamiliarity with the broader security operations landscape, including SIEM, XDR, SOAR, and ASM workflows.\nFamiliarity with securing cloud workloads using contextual risk…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19671,7 +19733,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:22.666259+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nIn-depth knowledge of some operating system internals is a must - Knowledge of Linux is an advantage\nDevelopment experience in C/C++/Rust is a must, 3 years at least\nExperience in security research - 3 years at least\nExperience in reverse engineering - both static and dynamic, is a must (x86/64 architectures), 3 years at least\nDevelopment knowledge in some scripting languages is a must - Experience with Python is an advantage\nAbility to work independently and as a part of a team\nStrong attention to detail\nAbility to take initiative\nPreferred Qualifications\nExploitation experience is an advantage (either application-level security or memory corruption)\nFamiliarity with Kubernetes, containers, and cloud workload security.\nExperience leading endpoint security projects across organizational boundaries and teams\nAcademic experience\nPublished security research, conference…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19691,7 +19754,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:22.984998+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\n6+ years of hands-on experience delivering production-grade data science and machine learning solutions.\nProven experience with deep learning and transformer-based models, including model design, training, optimization, and evaluation.\nStrong Python proficiency with solid working knowledge of SQL.\nAdvanced degree (MSc or PhD) in Machine Learning, Computer Science, Electrical Engineering, Physics, Statistics, Applied Mathematics, or a related field.\nDeep expertise in probability, statistics, and machine learning, with the ability to select, adapt, and apply advanced algorithms to real-world problems.\nDemonstrated ownership of end-to-end research POCs, from problem formulation and experimental design to implementation, analysis, and actionable recommendations.\nStrong focus on engineering-quality, production-ready code, with high standards for reliability, scalability, and…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19732,7 +19796,8 @@
       "SQL"
     ],
     "discovered_at": "2026-12-12T22:56:22.999022+00:00",
-    "requirements": ""
+    "requirements": "Your Experience\n7+/ 4+ years of experience QA automation developer\nExperience in one of the following languages – Python (Must)\nExperience with API testing\nExperience with cloud–native technologies like DB, Bucket, SQL, GSUITE (SaaS products)\nExperience with designing, developing, and implementing test/applicative frameworks from scratch\nDeeply passionate about product quality with a mindset focused on continuous improvement\nExperience with Gitlab/Jenkins (Advantage)\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at\naccommodations@paloaltonetworks.com\n.\nPalo…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19756,8 +19821,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:22.999022+00:00",
-    "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
-    "requirements": ""
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…",
+    "requirements": "10+ years experience in backend software engineering\nAt least two years\nhands-on\nexperience building and shipping production-grade\nSaaS or cloud-native\nservices\n(AWS preferred)\nProven ability to\nquickly learn and adapt\nto new technologies, taking on tasks with a proactive,\ncan-do attitude\nand a\nstrong commitment to expanding beyond the comfort zone\nwithin the team’s tech stack—including Python, C++, Go and Typescript (React).\nHands-on proficiency with modern AI-assisted development tools (e.g., Cursor, Claude Code, GitHub Copilot) to accelerate design, implementation, and code reviews, with clear judgment on when to leverage AI.\nExceptional interpersonal skills\nwith the ability to\ncollaborate effectively within a team\nBachelor’s Degree in Computer Science or Engineering related field / technology Elite unit alumni with relevant experience.\nPreferred Qualifications\nExperience with\nPython\n/\nGo/C++\nprogramming…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19820,7 +19885,8 @@
       "Terraform"
     ],
     "discovered_at": "2026-12-12T22:56:23.017106+00:00",
-    "requirements": ""
+    "requirements": "Your Experience:\nEducation/Background: Bachelor’s or Master’s Degree in Computer Science, Software Engineering, or related technical field / IDF elite technology unit alumni.\nProfessional Experience: 10+ years of hands-on software development experience with extensive background in .NET / C# (or Java/Go/Python) within cloud-based microservices environments.\nTechnical Mastery: Passionate about system design, high-quality code, peer code reviews, performance optimization, and challenging the status quo. Deep understanding of cloud architecture patterns, RESTful APIs, asynchronous workflows, and event-oriented design. Proactive by nature with an internal drive for engineering excellence, self-direction, and problem-solving.\nCommunication: Excellent written and verbal communication skills in English with the ability to articulate complex architectural decisions simply.\nPreferred Qualifications:\nEx…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19838,7 +19904,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:23.279464+00:00",
-    "requirements": ""
+    "requirements": "C++ virtuoso - 8+ years of wielding endpoint development skills with mastery, tackling complex performance optimizations, multi-threaded/process challenges while maintaining up-to-speed with latest industry standards\nExceptional debugging skills, capable of unraveling complexities using a variety of tools on various platforms (Windows, MacOS, Linux)\nAdvantage\nChromium champion - Strong understanding of Chromium's internals and a proven track record of contributing to open-source projects\nFamiliarity with web browser fundamentals, including concepts like cookies, sandboxing, and profiles\nExperience working with JavaScript and/or building Chrome extensions\nComprehension of security concepts such as authentication and authorization mechanisms, and experience with security protocols such as OAUTH, OIDC\nResearch pioneer - A passion for delving into low-level systems and OS APIs, translating your…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19857,7 +19924,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:23.284461+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nBachelor's degree or equivalent military experience.\nAt least 5 years of experience in Linux system-level programming.\nExtensive knowledge of Linux internals, or Linux 'under the hood'.\nVery strong system-programming skills in C++.\nStrong debugging skills with various tools on different Linux platforms.\nProven experience with multi-threaded application development.\nPreferred Qualifications\nLinux kernel programming experience.\nExperience with containers, Docker, or Kubernetes.\nFamiliarity with multiple Linux distributions (e.g., RHEL, Ubuntu).\nExperience with software security and/or Linux Security modules (e.g., SecureBoot, SELinux, AppArmor).\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together.\nWe are committed to providing reasonable…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19876,7 +19944,8 @@
       "AWS"
     ],
     "discovered_at": "2026-12-12T22:56:23.288862+00:00",
-    "requirements": ""
+    "requirements": "Education:\nBachelor’s degree in Computer Science, Software Engineering, or a related technical field.\nExperience:\n6+ years of hands-on development experience, including strong proficiency in C++ alongside Java, C#, or Go.\nAI & Innovation:\nA strong passion for AI-driven development.\nProject Leadership:\nProven track record of leading large-scale projects end-to-end, with strong execution, organizational, and stakeholder communication skills.\nCloud Infrastructure:\nExperience with the AWS technology stack.\nCore Technical Skills:\nSolid background in backend server programming (including multithreaded programming and performance tuning).\nSoft Skills:\nExcellent design and analytical skills.\nStrong ability to quickly learn, adopt, and deeply understand new technologies independently.\nA thorough, methodical approach to every task.\nProactive by nature, with an internal drive for excellence and continuous…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -19901,7 +19970,8 @@
       "Kubernetes"
     ],
     "discovered_at": "2026-12-12T22:56:23.288862+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\n5+ years of hands-on software engineering experience, with deep expertise in at least one of the following:\nKotlin/Java, Python, or Go.\nExperience working with different cloud services on at least one major cloud provider (AWS, Azure, GCP).\nProven experience designing and building large-scale, scalable cloud-based applications.\nExpertise in microservices architecture, including technologies like Kubernetes, Docker, GKE, EKS, or AKS.\nExperience with relational or NoSQL databases (e.g., MYSQL, PostgreSQL, MongoDB) and ORMs (e.g., JPA, Hibernate).\nBachelor of Science in Computer Science or equivalent practical experience (e.g., elite software unit in the military).\nPreferred Qualifications\nFamiliarity with CI/CD pipelines and cloud infrastructure automation.\nExperience with big-data architectures and technologies\nExperience with micro-services architectures and technologies\nKnow…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Nvidia",
@@ -19917,7 +19987,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:23.297996+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical, Mechanical or Industrial Engineering and Management, or equivalent practical experience.\nAt least 8 years of experience in data center infrastructure, including at least 3 years as a technical lead or technical manager.\nDemonstrated experience in planning, managing, or running data centers with several megawatts of capacity. Responsible for allocating, using, and maintaining power capacity, ideally covering a total portfolio of at least 10MW.\nExtensive knowledge of data center power systems, including high and medium voltage, UPS, generators, PDUs, busbars, tap-offs, and redundancy setups (N+1, 2N).\nComprehensive knowledge of cooling systems: chillers, CRAH/CRAC, CDU, DLC, and water loops, including experience with high-density racks (100KW and above per rack).\nExperience in managing resource needs, predicting demand, and analyzing power availability.\nExperience with DCIM, CMDB, or Source of Truth platforms like Nautobot, along with asset data management.\nExperience building a new site and bringing it into production (commissioning and handover).",
+    "about": "In Israel, NVIDIA's data centers run AI clusters and lab systems at a scale of tens of megawatts. Upgrading to NVL576, VR, and VRU platforms increases power and cooling density with every generation. We need an On-Site Technical Lead responsible for handling the technical requirements of multiple…"
   },
   {
     "company": "Nvidia",
@@ -20026,7 +20097,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:23.549722+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Computer Science, Software Engineering, or equivalent practical experience.\n5+ years of strong C/C++ software development experience.\nExperience with Linux development tools, debugging, and performance analysis.\nExperience building or debugging multi-layer software systems.\nExperience developing high-performance or low-latency software.\nExperience designing developer-facing APIs, libraries, or software frameworks.\nExperience with compiler, code-generation, or runtime infrastructure.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era…"
   },
   {
     "company": "Nvidia",
@@ -20044,7 +20116,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:23.552985+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or equivalent relevant experience.\n10+ years of experience in complex board design and hardware-system development, preferably across the complete product lifecycle.\nDemonstrated experience leading multidisciplinary projects, technical reviews, architecture decisions, and complex problem-solving activities.\nDeep knowledge of electrical schematics, component selection, advanced multilayer PCB design, and layout implementation.\nStrong experience with high-current power-delivery design and a comprehensive understanding of CPLD/FPGA and RTL implementations.\nExperience developing data-center switches or other high-performance networking systems and taking complex hardware products from concept through high-volume manufacturing.\nProven high-speed design experience with interfaces operating at 25 Gb/s and above.\nExperience defining reusable architectures and driving technical alignment across multiple products.",
+    "about": "Our Hardware team in Israel is looking for a highly experienced System and Board Design Technical Leader to join NVIDIA’s Hardware Switch Group. The team leads the development of networking infrastructure for NVIDIA’s next-generation data centers, focusing on accelerated performance and optimized…"
   },
   {
     "company": "Nvidia",
@@ -20061,7 +20134,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:23.560804+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering (or equivalent experience).\nAt least 8 years of hands-on experience in hardware bring-up, validation, debugging, or product engineering\nExperience using laboratory equipment and applying structured troubleshooting methodologies\nExperience with high-speed interfaces such as Ethernet, PCIe, SerDes, I²C, SPI, or similar technologies and supporting NPI, manufacturing lines, production stabilization, failure analysis, or yield-improvement activities\nFamiliarity with manufacturing processes, test stations, boundary scan, ICT, or functional testing\nExperience working with contract manufacturers, suppliers, or component vendors\nFamiliarity with bug-tracking, failure-analysis, or PLM tools\nExperience developing networking, server, data-center, or high-performance computing hardware",
+    "about": "Our HW team in Israel is looking for an experienced system/board designer to join the Hardware Switch Group. The team leads the development of networking infrastructure for NVIDIA next-generation data centers focusing on accelerated performance while enabling optimized end to end GPU connectivity."
   },
   {
     "company": "Nvidia",
@@ -20075,7 +20149,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:23.560804+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or relevant education or equivalent experience\nAt least 5 years of hands-on experience in a hardware lab environment\nProven experience with lab equipment and board-level debugging\nExperience working with high-speed interfaces (PCIe, Ethernet, SerDes)\nFamiliarity with thermal/mechanical test setups\nExperience with test automation",
+    "about": "Our team in Israel is looking for a Senior Hardware Validation Engineer to join the board design Hardware Team. The team leads the development of networking infrastructure for NVIDIA’s next-generation data centers, focusing on accelerated performance and optimized end-to-end GPU connectivity. We…"
   },
   {
     "company": "Nvidia",
@@ -20089,7 +20164,8 @@
     "seniority": "lead",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:23.793296+00:00",
-    "requirements": ""
+    "requirements": "8+ years experience in software project management or leadership\nExperience in software development over hardware/Silicon products\nExcellent verbal and written communication skills with English proficiency\nExperience with program management tools, preferred AI tools\nExperience in multiple groups coordination\nFamiliarity with SW Agile concept",
+    "about": "NVIDIA Networking BU is looking for Senior Software Program Manager that will be responsible for software programs and projects. The PM should drive planning and execution of FW/SW projects while aligning with corporate priorities and constraints."
   },
   {
     "company": "Nvidia",
@@ -20106,7 +20182,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:23.796810+00:00",
-    "requirements": ""
+    "requirements": "B.Sc/M.Sc or higher in Computer Science, Computer Engineering, or a related field or equivalent practical experience.\n5+ years of software engineering experience building distributed systems, cloud infrastructure, or platform software.\nExperience extending, building, or contributing to Kubernetes-based solutions.\nLeadership experience in open-source communities, such as maintainer, reviewer, approver, SIG/WG leadership, or similar roles.\nExperience designing Kubernetes APIs, authoring KEPs, or driving community proposals through upstream processes.\nExperience with Kubernetes scheduling, networking, Gateway API, workload APIs, or other core Kubernetes subsystems.",
+    "about": "NVIDIA is building the software foundation for the next generation of AI infrastructure. As AI workloads continue to evolve, Kubernetes and the cloud-native ecosystem must evolve with them."
   },
   {
     "company": "Nvidia",
@@ -20125,7 +20202,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:23.800820+00:00",
-    "requirements": ""
+    "requirements": "B.Sc/M.Sc/Phd degree in Computer Science, Computer Engineering, or Electrical Engineering\n2+ years of experience as SW Architect/System Architect\n2+ years of experience as SW developer\nDeep knowledge and experience with C, Python\nExperience with cloud and Data Center networking\nWide knowledge and understanding of networking protocols and common network topologies\nDevelopment experience with networking/security devices – NICs/DPUs/Switches/Routers /Firewalls etc.\nExperience with DPDK, OVS, OVN",
+    "about": "NVIDIA is looking for a passionate and talented SW & System Architect to join our SW Architecture group."
   },
   {
     "company": "Nvidia",
@@ -20143,7 +20221,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:23.803343+00:00",
-    "requirements": ""
+    "requirements": "Build knowledge of the GPU networking software stack and take increasing ownership of well-defined architectural areas.\nB.Sc. or M.Sc. in Computer Science, Electrical Engineering, Computer Engineering, or a related field, or equivalent experience.\n5+ years of relevant software development experience in Linux environments.\nSolid foundational knowledge of computer networking.\nKnowledge in one or more of the following: Ethernet and IP datacenter protocols, management and telemetry protocols, GPU interconnects, Linux kernel or driver development, and network operating systems.\nExperience building prototypes or contributing to system-level architecture and design documents.\nFamiliarity with AI communication libraries or programming models such as NCCL, UCX, MPI, CUDA, or equivalents.\nKnowledge of Kubernetes, containers, or cloud-native infrastructure.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. The GPU Networking Software Architecture team is looking for a Senior Software Architect to help shape software for next-generation AI infrastructure. In this role, you will combine hands-on…"
   },
   {
     "company": "Nvidia",
@@ -20159,7 +20238,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:23.807766+00:00",
-    "requirements": ""
+    "requirements": "Bachelor’s, Master’s, or PhD degree in Computer Science, Electrical Engineering, or equivalent experience.\n5+ years of experience in software architecture, systems engineering, or the development of large-scale, performance-critical systems.\nProven experience defining and delivering end-to-end architectures that span software, hardware, networking, and infrastructure.\nExperience leading complex technical initiatives in a large-scale, multi-functional environment.\nExperience architecting high-performance networking solutions for AI, cloud, data center, or distributed computing environments.\nFamiliarity with NVIDIA networking technologies and the Spectrum-X platform.\nExperience with AI Accelerators and distributed communication patterns, congestion control and/or load balancing.",
+    "about": "NVIDIA is seeking a senior, hands-on End-to-End Architect to define and drive system architecture for next-generation AI and accelerated computing platforms. Join our E2E Architecture group, where we build large-scale solutions that bring together high-capacity communication systems, software,…"
   },
   {
     "company": "Nvidia",
@@ -20177,7 +20257,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:23.811759+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or M.Sc. in Computer Science, Computer/Electrical Engineering, Software Engineering, or equivalent practical experience.\n5+ years of experience in low-level networking, storage acceleration, and systems-level performance tuning in cloud or HPC environments.\nDirect hands-on experience with at least two of the following: DOCA, SPDK, VirtIO, RDMA/RoCEv2, TCP/IP.\nStrong programming proficiency in C, Python, and Linux shell scripting (Bash).\nDeep hands-on experience tuning NVIDIA BlueField DPUs, ConnectX SmartNICs, or custom hardware offload engines.\nProven experience isolating stragglers and tail latency in multi-tenant, cloud-scale environments.",
+    "about": "NVIDIA’s Performance Group is seeking a technical NIC & DPU Performance Research & Analysis Engineer to drive end-to-end performance strategy, characterization, optimization and HW offload accelerations for next-generation network interfaces and Data Processing Units (DPUs)."
   },
   {
     "company": "Nvidia",
@@ -20213,7 +20294,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:24.049449+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or M.Sc. in Electrical or Computer Engineering, or relevant professional experience.\nAt least 2 years of confirmed experience in SoC design, design automation, or methodology development.\nFamiliarity with EDA tools for synthesis, place-and-route, and timing analysis (Synopsys or Cadence flows).\nExperience developing or maintaining SoC design or automation flows.\nKnowledge of timing-related analysis (crosstalk, noise, delay).",
+    "about": "NVIDIA is looking for a dedicated SoC Clocks Design Automation Engineer to join our Networking Silicon team. In this role, you’ll focus on developing and supporting clock-related design flows and methodologies for SoC and networking chips, ensuring efficient and high-quality design implementation.…"
   },
   {
     "company": "Nvidia",
@@ -20232,7 +20314,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.056653+00:00",
-    "requirements": ""
+    "requirements": "8+ years of hands-on data center experience deploying or operating HPC clusters or bringing up AI clusters, including troubleshooting them.\nAdvanced Linux administration, with practical experience in cluster storage and performance optimization.\nBasic TCP/IP networking, cloud and Kubernetes knowledge, and the IT fluency to debug a lab end to end.\nBachelor's degree in computer science, engineering or a related field, or equivalent experience.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era…"
   },
   {
     "company": "Nvidia",
@@ -20251,7 +20334,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:24.059655+00:00",
-    "requirements": ""
+    "requirements": "NVIDIA has been redefining computer graphics, PC gaming, and accelerated computing for more than 25 years.\nM. Sc in Computer Science/Engineering, Electrical Engineering, or equivalent research experience\nAt least 8 years of relevant industry experience\nExperience in working with common ML frameworks, such as PyTorch and TensorFlow\nExperience in optimizing communication algorithms, memory access patterns and communication/computation overlap\nKnowledge/hands-on experience in network fabrics and protocols (NVLink, IB, RoCE)\nExcellent leadership skills with experience driving software-hardware co-design in a cross-functional environment",
+    "about": "NVIDIA has been redefining computer graphics, PC gaming, and accelerated computing for more than 25 years."
   },
   {
     "company": "Nvidia",
@@ -20267,7 +20351,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:24.063179+00:00",
-    "requirements": ""
+    "requirements": "5+ years of experience in a storage company as senior developer or an architect\nExperience with AI applications, training and inference, KV cache, RAG, vLLM, NIMs, etc",
+    "about": "We are looking for a Storage Software Architect to join the architecture group. You will be part of a team that shapes the next generation of storage for AI: training, inferencing, KV cache, RAG and more. Utilizing the best from NVIDIA's network products, DPUs and NICs, working closely with…"
   },
   {
     "company": "Nvidia",
@@ -20286,7 +20371,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:24.067188+00:00",
-    "requirements": ""
+    "requirements": "B.Sc./M.Sc./PhD degree in Computer Science, Computer Engineering, or Electrical Engineering\n5+ years of experience as SW Architect/System Architect and/or SW developer\nDeep knowledge and experience with C, Python\nExperience with cloud and Data Center networking\nWide knowledge and understanding of networking protocols and common network topologies\nDevelopment experience with networking/security devices – NICs/DPUs/Switches/Routers /Firewalls etc.\nExperience with DPDK, OVS, OVN\nExperience with OpenStack/OpenShift and/or Cloud APIs",
+    "about": "NVIDIA is looking for an outstanding passionate and talented Senior SW & System Architect to join our SW Architecture group."
   },
   {
     "company": "Nvidia",
@@ -20305,7 +20391,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:24.069187+00:00",
-    "requirements": ""
+    "requirements": "Hold a B.Sc., M.Sc. or Ph.D. in Computer Science, Electrical or Computer Engineering from a reputable university (or equivalent experience).\nProficient in C/C++ over Linux OS Development.\n8+ years of proven experience as a software engineer.\nKnowledge in Deep Learning frameworks and AI communication libraries (NCCL, UCX, MPI and equivalents).\nExperience in Kubernetes.",
+    "about": "NVIDIA has been defining computer graphics, PC gaming, and accelerated computing for more than 25 years. As a Senior Software Engineer in the GPU Networking Architecture team, you’ll lead advanced development and POC efforts for AI infrastructure solutions. You'll be collaborating with experts…"
   },
   {
     "company": "Nvidia",
@@ -20325,7 +20412,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:24.073727+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or equivalent experience in Computer Science or Software Engineering\n5 years’ experience in modern C++ / C / Rust development\n3 years’ experience in Linux environment and familiarity with development tools\nDeep knowledge of the TCP/IP network stack\nExperience in programming CUDA kernels is an advantage\nFamiliarity with ML frameworks and LLMs",
+    "about": "We are looking for an enthusiastic software engineer to join our AI networking acceleration team, to work on a groundbreaking open-source library, using hardware offloads, GPU Kernels and RDMA network cards. Our product is a performance-oriented low-level infrastructure, crafted to change the way…"
   },
   {
     "company": "Nvidia",
@@ -20343,7 +20431,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.078319+00:00",
-    "requirements": ""
+    "requirements": "5+ years of relevant experience and/or knowledge\nHands-on experience with HW/SW/FW integration and low-level programming (C/C++, kernel, drivers).\nExperience with programmable data planes (P4, eBPF, DOCA SDK, or switch SDKs).\nFamiliarity with NIC firmware scheduling, in-network compute, or congestion management.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era…"
   },
   {
     "company": "Nvidia",
@@ -20361,7 +20450,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.395201+00:00",
-    "requirements": ""
+    "requirements": "At least 5 years proven experience in VLSI, FW or SW design/architectural roles.\nKnowledge/hands-on experience in network protocols - such as InfiniBand, IP, TCP and RoCE.\nKnowledge/experience in network topologies, LLM or DL (research or design).\nArchitectural experience in SW-HW co-design.",
+    "about": "Our technology has no boundaries! NVIDIA is building the world’s most groundbreaking and state of the art accelerated compute platforms for the world to use. It’s because of our work that scientists, researchers and engineers can advance their ideas. We pioneered a supercharged form of computing…"
   },
   {
     "company": "Nvidia",
@@ -20380,7 +20470,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.401664+00:00",
-    "requirements": ""
+    "requirements": "B.Sc, M.Sc, or Ph.D degree in Computer Science, Computer Engineer, or Electrical Engineer.\nAt least 5 years of industry or research experience in computer networks.\nExperience in developing models for simulations, analyzing simulation results and development of optimization algorithms.\nGood knowledge in network protocols - such as InfiniBand, IP, TCP and RoCE and network topologies.\nGood knowledge in Python, C++.\nFamiliarity with HPC environments, routing algorithms, Omnet++ and NS3 simulation environments.",
+    "about": "Our technology has no boundaries! NVIDIA is building the world’s most groundbreaking and state of the art accelerated compute platforms for the world to use. It’s because of our work that scientists, researchers and engineers can advance their ideas. We pioneered a supercharged form of computing…"
   },
   {
     "company": "Nvidia",
@@ -20402,7 +20493,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:24.407756+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's Degree in Computer Science, Engineering, or a related field; or equivalent experience\n5+ years of experience\nKnowledge of HPC and AI solution technologies from CPU’s and GPU’s to high speed interconnects and supporting software\nExperience with job scheduling workloads and orchestration tools such as Slurm, K8s\nExcellent knowledge of Windows and Linux (Redhat/CentOS and Ubuntu) networking (sockets, firewalls, iptables, wireshark, etc.) and internals, ACLs and OS level security protection and common protocols e.g. TCP, DHCP, DNS, etc.\nExperience with multiple storage solutions such as Lustre, GPFS, zfs and xfs. Familiarity with newer and emerging storage technologies.\nPython programming and bash scripting experience, automation and configuration management tools such as Jenkins, Ansible, Gitops\nKnowledge of Networking Protocols like InfiniBand, Ethernet",
+    "about": "NVIDIA is looking for a Senior HPC AI Cluster Engineer to join the Networking clusters solutions HPC/AI Infrastructure team. We are building supercomputers and AI clusters based on groundbreaking technologies. We are looking for a system administrator to be a key player to the most exciting…"
   },
   {
     "company": "Nvidia",
@@ -20421,7 +20513,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:24.412754+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's, Master's, or higher degree in Computer Engineering, Computer Science, Applied Mathematics, or related computing-focused degree (or equivalent experience)\n5+ years of relevant software development experience.\nExperience working with deep learning frameworks like PyTorch and HuggingFace\nExperience profiling and debugging performance at all levels - Python runtime, PyTorch internals, and GPU utilization metrics\nDemonstrated expertise in performance modeling, memory optimization, distributed model execution or GPU execution workflows\nHands‑on experience with NVIDIA profiling tools (Nsight Systems, PyTorch Profiler, custom benchmarking harnesses)",
+    "about": "NVIDIA is hiring exceptional software engineers to build and optimize the core inference infrastructure for large language models. Join the TensorRT‑LLM team - the group defining how generative AI performs at global scale on NVIDIA GPUs. We’re looking for engineers who love squeezing every drop of…"
   },
   {
     "company": "Nvidia",
@@ -20438,7 +20531,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:24.418760+00:00",
-    "requirements": ""
+    "requirements": "Work in an intense environment and control multi-discipline expertise\nB.Sc. in Electrical Engineering (or equivalent experience)\n5+ years of experience\nExpert level proficiency with time domain analysis and tools.\nHigh level proficiency with electromagnetic tools (such as Ansys EM, CST, etc.)\nExperience in Lab measurements including VNA & TDR.\nAbility to work in an intense environment and control multi-discipline expertise.\nExperience with MATLAB, Python, and C.",
+    "about": "NVIDIA has continuously reinvented itself over two decades. Our invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI - the next era of computing. NVIDIA…"
   },
   {
     "company": "Nvidia",
@@ -20472,7 +20566,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.429026+00:00",
-    "requirements": ""
+    "requirements": "Academic degree in computer science, electrical engineering, or related field. Candidates with equivalent work experience will also be considered.\nDemonstrated experience of 5+ years in product security, firmware security, or security research, including hands-on work with embedded or firmware codebases.\nExperience defining security policy models — authorization schemes, RBAC, and administrative role separation — including how policy is expressed, enforced, and administered in production.\nFamiliarity with applied cryptography (including secure boot, code signing, and attestation), threat modeling, common attack vectors, and mitigation techniques.\nExperience with hardware/software interfaces in networking devices — register and MMIO programming models, DMA, mailbox and doorbell mechanisms, PCIe configuration and management interfaces, and the firmware that drives them.\nExperience with hardware roots of trust and hardware-enforced isolation (MPU/MMU, secure enclaves, fuse/OTP-based provisioning) in SoCs or ASICs.\nHands-on experience with networking software — device drivers, control plane, management interfaces, or embedded network operating systems — and an understanding of how these components interact with firmware.\nFamiliarity with high-scale deployment, the data center security ecosystem and its operational challenges.",
+    "about": "NVIDIA Networking product security team is looking for an outstanding technical security architect with hands-on experience to help us improve the security posture of NVIDIA networking products. In this role you will partner with firmware, hardware, and architecture teams on the security…"
   },
   {
     "company": "Nvidia",
@@ -20489,7 +20584,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:24.434884+00:00",
-    "requirements": ""
+    "requirements": "Work in an intense environment and control multi-discipline expertise\nB.Sc. in Electrical Engineering (or equivalent experience)\n5+ years of experience\nExpert level proficiency with EM tools (such as Ansys EM, CST, etc.).\nFamiliarity with high-speed I/O design concepts including clock generation, transmitter & receiver design, and equalization schemes.\nExperience in Lab measurements including VNA & TDR experience, interface timing budgets, and system modeling.\nAbility to work in an intense environment and control multi-discipline expertise.\nExperience with MATLAB, Python, and C.",
+    "about": "NVIDIA has continuously reinvented itself over two decades. Our invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI - the next era of computing. NVIDIA…"
   },
   {
     "company": "Nvidia",
@@ -20508,7 +20604,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:24.712892+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or M.Sc. in Electrical Engineering, Computer Engineering, or a related discipline, or equivalent practical experience.\n5+ years of experience in ASIC/SoC design, integration, or verification, including substantial hands-on responsibility for low-power design and sign-off.\nStrong expertise in IEEE 1801 UPF and hands-on experience with Synopsys VC LP, including violation analysis, debugging, and closure at block or full-chip level.\nProficiency in Verilog/SystemVerilog and the ability to debug interactions between RTL, power intent, and implementation.\nStrong Python and Tcl programming skills, with experience building and maintaining EDA automation in Linux and version-controlled environments.\nPractical experience developing LLM-based agents or tool-connected AI workflows, including integrating engineering tools and evaluating generated outputs.",
+    "about": "The complexity of the chip has greatly increased over the years. We are now packing tens of billions of transistors in a chip to meet the growing computing demand in a footprint that is responsible to our environment. The NVIDIA System-On-Chip (SOC) group is looking for a top ASIC Engineer with a…"
   },
   {
     "company": "Nvidia",
@@ -20544,7 +20641,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:24.712892+00:00",
-    "requirements": ""
+    "requirements": "7+ years of actual design experience in chip design\nProficiency in at least one scripting languages like python, bash, tcl.\nPassion for quality. Experience with delivery to physical design, emulation, firmware and other customers",
+    "about": "The complexity of the chip has greatly increased over the years. We are now packing tens of billions of transistors in a chip to meet the growing computing demand in a footprint that is responsible to our environment. The NVIDIA System-On-Chip (SOC) group is looking for a top ASIC Engineer with a…"
   },
   {
     "company": "Nvidia",
@@ -20576,7 +20674,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:24.728214+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's or Master’s degree in Computer Science or equivalent experience\n8+ years of proven experience in the field\nEagerness to learn new technologies and constantly improve your expertise",
+    "about": "NVIDIA seeks a highly motivated senior AI cloud Software architect to join our team in Israel. Work on innovative technologies shaping the future of AI and cloud. We are developing RDMA Transport protocols within the Networking software architecture team at NVIDIA. Efficient and fast communication…"
   },
   {
     "company": "Nvidia",
@@ -20593,7 +20692,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:24.728214+00:00",
-    "requirements": ""
+    "requirements": "At least 5+ years of hands-on STA experience.\nExperience in Prime Time and signoff methodologies.\nAI prompting experience.\nExperience in Linux environments.\nExperience with data collection and analysis.",
+    "about": "NVIDIA is looking for best-in-class Physical Design Engineers to join our outstanding Networking Silicon engineering team, developing the industry's best high-speed communication devices, delivering the highest throughput and lowest latency! Come and take a part in designing our groundbreaking and…"
   },
   {
     "company": "Nvidia",
@@ -20609,7 +20709,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:24.736229+00:00",
-    "requirements": ""
+    "requirements": "BSc in Electrical Engineering or Computer Engineering, or equivalent experience, with a minimum of 5 years of relevant industry work experience\nProven experience in Front end integration and RTL build\nPrevious experience working with connectivity tools\nPrevious experience in verification is an advantage\nPrior experience in RTL build automation is a plus",
+    "about": "We are seeking a Senior RTL Integration Engineer for the NIC Silicon group. Join our team at NVIDIA's Networking business unit and be part of the innovative build and implementation of the next generation Network Adapter Silicon chips. Contribute to the development of powerful communication devices."
   },
   {
     "company": "Nvidia",
@@ -20627,7 +20728,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.736229+00:00",
-    "requirements": ""
+    "requirements": "BS, MS, or Ph.D. in Computer Science, Electrical Engineering, or related field, or equivalent experience; Ph.D. preferred.\n5+ years of experience.\nProven experience building agentic systems, LLM integrations, RAG pipelines, or workflow orchestration in production.\nExperience with PQC migration, cryptographic inventory, or crypto-agility programs.\nData science experience on large-scale networking and security telemetry: anomaly detection, behavioral analytics, or risk scoring.\nLLM fine-tuning expertise or open-source/research contributions in AI and security intersection.",
+    "about": "NVIDIA's Networking AI Platforms Security group is redefining how security operates at scale by embedding AI at the core of its detection, defense, and engineering workflows. We are seeking a Senior Security Architect to design, build, and deploy intelligent AI agent systems tackling NVIDIA's most…"
   },
   {
     "company": "Nvidia",
@@ -20644,7 +20746,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:24.978228+00:00",
-    "requirements": ""
+    "requirements": "3+ years of relevant experience in RTL/logic design\nExperience taking a design from micro-architecture specification through verification and physical implementation\nFamiliarity with design quality tooling (lint, CDC/RDC, formal, synthesis)\nExperience with PLL/clock generator integration and clock tree constraint development with backend teams",
+    "about": "The complexity of the chip has greatly increased over the years. We are now packing tens of billions of transistors in a chip to meet the growing computing demand in a footprint that is responsible to our environment. The NVIDIA System-On-Chip (SOC) group is looking for a strong RTL Design Engineer…"
   },
   {
     "company": "Nvidia",
@@ -20661,7 +20764,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:24.990039+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Software Engineering / Computer Science / related field or equivalent work experience will be considered as well\n10+ years of experience as a Software Engineer, including experience with C programming\nExperience with Embedded/ RT Embedded systems\nStrong analytical skills, deep knowledge of algorithms and proficiency with data structures\nPrevious experience with Ethernet Switching or Routing protocols",
+    "about": "NVIDIA is looking for an excellent Software Engineer for the Switch SDK Group. You will join the SDK group and take our product to next level, working closely with various other design and architecture teams and gain a deep understanding of NVIDIA’s products and technologies. NVIDIA has been…"
   },
   {
     "company": "Nvidia",
@@ -20679,7 +20783,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:24.993038+00:00",
-    "requirements": ""
+    "requirements": "2+ years of proven experience developing firmware for embedded systems.\n2+ years of experience with C/C++ in Real-Time Embedded system. Preferably C.\nBS in Computer Science / Computer Engineering / Electrical Engineering or equivalent experience.\nProven expertise with Networking protocols (at L2, L3, L4 layers).\nFamiliarity with ASIC development processes and code executions on FPGA.\nPrevious experience working with Networking Products like Network Adapters/Switches",
+    "about": "NVIDIA has been elevating computer graphics, PC gaming, and accelerated computing for more than 25 years. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. As an NVIDIAN, you’ll be immersed in a diverse, encouraging environment where everyone is inspired…"
   },
   {
     "company": "Nvidia",
@@ -20699,10 +20804,12 @@
       "Docker",
       "Kubernetes",
       "Deep Learning",
-      "Linux"
+      "Linux",
+      "Oracle"
     ],
     "discovered_at": "2026-12-12T22:56:24.995037+00:00",
-    "requirements": ""
+    "requirements": "B.sc in Computer Science, Electrical Engineering or related field or equivalent experience\n8+ years of experience designing and operating large scale compute infrastructure.\nExperience with job schedulers such as IBM/Platform LSF, SGE, SLURM, Marathon, Chronos.\nGood experience providing compute services using a public cloud (AWS, Azure, Google Cloud)\nKnowledge of and/or experience deploying PaaS microservices – Docker, Docker Swarm, Kubernetes\nPrior experience managing large-scale Kubernetes deployment in production.",
+    "about": "We are now looking for a Senior HPC Site Reliability Engineer to join our mission and continue improving our HPC infrastructure. A meaningful part of NVIDIA’s strength is our unique and advanced development tools and environments that enable our incredible pace of innovation. We are looking for…"
   },
   {
     "company": "Nvidia",
@@ -20718,7 +20825,8 @@
       "Deep Learning"
     ],
     "discovered_at": "2026-12-12T22:56:24.998562+00:00",
-    "requirements": ""
+    "requirements": "Hold a M.Sc. or Ph.D. in Computer Science, Electrical or Computer Engineering from a leading university (or equivalent experience).\n5+ years of industry experience (or equivalent) in system architecture, AI systems architecture, scaling of AI, Parallelism of AI frameworks, or deep learning training workloads.\nHave experience and passion for system architecture, CPU/GPU/memory/storage/networking.\nKnowledge in Deep Learning frameworks and AI communication libraries (NCCL, UCX, MPI and equivalents).",
+    "about": "NVIDIA has been defining computer graphics, PC gaming, and accelerated computing for more than 25 years. With an outstanding legacy of innovation, driven by phenomenal technology, and extraordinary people, NVIDIA is looking for a strong technical senior architect to join us in shaping the future.…"
   },
   {
     "company": "Nvidia",
@@ -20734,7 +20842,8 @@
       "Git"
     ],
     "discovered_at": "2026-12-12T22:56:25.002564+00:00",
-    "requirements": ""
+    "requirements": "BSc degree in Electrical Engineering\n10+ years hands-on pre silicon design experience\nChip design experience combined with hands-on AI tool usage - you've used AI to solve real engineering problems\nExperience with CI/CD for hardware development (Git, GitLab, or equivalent)",
+    "about": "The Chip Design Methodologies team is responsible for establishing ASIC design methodologies, developing shared code, providing design guidance, and driving the adoption of new technologies. The team plays a key role in ensuring chip design teams operate efficiently and adhere to best practices. We…"
   },
   {
     "company": "Nvidia",
@@ -20750,7 +20859,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:25.004565+00:00",
-    "requirements": ""
+    "requirements": "5+ years of validated experience in ASIC Verification\nKnowledge in HDL (Verilog/VHDL)\nKnowledge in Mixed Signals, Analog, and Behavioral Models for Verification.\nKnowledge in Chip boot and Infrastructures.",
+    "about": "NVIDIA is looking for best-in-class Senior Chip Design Verification Engineers to join our outstanding Networking Silicon engineering team, developing the industry's best high speed communication devices, delivering the highest throughput and lowest latency! Come and take a significant part in…"
   },
   {
     "company": "Nvidia",
@@ -20784,7 +20894,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:25.222145+00:00",
-    "requirements": ""
+    "requirements": "As a Senior Software Engineer at NVIDIA, you will part of a group of firmware verification engineers, using your expertise in C++ and Python in an Agile methodology.\nB.Sc degree or equivalent experience in Computer Science, Computer Engineering, or Electrical Engineering\n5+ years of relevant overall professional experience\nProficient knowledge of C++, Python.\nExperience with Embedded SW development.\nKnowledge of network protocols.",
+    "about": "NVIDIA is looking for an excellent Software Engineer to join the InfiniBand Switch and NVLink FW group in Tel-Aviv / Raanana.  As the team member, you will be part of a major development effort for the next-generation networking products. The verification team develops cutting-edge networking…"
   },
   {
     "company": "Nvidia",
@@ -20801,7 +20912,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:25.228394+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or M.Sc. in Computer Science or Electrical Engineering or equivalent experience.\n5+ years of experience in each of the following areas: Software development in C/C++, Networking protocols, Linux environment.\nExperience with low latency acceleration and performance improvement.\nExperience with Linux user space/driver/kernel development.\nDeep knowledge and understanding of TCP/IP stack.",
+    "about": "Are you ready to help build next generation solutions for High-Performance Web Servers and Proxy Servers, Content Delivery Networks, Financial Service market's High-Frequency Trading (HFT) platforms, High-Performance Disaggregated Storage? NVIDIA is looking for an Excellent Senior Software Engineer…"
   },
   {
     "company": "Nvidia",
@@ -20815,7 +20927,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:25.228394+00:00",
-    "requirements": ""
+    "requirements": "Relevant certifications such as Registered Communications Distribution Designer (RCDD) or Data Center Design Consultant (DCDC) or equivalent experience.\n8+ years of proven experience in a data center design and engineering role.\nDemonstrated experience with architectural drawings and the generation of scopes of work for low voltage contractors\nFamiliarity with OSI-ISO model, switching and routing protocols, IPv4 / IPv6 addressing, and common TCP/IP protocols.\nExperience with next-generation data center architectures and technologies.\nFirst-hand data center operations experience.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era…"
   },
   {
     "company": "Nvidia",
@@ -20831,7 +20944,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:25.228394+00:00",
-    "requirements": ""
+    "requirements": "3+ years of confirmed experience in chip design\nProficiency in at least one common scripting languages like perl, python, bash, Tcl.\nPassion for quality. Experience with delivery back to RTL, to physical design, and other customers",
+    "about": "Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best…"
   },
   {
     "company": "Nvidia",
@@ -20849,7 +20963,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:25.236920+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. or above in Computer Science, Computer Engineering, or a related field, or equivalent experience.\n5+ years of hands-on experience in software engineering, with demonstrated ownership of production systems from design through deployment.\nCurrent, practical knowledge of how to build systems around AI models: agent loops, tool interfaces, context retrieval and management, and common failure modes.\nExperience writing hardware simulation software — network, system, or architectural simulators, models, or testbenches.\nNetworking experience — protocols, fabrics, switching, or RDMA — and experience working alongside silicon, systems, or architecture teams.\nHands-on experience building or fine-tuning LLMs or other generative models.",
+    "about": "NVIDIA is at the forefront of the AI revolution, delivering brand new accelerated compute platforms for global impact. Our Network Architecture group is seeking a talented and motivated Sr. Software Engineer to build the agentic workflows that our architects use in their daily work. The software at…"
   },
   {
     "company": "Nvidia",
@@ -20866,7 +20981,8 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-12T22:56:25.236920+00:00",
-    "requirements": ""
+    "requirements": "Academic Background: B.Sc./M.Sc. in Electrical Engineering, Computer Engineering, or a related technical field, or equivalent practical experience.\nCore Synthesis Experience: 3+ years of hands-on experience in VLSI synthesis flows, with deep, proven expertise in Synopsys Fusion Compiler or\nTechnical Skills: Strong proficiency in Tcl or Python scripting within a production-level CAD/EDA environment.\nFamiliarity with synthesis, place and route, STA EDA tools from Synopsys (DC/FC/PT), Cadence (\nExperience in methodology definition / flow ownership of synthesis / Place and Route/ STA steps is an advantage.",
+    "about": "Join NVIDIA’s powerful Networking Silicon engineering team as a Synthesis Senior CAD Engineer! In this pivotal role, you'll be at the forefront of developing the industry’s advanced high-speed communication devices, delivering outstanding efficiency and minimal latency. This is your chance to…"
   },
   {
     "company": "Nvidia",
@@ -20903,7 +21019,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-12T22:56:25.247095+00:00",
-    "requirements": ""
+    "requirements": "B.SC./ M.SC. in Electrical Engineering/Computer Engineering (or equivalent experience).\nYou should have at least 5+ years of hands-on Full-chip layout and Physical Verification experience, demonstrating your proven expertise.\nProficiency using Python, Tcl, Shell, Make scripting.\nExperience in Linux environments.\nFamiliarity with physical build EDA tools, including Synopsys (ICC2/FC) and Cadence (Innovus).\nFamiliarity with Physical Verification tools: Synopsys (ICV), Siemens (Calibre)\nExperience with data collection and analysis\nExperience in methodology definition / flow owner of Full-chip / Place and Route",
+    "about": "NVIDIA is looking for best-in-class Physical Design Engineers to join our outstanding Networking Silicon engineering team, developing the industry's best high-speed communication devices, delivering the highest throughput and lowest latency! Come and take a part in designing our groundbreaking and…"
   },
   {
     "company": "Nvidia",
@@ -20919,7 +21036,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:25.468621+00:00",
-    "requirements": ""
+    "requirements": "Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a closely related field (or equivalent experience).\n8+ years of proven experience in SOC verification.\nProficiency in verification methodologies, including crafting reusable verification components.\nProficiency in Object-Oriented Programming with SystemVerilog.\nProficiency in UVM methodology.\nTechnical leadership experience.\nPrior verification experience related to clock networks is a huge plus.\nExperience debugging embedded boot and reset sequences.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era…"
   },
   {
     "company": "Nvidia",
@@ -20936,7 +21054,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:25.470621+00:00",
-    "requirements": ""
+    "requirements": "Bachelor’s Degree in Electrical Engineering, Computer Science, or equivalent experience.\n8+ years of hands-on pre-silicon verification experience.\nAI for EDA: Experience building or using AI tools specifically designed for hardware verification (e.g., automated coverage, log analysis, or bug prediction).",
+    "about": "NVIDIA is seeking a visionary AI Verification Engineer to join our Chip Design Methodologies team. We’re expanding how we use AI across all our verification methods. In this role, you’ll help us figure out where AI fits best and build the 'brains' behind our tools. You’ll help us leverage AI,…"
   },
   {
     "company": "Nvidia",
@@ -20952,7 +21071,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:25.472674+00:00",
-    "requirements": ""
+    "requirements": "BSc. in Electrical Engineering or Computer engineering, or equivalent experience.\n3+ years of practical verification experience.\nExperience in developing verification environments and random based verification for unit level and system level using verification tools (simulation tools, Verilog, debug tools like Simvision/Debussy).\nExperience with Specman is a plus.",
+    "about": "We are looking for a Chip Design Verification Engineer to develop the next generation of DFT technologies."
   },
   {
     "company": "Nvidia",
@@ -20968,7 +21088,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:25.475770+00:00",
-    "requirements": ""
+    "requirements": "BS or MS degree in EE\n3+ years of experience in the following fields: Physical layer communication / System / Signal Integrity / high speed communication protocols.\nExperience in networking\nExperience in Wire Line Physical layer protocols like IEEE 802.3, InfiniBand, PCIe, USB, etc.",
+    "about": "With the growing demand for traffic bandwidth in datacenters, efficient physical high-speed communication becomes a crucial part of the development of silicon ASC’s that serve networking infrastructures. We are looking for a PHY (Physical Layer) Architect for our Architecture team. We are…"
   },
   {
     "company": "Nvidia",
@@ -20986,7 +21107,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:25.479298+00:00",
-    "requirements": ""
+    "requirements": "1+ years of relevant experience\nKnowledge of networking protocols such as Ethernet, InfiniBand, RDMA, RoCE, TCP/IP, or congestion control.\nExperience with Linux, Linux kernel, device drivers, embedded systems, or system software.\nExperience building simulations, performance models, prototypes, or proof-of-concept software.\nOpen-source contribution, previous internship experience, or hands-on project work in relevant technical domains.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, accelerated computing, and AI for more than 25 years. Today, we are defining the next era of computing, where AI datacenters, GPUs, networking, and accelerated infrastructure work together as one system. We are looking for an outstanding…"
   },
   {
     "company": "Nvidia",
@@ -21003,7 +21125,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:25.484295+00:00",
-    "requirements": ""
+    "requirements": "8+ years of relevant experience in RTL/logic design, with multiple chips taken to tape-out\nProficiency with design quality tooling — lint, CDC/RDC, formal verification, synthesis, and static timing analysis (STA) — including the ability to interpret results and drive fixes back into the RTL\nExperience taking a design from architecture and micro-architecture specification through verification, physical implementation, and silicon bring-up\nPrior hands-on experience with SOC-level clocking or reset logic on a taped-out chip\nExperience with PLL/clock generator integration and clock tree constraint development with backend teams\nExperience with high-speed networking, interconnect, or fabric designs\nExperience building automation for RTL integration, chip assembly, or design quality flows",
+    "about": "The complexity of the chip has greatly increased over the years. We are now packing tens of billions of transistors in a chip to meet the growing computing demand in a footprint that is responsible to our environment. The NVIDIA System-On-Chip (SOC) group is looking for a Senior RTL Design Engineer…"
   },
   {
     "company": "Nvidia",
@@ -21020,7 +21143,8 @@
       "C++"
     ],
     "discovered_at": "2026-12-12T22:56:25.703937+00:00",
-    "requirements": ""
+    "requirements": "Experience in Chip deign projects, understanding the challenges of HW uarch impelementations\nProficiency in C++ and Python\n5+ years of hands-on experience\nMaster's degree in Electrical Engineering, Computer Science or related technical field.\nExperience with NVLink/Ethernet/IB technologies.",
+    "about": "NVIDIA networking is a world-leader in building the most powerful supercomputers in the world, which drive the AI and HPC industry. These rely on high performant network switch ASICs which connect GPUs and CPUs at scale for efficient data transfer and compute. We are looking for a performance…"
   },
   {
     "company": "Nvidia",
@@ -21034,7 +21158,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-12T22:56:25.703937+00:00",
-    "requirements": ""
+    "requirements": "B.SC./ M.SC. in Electrical Engineering/Computer Engineering or equivalent experience.\n2+ years of relevant experience.\nProven experience in RTL2GDS flows and methodologies.\nKnowledge in physical design flows and methodologies (PNR, STA, physical verification).\nKnowledge in Physical Design Verification methodology LVS/DRC.\nFamiliarity with physical design EDA tools (such as Synopsys, Cadence, etc.).",
+    "about": "NVIDIA is looking for best-in-class Physical Design Engineers to join our outstanding Networking Silicon engineering team, developing the industry's best high-speed communication devices, delivering the highest throughput and lowest latency! Come and take a part in designing our groundbreaking and…"
   },
   {
     "company": "Nvidia",
@@ -21050,7 +21175,8 @@
       "Python"
     ],
     "discovered_at": "2026-12-12T22:56:25.703937+00:00",
-    "requirements": ""
+    "requirements": "B.SC./ M.SC. in Electrical Engineering/Computer Engineering (or equivalent experience).\n2+ years of fulltime relevant experience in the areas listed below.\nProven experience and strong knowledge in key technical domains, including: Physical Design, STA (Static Timing Analysis) and Timing closure methodologies.\nFamiliarity with industry-standard tools like PrimeTime (STA) and PrimePower (Power Estimation).\nExperience in Signoff domains: STA (PrimeTime), Power Estimation (PrimePower), Power Integrity (RedHawk), Formal eq. (Formality), Backend CAD (Computer-Aided Design),\nKnowledge in Tcl/Perl/Python",
+    "about": "NVIDIA is looking for best-in-class Physical Design CAD Engineer to join our outstanding Networking Silicon engineering team, developing the industry's best high speed communication devices, delivering the highest throughput and lowest latency! Come and take a part in designing our groundbreaking…"
   },
   {
     "company": "Nvidia",
@@ -21066,7 +21192,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-12T22:56:25.703937+00:00",
-    "requirements": ""
+    "requirements": "BS or MS in Computer or Electrical Engineering or equivalent experience.\n15+ overall years of proven experience in chip design.\n8+ years of experience in VLSI / chip design, leading teams of at least 8 direct reports.\nExperience in ASIC power optimization, ASIC power modelling, thermal, reliability, Power Integrity, Package and Board design is a plus.",
+    "about": "NVIDIA Switches ASIC group is seeking a top-tier ASIC Power technical manager to lead the development of our next-generation ASICs Power execution, modelling, and optimization. Join us in shaping the future of technology! As an ASIC Power Project Lead, you will manage the pre-silicon Power…"
   },
   {
     "company": "Nvidia",
@@ -21101,7 +21228,8 @@
       "FPGA"
     ],
     "discovered_at": "2026-12-12T22:56:25.713127+00:00",
-    "requirements": ""
+    "requirements": "3+ years of experience in ASIC development/validation.\nHands-on experience with performance validation and analysis at the system level (die-level or multi-die systems).\nProficiency with Python and C/C++ in a Linux environment.\nShown expertise in performance modeling, traffic generation, or architecture studies.\nExperience with modern interconnects and protocols (e.g., PCIe, Ethernet, CHI).\nFamiliarity with emulation platforms (e.g., Palladium, Veloce, FPGA prototyping).",
+    "about": "We are hiring a skilled DPU Performance Validation Engineer for our DPU product lines. This includes chip architecture performance characterization, debug, and validation across single-die and multi-die systems. Working in the Network Silicon Engineering group, you will be responsible for…"
   },
   {
     "company": "Nvidia",
@@ -21121,7 +21249,8 @@
       "Machine Learning"
     ],
     "discovered_at": "2026-12-12T22:56:25.936992+00:00",
-    "requirements": ""
+    "requirements": "8+ years of software engineering experience building production distributed systems.\nCore Systems Programming: Expert-level proficiency in languages such as Go, C++, or Rust, with a focus on high-performance, concurrent architectures.\nExperience deploying, monitoring, and maintaining ML models or data-intensive services in a production environment.\nExperience building ML model-serving platforms or MLOps tooling (model registries, A/B rollout frameworks, feature stores) at scale.",
+    "about": "NVIDIA is powering the world's most advanced AI Factories. To ensure their seamless operation, we are building a mission-critical Observability and Prediction platform - delivered as both a high-scale SaaS solution and a robust on-premises deployment for our largest enterprise customers."
   },
   {
     "company": "Nvidia",
@@ -21141,7 +21270,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-12T22:56:25.952041+00:00",
-    "requirements": ""
+    "requirements": "Bachelor’s, Master’s, or PhD in Computer Science, Electrical Engineering, or equivalent experience.\n8+ years of experience building large-scale distributed systems or performance-critical software.\nProven software engineering skills in C++ and/or Python, preferably demonstrate strong familiarity with CUDA or similar platforms.\nExperience working on LLM - training or inference pipelines, transformer model optimization, or model-parallel deployments.\nProven experience successfully driving complex organizational processes from planning through implementation.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by excellent technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An…"
   },
   {
     "company": "Comblack",
@@ -21913,13 +22043,13 @@
     "referral_type": "הגשה ישירה",
     "location": "Israel - Tel Aviv",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-    "experience": "5+ שנות ניסיון",
-    "min_yoe": 5,
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-14T02:07:03.377324+00:00",
-    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Product Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition…",
-    "requirements": ""
+    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.",
+    "requirements": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nThe Experience\nShare security knowledge and offensive techniques with engineering teams.\n3+ years of experience in Application Security or Offensive Security with an attacker mindset.\nDemonstrated experience finding and remediating vulnerabilities in complex applications.\nHands-on experience with manual security testing (beyond automated tools).\nExperience implementing platform-level or framework-level security improvements.\nExperience implementing Secure by Default or security-by-design concepts."
   },
   {
     "company": "Palo Alto Networks",
@@ -21933,7 +22063,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-14T02:07:03.382449+00:00",
-    "requirements": ""
+    "requirements": "Required Qualifications\nAt least 5 years of experience in technology companies, working with complex enterprise technologies.\nAt least 5 years of experience in customcustomer-facinger facing roles.\nAt least 2 years of experience with security orchestration, automation, and response technology.\nUnderstanding of security operations use cases.\nExcellent written and verbal interpersonal skills with strong presentation abilities.\nStrong work ethic, integrity, and organizational skills.\nPreferred Qualifications\nExperience in endpoint security products.\nExperience managing cross-functional programs in a fast-paced environment.\nExcellent professional presence and confidence working with and advising all levels of an organization, including top executives.\nAbility to inspire teams, colleagues, and executives, paired with an ability to execute.\nOur Commitment\nWe’re trailblazers that dream big, take risks, and…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Palo Alto Networks",
@@ -21971,8 +22102,8 @@
     "seniority": "lead",
     "skills": [],
     "discovered_at": "2026-12-14T02:07:03.481772+00:00",
-    "about": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual…",
-    "requirements": ""
+    "about": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.",
+    "requirements": "Educational background - BS and 3+ years of related experience; Degree in\nElectrical\nEngineering\n.\n3+ years’ experience as\nElectrical\nEngineer\ndesigning\nhigh\nspeed\ndigital or analog\ncircuitry on complex\nhigh\ndensity printed circuit board assemblies including\nEthernet\nswitches, microcontrollers and processors\n3+ years’ experience in working with ODMs\n3+ years of experience in designing\nhigh\ndensity boards with fine pitch components and high density connections. –\nExpertise in\nHigh\nSpeed\ndesigns, Interfaces such as\nDDR\n4,\nPCIe\nGen3/4,\n10G\n/\n25G/ 50G\n/\n100G\nEthernet\n, using medium to\nhigh-\nend CPUs (advantage) –\nGood knowledge of power supply designs, hands on measurement experience - Proven track record leading small teams of design engineers to successfully complete design deliverables - Understanding mechanical and thermal components and their usage in board design is required\nFamiliarity with Cadence Allegro schematics and\nl…"
   },
   {
     "company": "RealSense",
@@ -22738,8 +22869,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-15T08:30:54.091163+00:00",
-    "about": "Job Title Experienced System Engineer Job Description We are looking for an Experienced System Engineer to join our CT R&D team within the DMS department. In this role, you will take a central role in driving system development activities, translating complex system needs into effective solutions,…",
-    "requirements": ""
+    "about": "We are looking for an Experienced System Engineer to join our CT R&D team within the DMS department. In this role, you will take a central role in driving system development activities, translating complex system needs into effective solutions, and collaborating with multidisciplinary teams across…",
+    "requirements": "At least 5+years of experience in System Engineering within a multidisciplinary R&D environment.\nStrong system-level understanding and proven experience working with complex products, preferably within the medical device industry or other highly regulated or technically complex industries.\nExperience working with system requirements, technical specifications, system interfaces, and engineering documentation.\nStrong analytical and technical troubleshooting skills, with hands-on experience in system integration, debugging, and root-cause analysis.\nFluent in English (written and spoken)."
   },
   {
     "company": "abra",
@@ -23155,13 +23286,13 @@
     "referral_type": "הגשה ישירה",
     "location": "Israel - Tel Aviv",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-    "experience": "5+ שנות ניסיון",
-    "min_yoe": 5,
-    "seniority": "senior",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-16T02:32:50.639719+00:00",
-    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Product Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition…",
-    "requirements": ""
+    "about": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.",
+    "requirements": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nThe Experience\nShare security knowledge and offensive techniques with engineering teams.\n3+ years of experience in Application Security or Offensive Security with an attacker mindset.\nDemonstrated experience finding and remediating vulnerabilities in complex applications.\nHands-on experience with manual security testing (beyond automated tools).\nExperience implementing platform-level or framework-level security improvements.\nExperience implementing Secure by Default or security-by-design concepts."
   },
   {
     "company": "Nvidia",
@@ -23177,7 +23308,8 @@
       "Excel"
     ],
     "discovered_at": "2026-12-16T02:32:50.696823+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Computer Science, Electrical Engineering, or equivalent experience, MBA – advantage.\n8+ years of experience in software program or project management or leadership\nStrong expertise in software project management methodologies and tools (such as Jira/TFS/Redmine, MS Excel, MS Project, AI tools prefered)\nExperience managing multidisciplinary software development over hardware and/or silicon products\nExperience running multiple programs or releases in parallel within global, cross-functional organizations\nExperience with large-scale programs\nFamiliarity with Agile software development principles and frameworks",
+    "about": "NVIDIA Networking is looking for Senior Software Technical Program Manager to join the Israeli team. As a TPM You will have an overall responsibility for managing end-to-end programs, planning, and execution of FW & SW projects. This role will include direct communication with R&D leaders,"
   },
   {
     "company": "Experis (Manpower)",
@@ -23243,8 +23375,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-16T02:32:50.752486+00:00",
-    "about": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. This is an excellent opportunity to work on challenging and complex projects at advanced technology environment with major companies in the semiconductor domain! This role will enable you…",
-    "requirements": ""
+    "about": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.",
+    "requirements": "BSc / MSc/ PhD in Electrical engineering from a leading institute.\n5+ years of\nexperience in Physical Design (back-end) digital implementation: floor planning, place and route, clockTree, STA\nExperience in the Synthesis, Formal verification and DFT is an advantage.\nExperience in microelectronics/ EDA industry.\nHigh level of English.\nStrong presentation and communication skills.\nWe’re doing work that matters. Help us solve what others can’t."
   },
   {
     "company": "Medtronic",
@@ -23258,8 +23390,8 @@
     "seniority": "mid",
     "skills": [],
     "discovered_at": "2026-12-16T02:32:50.756037+00:00",
-    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים Medtronic Cranial, Spine, and Therapy (CST) is seeking an Electrical Hardware…",
-    "requirements": ""
+    "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
+    "requirements": "Bachelor's degree in Electrical Engineering and 2+ years of relevant experience.\nExperience investigating and troubleshooting electrical hardware failures.\nExperience in electrical product development, including component selection, wiring diagrams, and manufacturing drawings.\nGood written and verbal communication skills in English.\nExperience collaborating with cross-functional engineering teams.\nPreferred Qualifications\nHands-on experience with electronic laboratory equipment, including oscilloscopes, digital multimeters, power supplies, signal generators, and spectrum analyzers.\nExperience with OrCAD, Altium, Microsoft Visio, or product lifecycle management (PLM) tools such as PTC Windchill or Agile.\nKnowledge of electromagnetic interference (EMI) and electrostatic discharge (ESD) design practices.\nUnderstanding of medical device standards, regulatory requirements, and design control…"
   },
   {
     "company": "Medtronic",
@@ -23280,8 +23412,8 @@
       "Computer Vision"
     ],
     "discovered_at": "2026-12-16T02:32:50.759353+00:00",
-    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Surgical Operating Unit develops advanced technologies that support lung…",
-    "requirements": ""
+    "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
+    "requirements": "Bachelor's degree OR Master's degree with 5+ years of experience in Computer Science, Computer Engineering, Biomedical Engineering, Applied Mathematics, Artificial Intelligence, Computer Vision, Medical Imaging, or a related technical discipline.\nExperience developing and deploying computer vision, image processing, machine learning, or deep learning algorithms in production environments.\nStrong programming skills in Python and experience with deep learning frameworks such as PyTorch or TensorFlow.\nExperience with image segmentation, image registration, tracking, localization, 3D visualization, or 3D reconstruction techniques.\nExperience translating research concepts into validated, production-ready software solutions.\nPreferred Qualifications\nPhD in Computer Science, Artificial Intelligence, Computer Vision, Medical Imaging, Biomedical Engineering, or a related discipline.\nExperience with CT…"
   },
   {
     "company": "Medtronic",
@@ -23302,8 +23434,8 @@
       "dbt"
     ],
     "discovered_at": "2026-12-16T02:32:50.807668+00:00",
-    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Cranial & Spinal Technologies (CST) Operating Unit within Medtronic…",
-    "requirements": ""
+    "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
+    "requirements": "Bachelor's degree and 5+ years of experience designing and developing production data pipelines, data platforms, or software solutions.\nExperience with Amazon Web Services (AWS) services and cloud-native data platform development.\nStrong programming skills in Python and SQL.\nExperience with Apache Spark and distributed data processing technologies.\nExperience with data lakes, lakehouse architectures, infrastructure-as-code, and automated software delivery practices.\nPreferred Qualifications\nExperience with AWS data services including Amazon S3, AWS Glue, Amazon Athena, AWS Database Migration Service (DMS), Amazon Kinesis, AWS Lambda, and AWS Step Functions.\nExperience with Apache Iceberg, Delta Lake, or other open table formats.\nExperience with Terraform, AWS CloudFormation, or AWS Serverless Application Model (SAM).\nExperience with dbt, Great Expectations, Deequ, or similar data transformation…"
   },
   {
     "company": "Medtronic",
@@ -23321,8 +23453,8 @@
       "Selenium"
     ],
     "discovered_at": "2026-12-16T02:32:50.811394+00:00",
-    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Cranial & Spinal Technologies (CST) Operating Unit within Medtronic…",
-    "requirements": ""
+    "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
+    "requirements": "Bachelor's degree and 7+ years of software automation experience OR Master's degree and 5+ years of software automation experience OR PhD and 3+ years of software automation experience.\nExperience leading software test automation, verification, and validation activities.\nExpertise in software design, development, debugging, and test engineering practices.\nExperience with automation frameworks, system debugging, and performance analysis.\nFluent written and verbal communication skills in English and Hebrew.\nPreferred Qualifications:\nExperience with Cypress, JavaScript, TypeScript, REST APIs, HTML, and CSS.\nExperience implementing Continuous Integration/Continuous Deployment (CI/CD) pipelines for automated test execution and reporting.\nExperience in the medical device industry or another regulated industry.\nExperience designing AI automation solutions, agent architectures, or multi-agent…"
   },
   {
     "company": "intel",
@@ -24149,7 +24281,8 @@
       "Kubernetes"
     ],
     "discovered_at": "2026-12-19T18:37:11.182313+00:00",
-    "requirements": ""
+    "requirements": "Bachelor’s Degree in Science, Programming or Engineering-related field or Elite unit alumni\n5+ years experience in Golang/Java/Python\nExcellent design and analytical skills\nHigh ability to use new technologies/Programming Languages and understand them in depth through rapid self-learning\nProactive by nature; internal drive for excellence and improvement\nCreative, out-of-the-box thinking\nExcellent interpersonal relations, team player\nHow will you stand out from the crowd:\nExperience With Ruby on Rails\nExperience with AWS development\nExperienced with micro-services/event-oriented design and development\nExperience with containers and orchestration tools, such as Docker and Kubernetes\nSolid understanding of security and networking implementation and best practices\nDiverse technology stack\nFluent in English, good writing skills\nOur Commitment\nWe’re trailblazers that dream big, take risks, and challenge…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Nvidia",
@@ -24167,7 +24300,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-19T18:37:11.187517+00:00",
-    "requirements": ""
+    "requirements": "Work with customers and architects to understand their use cases and turn them into clean, stable APIs that last for years.\nB.Sc. (or equivalent experience) in Computer Science or Software Engineering.\n5+ years of experience programming in C/C++.\n5+ years of experience in Linux environments and tools.\nDeep experience with networking protocols, mainly Ethernet and IP, tunneling and security protocols.\nStrong knowledge of computer architecture and operating systems.\nExperience in performance optimization of low-level or data-path software.\nHands-on experience with AI coding tools, and the judgment to verify, review and take ownership of what they produce.",
+    "about": "We are looking for a Senior Software Engineer to join the team that builds DOCA Flow, the packet-steering core of the NVIDIA DOCA SDK ("
   },
   {
     "company": "Medtronic",
@@ -24189,8 +24323,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-19T21:55:28.200636+00:00",
-    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים In this role, you will join a world-class team of engineers within the Surgical…",
-    "requirements": ""
+    "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
+    "requirements": "Bachelor's degree OR Master's degree with a minimum of\n4 years of experience in software engineering.\nExperience developing applications using modern .NET and C#.\nExperience designing, developing, testing, and troubleshooting complex software systems.\nExperience developing and deploying solutions in cloud environments.\nExperience developing and troubleshooting software in Linux environments and Docker-based containerized applications.\nPreferred Qualifications\nExperience with distributed systems, microservices, networking, and service-to-service communication.\nExperience with React and TypeScript.\nExperience in medical device, healthcare technology, or other regulated environments.\nExperience with hardware-software integration.\nExperience developing real-time or performance-sensitive systems.\nPhysical Job Requirements\nThe above statements are intended to describe the general nature and level of work…"
   },
   {
     "company": "Check Point",
@@ -28143,7 +28277,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-22T17:06:02.428602+00:00",
-    "requirements": ""
+    "requirements": "5+ years of hands-on experience as a Data Scientist, with proven ability in designing, building, and deploying solutions utilizing LLMs, RAG, or other Agentic AI frameworks.\nMSc degree from a university in Computer Science, Statistics, Mathematics, Engineering, Data Science or related field, with a thesis on Data Science. GPA above 85.\nSolid understanding of machine learning fundamentals and a strong grasp of data structures, algorithms, and probability.\nDemonstrated independent research capabilities and a self-driven approach to learning and problem-solving.\nPassion for solving meaningful problems and eagerness to learn in a fast-paced, collaborative environment.\nStrong communication skills and ability to explain technical concepts to different audiences.\nAdditional information\nExperience working with cloud platforms (e.g., AWS, GCP) or distributed data tools.\nKnowledge or interest in…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Nvidia",
@@ -28162,7 +28297,8 @@
       "SQL"
     ],
     "discovered_at": "2026-12-22T17:06:02.577202+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Computer Science, Software Engineering, Information Systems, or equivalent practical experience.\n5+ years of software development, internal tools, or automation experience, preferably within a complex SW development environment.\nExperience with relevant technologies such as Python, JavaScript/TypeScript, SQL, REST APIs, databases, and web technologies.\nExperience integrating multiple systems and data sources through APIs, databases, and automation frameworks.\nExperience developing and customizing Jira workflows, APIs, plugins, automation, dashboards, and integrations.\nExperience developing dashboards, analytics, and automated reporting across multiple engineering data sources.",
+    "about": "NVIDIA Networking is looking for a highly capable and independent Progrem Manager to join the Networking SW Tools & Automation team.The team develops and customizes tools, automation, workflows, dashboards, and AI-enabled solutions that improve how the Networking SW organization plans, develops,…"
   },
   {
     "company": "Nvidia",
@@ -28180,7 +28316,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-22T17:06:02.581712+00:00",
-    "requirements": ""
+    "requirements": "Build knowledge of the GPU networking software stack and take increasing ownership of well-defined architectural areas.\nB.Sc. or M.Sc. in Computer Science, Electrical Engineering, Computer Engineering, or a related field, or equivalent experience.\n2+ years of relevant software development experience in Linux environments.\nSolid foundational knowledge of computer networking.\nKnowledge in one or more of the following: Ethernet and IP datacenter protocols, management and telemetry protocols, GPU interconnects, Linux kernel or driver development, and network operating systems.\nExperience building prototypes or contributing to system-level architecture and design documents.\nFamiliarity with AI communication libraries or programming models such as NCCL, UCX, MPI, CUDA, or equivalents.\nKnowledge of Kubernetes, containers, or cloud-native infrastructure.",
+    "about": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. The GPU Networking Software Architecture team is looking for a Software Architect to help shape software for next-generation AI infrastructure. In this role, you will combine hands-on…"
   },
   {
     "company": "Nvidia",
@@ -28199,7 +28336,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-22T17:06:02.584953+00:00",
-    "requirements": ""
+    "requirements": "5+ years of relevant professional experience..\nProficient knowledge of C.\nKnowledge of network protocols.\nAgile experience.\nStrong C++ and OOP hands-on experience.",
+    "about": "NVIDIA is looking for an excellent Senior Firmware Engineer to join the NVLink FW group in Tel-Aviv / Raanana. As a Senior Engineer you will be taking part in designing, implementing and leading major development firmware features, delivering the next-generation NVIDIA data center products who lead…"
   },
   {
     "company": "Nvidia",
@@ -28218,7 +28356,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-22T17:06:02.589425+00:00",
-    "requirements": ""
+    "requirements": "M.Sc. or Ph.D. in Computer Science, Computer Engineering, Electrical Engineering, or equivalent experience.\n3+ years of relevant industry or research experience.\nStrong machine learning or data science background, with hands-on experience in LLMs, generative AI, or deep learning systems.\nExperience with distributed training, distributed inference, or large-scale AI serving systems.\nKnowledge of AI performance metrics and the impact of different deployment strategies.\nExperience extrapolating academic research into tangible software, hardware, or architecture requirements.\nFamiliarity with GPU clusters, collective communication, storage systems, or AI networking bottlenecks. Track record of leading complex, multidisciplinary research projects with measurable production impact.",
+    "about": "NVIDIA is building the world’s most advanced AI computing platforms, powering breakthroughs in generative AI, large language models, and scientific discovery. Our accelerated computing technologies enable researchers, engineers, and enterprises to push the boundaries of what is possible with…"
   },
   {
     "company": "Nvidia",
@@ -28234,7 +28373,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-22T17:06:02.715588+00:00",
-    "requirements": ""
+    "requirements": "omputer Science degree with excellent grades\n5+ years of practical experience\nStrong programming skills, with familiarity using AI-powered development tools and workflows\nExperience in DA / CAD team\nKnowledge in FE/BE chip design or Dynamic verification\nExperience using AI-based IDEs, coding assistants, or agentic tools to improve development productivity\nPractical experience developing, configuring, or training AI agents to solve engineering problems\nExperience i",
+    "about": "NVIDIA is looking for a passionate Senior Software Engineer to join our Chip Design CAD team. In this role, you will contribute and work at the interesting junction of electrical and software engineering, developing SW tools and solutions used to design the next generation of Smart Adapters,…"
   },
   {
     "company": "Nvidia",
@@ -28252,7 +28392,8 @@
       "LLM"
     ],
     "discovered_at": "2026-12-22T17:06:02.717314+00:00",
-    "requirements": ""
+    "requirements": "Design and implement Agentic platforms and workflows to simplify the agentic experience across the company.\nB.Sc. (or equivalent experience) in Computer Science, AI, Machine Learning or related field\n6+ years of experience in software development and building production-grade software systems.\n1+ years of experience building LLM-based solutions, AI agents, and AI workflows.\nProficiency in Python\nProficiency in Python\nExperience developing large scale software, including in a micro services architecture\nExperience with vector databases, embedding technologies and RAG systems",
+    "about": "NVIDIA is looking for a talented AI Solutions Engineer to join our innovative AI team. The team develops advanced AI platforms and applications including agentic workflows, Retrieval-Augmented Generation (RAG) systems, Large Language Model (LLM) based solutions, AI agents, MCPs, and more. You will…"
   },
   {
     "company": "Nvidia",
@@ -28284,7 +28425,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-22T17:06:02.726131+00:00",
-    "requirements": ""
+    "requirements": "You should have 5 years of hands-on Full-chip layout and Physical Verification experience, demonstrating your proven expertise.\nKnowledge in scripts' language: TCL, Unix and Shell\nExperience in Linux environments\nFamiliarity with physical build EDA tools, including Synopsys (ICC2/FC) and Cadence (Innovus)\nFamiliarity with Physical Verification tools: Synopsys (ICV), Siemens (Calibre)\nExperience in methodology definition / flow owner of Full-chip / Place and Route",
+    "about": "NVIDIA is looking for best-in-class Physical Design Engineers to join our outstanding Networking Silicon engineering team, developing the industry's best high-speed communication devices, delivering the highest throughput and lowest latency! Come and take a part in designing our groundbreaking and…"
   },
   {
     "company": "Nvidia",
@@ -28298,7 +28440,8 @@
     "seniority": "senior",
     "skills": [],
     "discovered_at": "2026-12-22T17:06:02.727269+00:00",
-    "requirements": ""
+    "requirements": "B.Sc. in Electrical Engineering or Computer engineering or equivalent experience.\n5+ years of practical experience.\nFamiliarity with verification tools.\nPrior Design or Verification experience.\nExperience in developing sophisticated design blocks.\nExperience in working with back-end on area, power and timing closures.",
+    "about": "NVIDIA is looking for an experienced DFT Design Engineer to join the DFT design team and develop the next generation DFT technologies."
   },
   {
     "company": "Nvidia",
@@ -28318,7 +28461,8 @@
       "Embedded"
     ],
     "discovered_at": "2026-12-22T17:06:02.846223+00:00",
-    "requirements": ""
+    "requirements": "As a Senior Software Engineer at NVIDIA, you will part of a group of firmware verification engineers, using your expertise in C++ and Python in an Agile methodology.\nB.Sc degree or equivalent experience in Computer Science, Computer Engineering, or Electrical Engineering\n2+ years of relevant overall professional experience\nProficient knowledge of C++, Python.\nExperience with Embedded SW development.\nKnowledge of network protocols.",
+    "about": "NVIDIA is looking for an excellent Software Engineer to join the InfiniBand Switch and NVLink FW group in Tel-Aviv / Raanana.  As the team member, you will be part of a major development effort for the next-generation networking products. The verification team develops cutting-edge networking…"
   },
   {
     "company": "Experis (Manpower)",
@@ -29533,8 +29677,8 @@
     "referral_type": "הגשה ישירה",
     "location": "Office - Israel - Tel Aviv",
     "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Staff-Backend-Software-Engineer--Cortex-Cloud-_JR-023476",
-    "experience": "8+ שנות ניסיון",
-    "min_yoe": 8,
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
     "seniority": "lead",
     "skills": [
       "Java",
@@ -29596,7 +29740,8 @@
       "Linux"
     ],
     "discovered_at": "2026-12-24T08:13:11.060059+00:00",
-    "requirements": ""
+    "requirements": "10+ years experience in backend software engineering\nAt least two years\nhands-on\nexperience building and shipping production-grade\nSaaS or cloud-native\nservices\n(AWS preferred)\nProven ability to\nquickly learn and adapt\nto new technologies, taking on tasks with a proactive,\ncan-do attitude\nand a\nstrong commitment to expanding beyond the comfort zone\nwithin the team’s tech stack—including Python, C++, Go and Typescript (React).\nHands-on proficiency with modern AI-assisted development tools (e.g., Cursor, Claude Code, GitHub Copilot) to accelerate design, implementation, and code reviews, with clear judgment on when to leverage AI.\nExceptional interpersonal skills\nwith the ability to\ncollaborate effectively within a team\nBachelor’s Degree in Computer Science or Engineering related field / technology Elite unit alumni with relevant experience.\nPreferred Qualifications\nExperience with\nPython\n/\nGo/C++\nprogramming…",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…"
   },
   {
     "company": "Marvell Israel",
@@ -30052,8 +30197,8 @@
     "seniority": null,
     "skills": [],
     "discovered_at": "2026-12-26T13:26:53.948815+00:00",
-    "about": "Flex is the diversified manufacturing partner of choice that helps market-leading brands design, build and deliver innovative products that improve the world. A career at Flex offers the opportunity to make a difference and invest in your growth in a respectful, inclusive, and collaborative…",
-    "requirements": ""
+    "about": "Flex is the diversified manufacturing partner of choice that helps market-leading brands design, build and deliver innovative products that improve the world.",
+    "requirements": "תואר ראשון בהנדסה או ניסיון מקצועי רלוונטי בתחום ההרכבות האלקטרוניות\n.\nיכולת חשיבה אנליטית ופתרון בעיות הנדסיות\n.\nיכולת למידה עצמית והתמודדות עם נושאים טכנולוגיים חדשים\n.\nיכולת עבודה בצוות ותקשורת בין-אישית טובה\n.\nאנגלית ברמה טובה, יכולת ניהול שיחות והשתתפות בפגישות טכניות עם לקוחות באנגלית\n.\nיתרון\nהיכרות עם תהליכי ייצור והרכבה של כרטיסים אלקטרוניים\n.\nניסיון באנליזות הנדסיות או בעבודה עם תוכנות הנדסיות\n.\nהיכרות עם טכנולוגיות\nSMT, Wave Soldering או\nPress Fit\n.\nניסיון בעבודה מול לקוחות או בהצגת ממצאים טכניים\n.\nהמשרה מיועדת לנשים וגברים כאחד.\nJob Category\nProduction Engineering\nRequired Skills:\nOptional Skills:\nFlex is an Equal Opportunity Employer and employment selection decisions are based on merit, qualifications, and abilities. We do not discriminate based on: age, race, religion, color, sex, national origin, marital status, sexual orientation, gender identity, veteran status, disability, pregnancy status, or…"
   },
   {
     "company": "Morphisec",
@@ -33058,7 +33203,7 @@
     "seniority": "student",
     "skills": [],
     "about": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the…",
-    "requirements": "",
+    "requirements": "Currently pursuing a Bachelor's degree in Biomedical Engineering, Mechanical Engineering, Software Engineering, or Computer Science.\nAt least 1.5 years of studies remaining.\nAvailability to work 2–3 days per week, preferably 3 days, with flexibility during exam periods.\nGood written and verbal English communication skills.\nPreferred Qualifications\nCurrently pursuing a Bachelor's degree in Biomedical Engineering.\nAcademic knowledge of medical imaging, image processing, or algorithm verification.\nExperience with data analysis and interpretation of technical results.\nUnderstanding of engineering measurements and testing methodologies.\nAbility to interpret technical specifications and algorithm requirements.\nPhysical Job Requirements\nThe above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive…",
     "discovered_at": "2026-12-27T12:42:25.253805+00:00"
   },
   {

@@ -1938,7 +1938,8 @@
     "experience": "Junior role requiring B.Sc.",
     "discovered_at": "2026-11-29T18:19:45.053658+00:00",
     "requirements": "",
-    "seniority": "junior"
+    "seniority": "junior",
+    "closed_at": "2026-12-29T15:13:21.299806+00:00"
   },
   {
     "company": "apple",
@@ -1950,7 +1951,8 @@
     "experience": "Junior role requiring B.Sc.",
     "discovered_at": "2026-11-29T18:19:45.053682+00:00",
     "requirements": "",
-    "seniority": "junior"
+    "seniority": "junior",
+    "closed_at": "2026-12-29T15:13:21.299822+00:00"
   },
   {
     "company": "Logica-it",
@@ -2344,7 +2346,8 @@
       "Python"
     ],
     "min_yoe": 2,
-    "seniority": "mid"
+    "seniority": "mid",
+    "closed_at": "2026-12-29T15:13:21.299863+00:00"
   },
   {
     "company": "Mobileye",
@@ -2987,7 +2990,8 @@
     ],
     "discovered_at": "2026-12-12T22:55:53.828066+00:00",
     "about": "בירושלים דרוש/ה ארכיטקט/ית AI לתכנון והובלת פתרונות בינה מלאכותית ארגוניים, שילוב פתרונות AI במערכות המשרד וליווי צוותי הפיתוח משלב התכנון ועד למימוש. תיאור התפקיד:תכנון פתרונות AI ו-GenAI לשיפור תהליכים ארגוניים. תכנון פתרונות RAG להנגשת מאגרי מידע. תכנון והובלת פתרונות AI Agents. ליווי צוותי…",
-    "requirements": ""
+    "requirements": "",
+    "closed_at": "2026-12-29T15:13:22.042511+00:00"
   },
   {
     "company": "Aman Group",
@@ -9648,7 +9652,7 @@
   },
   {
     "company": "Lemonade",
-    "title": "IT Manager, AI Ops",
+    "title": "Senior Manager, IT & AI Ops",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "TLV",
@@ -23596,7 +23600,8 @@
     ],
     "discovered_at": "2026-12-16T17:24:18.521930+00:00",
     "about": "",
-    "requirements": "ניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\nניסיון בכלי BI כגון Power BI, WebFOCUS או Pyramid.\nניסיון בתכנון ובניית תהליכי ETL באמצעות SSIS.\nניסיון ב-SSAS וב-Tabular לבניית מודלים אנליטיים."
+    "requirements": "ניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\nניסיון בכלי BI כגון Power BI, WebFOCUS או Pyramid.\nניסיון בתכנון ובניית תהליכי ETL באמצעות SSIS.\nניסיון ב-SSAS וב-Tabular לבניית מודלים אנליטיים.",
+    "closed_at": "2026-12-29T15:14:42.367193+00:00"
   },
   {
     "company": "Logica-it",
@@ -24816,7 +24821,8 @@
     ],
     "discovered_at": "2026-12-22T17:05:55.085780+00:00",
     "about": "For our company site in Rehovot, we are looking for an Electro-Optical Systems Engineering Student to join a team developing advanced defense technologies. In this role, you will take part in the development, testing, and integration of electro-optical systems while working with innovative…",
-    "requirements": "B.Sc. or M.Sc. student in Electronics Engineering, Electro-Optics Engineering, or Physics with a specialization in .Electro-Optics or Lasers\nAt least one year remaining until graduatio\nProficiency in MATLAB and/or Python\nHigh level of Hebrew and English\nFamiliarity with detectors and optics - Advantage\nPrevious academic or industry experience, such as teaching assistant, lab responsibility, or prior student position - Advantage\nAvailability for at least two full working days per week from the company site in Rehovot and strong system-level thinking\nOnly relevant applications will be answered*\n#Rehovot"
+    "requirements": "B.Sc. or M.Sc. student in Electronics Engineering, Electro-Optics Engineering, or Physics with a specialization in .Electro-Optics or Lasers\nAt least one year remaining until graduatio\nProficiency in MATLAB and/or Python\nHigh level of Hebrew and English\nFamiliarity with detectors and optics - Advantage\nPrevious academic or industry experience, such as teaching assistant, lab responsibility, or prior student position - Advantage\nAvailability for at least two full working days per week from the company site in Rehovot and strong system-level thinking\nOnly relevant applications will be answered*\n#Rehovot",
+    "closed_at": "2026-12-29T15:13:15.542197+00:00"
   },
   {
     "company": "Elbit Systems Ltd",
@@ -27680,7 +27686,7 @@
   },
   {
     "company": "Ness",
-    "title": "מפתח/ת תוכנה לפיתוח פתרונות AI ואפליקציות ארגוניות",
+    "title": "מפתח/ת תוכנה לפיתוח פתרונות AI ומערכות לניהול פרויקטים",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "אזור השפלה, Israel",
@@ -29333,7 +29339,8 @@
     ],
     "discovered_at": "2026-12-23T14:06:30.011328+00:00",
     "about": "Pagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive…",
-    "requirements": "2 years of proven track record in analyzing data using Python and SQL.\nBachelor's degree in Information Systems Management, Computer Science, or another quantitative discipline.\nExperience with Pandas and NumPy.\nExperience using BI systems, and an understanding of software systems architecture and databases.\nHands-on experience using AI coding tools such as Cursor (or similar) in day-to-day work, and a strong drive to keep learning new AI tools and practices.\nProven track record of handling large, complex datasets while staying detail-oriented and accurate.\nAbility to multitask and prioritize effectively, thriving in high-pressure environments.\nAbility to step outside an existing process and redefine it, and to implement processes where none exist, including automating them.\nExperience building automations, scripts, or AI agents and skills: an advantage.\nExperience with Looker: an advantage.\nOur…"
+    "requirements": "2 years of proven track record in analyzing data using Python and SQL.\nBachelor's degree in Information Systems Management, Computer Science, or another quantitative discipline.\nExperience with Pandas and NumPy.\nExperience using BI systems, and an understanding of software systems architecture and databases.\nHands-on experience using AI coding tools such as Cursor (or similar) in day-to-day work, and a strong drive to keep learning new AI tools and practices.\nProven track record of handling large, complex datasets while staying detail-oriented and accurate.\nAbility to multitask and prioritize effectively, thriving in high-pressure environments.\nAbility to step outside an existing process and redefine it, and to implement processes where none exist, including automating them.\nExperience building automations, scripts, or AI agents and skills: an advantage.\nExperience with Looker: an advantage.\nOur…",
+    "closed_at": "2026-12-29T15:14:47.923364+00:00"
   },
   {
     "company": "wolt",
@@ -32634,7 +32641,7 @@
   },
   {
     "company": "G-stat",
-    "title": "אנליסט סיכונים לחצי משרה",
+    "title": "אנליסט/ית סיכונים לחצי משרה",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "Israel",
@@ -32687,7 +32694,7 @@
   },
   {
     "company": "G-stat",
-    "title": "אנליסט חיתום ותביעות",
+    "title": "אנליסט/ית חיתום ותביעות",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "Israel",
@@ -32927,7 +32934,8 @@
     ],
     "about": "חטיבת ה-AI של הראל מובילה הקמה ופיתוח של פלטפורמות AI וכלים חכמים המשולבים ישירות בתהליכי הליבה של חברת ביטוח ופיננסים ג...",
     "requirements": "תואר ראשון באחד התחומים הבאים: מדעי המחשב / הנדסת תוכנה / מדעי הנתונים או תחום מקביל אחר\n3 שנות ניסיון חזק ומוכח בפיתוח\nPython\nכתיבת קוד נקי, איכותי ומבוסס\nBest Practices\nניסיון מוכח בכתיבת קוד בסביבת ייצור: בעלות על מערכות חיות ותהליכי\nCI/CD\nניסיון מוכח בפיתוח\nLLM-based Agents\n, מערכות\nRAG\nואינטגרציה למערכות תוכנה קיימות\nניסיון מעשי עם\nClaude Agent SDK\nובניית סוכנים בסביבת ייצור, או ב-\nframework\nאחר לפיתוח מערכות\nMulti-Agent\nהבנה עמוקה ב-\nModel Evaluation\n, מדידת ביצועים ו-\nExperimentation\nניסיון בעבודה עם\nCloud Platforms\n(\nAWS / Azure\n)\nהיקף משרה:\nמשרה מלאה\nאנחנו על המפה:\nרמת גן, מתחם הבורסה, סמוך לרכבת סבידור מרכז והרכבת הקלה",
-    "discovered_at": "2026-12-27T12:42:23.910185+00:00"
+    "discovered_at": "2026-12-27T12:42:23.910185+00:00",
+    "closed_at": "2026-12-29T15:13:15.546842+00:00"
   },
   {
     "company": "Ness",
@@ -34157,5 +34165,351 @@
     "about": "Analysis Engineer, you will play a crucial role in driving advancements in yield improvement and product reliability.",
     "requirements": "- Bachelor's or Master's degree in Electrical Engineering or a related field.\n- 0-2 years of hands-on experience in domain with demonstrated skills gained through internships, academic projects, coursework, or hands-on.\n- Basic understanding of semiconductor manufacturing processes or analysis methods or electrical failure analysis techniques.\n- Proficiency in statistical tools and software for data analysis (e.g., JMP, MATLAB, Python, or similar).\n- Strong problem-solving skills with the ability to analyze complex issues and develop data-driven solutions.\n- Excellent communication and collaboration skills to work effectively in cross-functional teams.\n- Passion for learning and the ability to adapt quickly to new challenges and technologies.\nShift:\nShift 1 (Israel)\nPrimary Location:\nIsrael, Kiryat-Gat\nAdditional Locations:\nPosting Statement:\nAll qualified applicants will receive consideration for…",
     "discovered_at": "2026-12-29T08:32:37.476916+00:00"
+  },
+  {
+    "company": "AppsFlyer",
+    "title": "Senior DFIR Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://careers.appsflyer.com/jobs/position/9001347002?gh_jid=9001347002",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Elasticsearch",
+      "Machine Learning",
+      "LLM",
+      "Linux",
+      "Git"
+    ],
+    "about": "AppsFlyer’s Security Operations team is looking for a deeply technical, hands-on Senior DFIR Engineer. In this role, you’ll lead the technical response to our most significant security incidents, from escalation through containment, eradication and recovery, and run the forensic investigations…",
+    "requirements": "5+ years of hands-on experience in DFIR and detection engineering, including a leading technical role in major incidents such as cloud intrusions, identity compromise, ransomware or advanced threat actor activity.\nDeep knowledge of Linux, macOS and Windows internals, with proven disk, memory, log and network forensics skills.\nCloud and container forensics in AWS (GCP knowledge is an advantage): acquiring and analyzing evidence from the cloud control plane (CloudTrail, VPC Flow Logs, GuardDuty), Kubernetes workloads and identity systems.\nFluency in attacker tradecraft and MITRE ATT&CK, including the Cloud and Containers matrices, across identity (SSO, MFA and OAuth abuse), SaaS and the software supply chain.\nExperience with detection as code: Git, pull-request review, CI/CD and testing rules against real data.\nHands-on experience with EDR (such as CrowdStrike), SOAR (such as Torq or Cortex…",
+    "discovered_at": "2026-12-29T15:18:16.653119+00:00"
+  },
+  {
+    "company": "apple",
+    "title": "CAD Software Developer Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "React",
+      "Angular",
+      "Machine Learning",
+      "LLM"
+    ],
+    "about": "We are seeking an experienced Software Engineer to lead the development of cutting-edge solutions aimed to enable CAD design teams to optimize and improve chip design.",
+    "requirements": "7+ years of software development experience, including experience leading technical projects and system design\nSoftware Language: Strong expertise in Java and solid knowledge of object-oriented design principles\nAutomation & Regression: Proven track record of designing, building, and scaling automated regression testing solutions and infrastructure\nLeadership & Communication: Clear, direct communication skills with the ability to lead technical decisions and guide other developers\nBSc/MSc in computer science\nPreferred Qualifications\nFrontend Framework: Practical experience with modern frontend frameworks such as React or Angular\nDashboards & Reporting: Experience building or integrating reporting tools and dashboards to track and display quality metrics\nCI/CD: Hands-on experience adding automated test suites into continuous integration and delivery pipelines\nAt Apple, we believe accessibility is…",
+    "discovered_at": "2026-12-29T15:18:16.657511+00:00"
+  },
+  {
+    "company": "Bridgewise",
+    "title": "Analytics Engineer – Financial Data & AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/bridgewise/F9.009/analytics-engineer--financial-data--ai/E8.77B",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Spark",
+      "LLM"
+    ],
+    "about": "Bridgewise builds investment AI for financial institutions. Our compliant AI sits inside financial platforms and gives every type of investor premium, guided investment experiences, 24/7. Leading global institutions, including Rakuten Securities, ING, and Discount Bank, use Bridgewise to redefine…",
+    "requirements": "5+ years of hands-on experience as an Analytics Engineer, Data Engineer, or in a similar technical data-focused role.\nProven track record of independently owning data workflows end-to-end—from raw API/file exploration and data modeling to automated quality checks and working scripts—in a data engineering, analytics engineering, or similar technical role.\nStrong SQL and working Python: you can write, debug and adapt queries and scripts on your own.\nExperience working with APIs, common data formats (JSON, CSV, Parquet) and large datasets.\nUnderstanding of data modelling and of how large-scale information systems are structured.\nHands-on experience building programmatically with LLMs—such as LLM API integrations, structured outputs, tool-calling/AI agents, or automated AI workflows (beyond everyday chat use).\nFast learner with a strong work ethic, comfortable with deep, hands-on data work.\nExcelle…",
+    "discovered_at": "2026-12-29T15:18:16.930677+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "Software Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169222474",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "C++",
+      "C#",
+      ".NET"
+    ],
+    "about": "At Check Point, what you do matters. Every day, we protect over 100,000 organizations worldwide from increasingly sophisticated cyber and AI-driven threats, securing their AI transformation.",
+    "requirements": "-3-5 years of hands-on software development experience.\n- Experience developing and debugging applications on Windows.\n- Experience with Windows internals, Windows APIs, and system programming.\n- Experience developing Windows services.\n- Familiarity with Windows installation technologies (MSI, WiX).\n- Experience with software installation, deployment, and automatic update mechanisms.\n- Knowledge of Windows Registry, Event Logs, and system diagnostics.\n- Experience with C# or .NET.",
+    "discovered_at": "2026-12-29T15:18:17.077427+00:00"
+  },
+  {
+    "company": "Check Point",
+    "title": "Software Developer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel aviv, Israel",
+    "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169222469",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "C++",
+      "C#",
+      "Go",
+      "AWS",
+      "Docker",
+      "Machine Learning"
+    ],
+    "about": "At Check Point, what you do matters. Every day, we protect over 100,000 organizations worldwide from increasingly sophisticated cyber and AI-driven threats, securing their AI transformation.",
+    "requirements": "Develop endpoint security features using C#, with C++ experience considered an advantage.\nAt least 3 years of professional software development experience.\nStrong proficiency in C# and solid understanding of software architecture, algorithms, and object-oriented design.\nExperience developing backend applications, services (including Go), and cloud-based microservices, or complex software systems.\nExperience working with AWS or another major cloud platform.\nBSc Academic degree from a well-established University.\nExperience with C++ or Windows development.\nExperience in cybersecurity, endpoint protection, anti-malware, or threat detection.",
+    "discovered_at": "2026-12-29T15:18:17.081763+00:00"
+  },
+  {
+    "company": "G-stat",
+    "title": "MARKETING DATA ANALYST",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://g-stat.com/careers/#job-JB-3276",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "SQL"
+    ],
+    "about": "אוהבים אנליזה, דאטה ועולמות השיווק? רוצים לקחת חלק בניהול קמפיינים שיווקיים ולהפוך נתונים לתובנות שמניעות החלטות? זו ההזדמנות שלכם!",
+    "requirements": "🎯 מה אנחנו מחפשים?\n✔️ תואר ראשון רלוונטי.\n✔️ שליטה גבוהה מאוד ב־SQL.\n✔️ ניסיון כאנליסט/ית– אפשרי גם ניסיון סטודנטיאלי.\n✔️ ראש גדול, יוזמה אישית ויכולת למידה גבוהה.",
+    "discovered_at": "2026-12-29T15:18:17.665560+00:00"
+  },
+  {
+    "company": "JFrog",
+    "title": "Senior Automation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "url": "https://join.jfrog.com/job/?job=8330463&gh_jid=8330463",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "TypeScript",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Selenium"
+    ],
+    "about": "At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, including the majority of the Fortune 100, trust JFrog as their control plane and single source of truth for…",
+    "requirements": "5+ years of experience with automation development in object-oriented programming languages\nExperience with Docker\nExperience with CI/CD tools like Jenkins, Shippable, TravisCI, or similar\nExperience with writing automation tests and frameworks for applications in Linux/ Unix environments\nExperience working with Selenium/ Cypress - an advantage",
+    "discovered_at": "2026-12-29T15:18:17.849179+00:00"
+  },
+  {
+    "company": "JFrog",
+    "title": "Senior Automation Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "url": "https://join.jfrog.com/job/?job=8345825&gh_jid=8345825",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Selenium"
+    ],
+    "about": "At JFrog, we’re reinventing DevSecOps to help the world’s greatest companies innovate. Our team of industry-leading software security experts is a true pioneer, constantly pushing the boundaries with original research and technological innovation. JFrog is a special place with a unique combination…",
+    "requirements": "5+ years of experience with automation development in object-oriented programming languages\nExperience with Docker\nExperience with CI/CD tools like Jenkins, Shippable, TravisCI, or similar\nExperience with writing automation tests and frameworks for applications in Linux/ Unix environments\nExperience working with Selenium/ Cypress - an advantage",
+    "discovered_at": "2026-12-29T15:18:17.853489+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת תוכנה בכיר/ה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22422/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "LLM"
+    ],
+    "about": "הזדמנות להצטרף לצוות פיתוח העוסק במערכות בינה מלאכותית, פתרונות מבוססי דאטה ואינטגרציות ענן בסביבה ארגונית מורכבת. התפקיד כולל פיתוח שירותי Backend מקצה לקצה, משלב התכנון ועד העלייה לייצור והתחזוקה.",
+    "requirements": "ניסיון של יותר מארבע שנים בפיתוח תוכנה.\nתואר ראשון במדעי המחשב או בהנדסת תוכנה, או הכשרה טכנולוגית רלוונטית.\nניסיון בפיתוח תוכנה ב-Python.\nניסיון בפיתוח צד שרת (Backend).\nניסיון בפיתוח פתרונות מבוססי מודלי שפה.\nיכולת עבודה עצמאית ולקיחת משימות מקצה לקצה.\nיתרון משמעותי\nניסיון בכתיבת קוד Python ברמת ייצור ובפיתוח ממשקי API.\nניסיון מעשי בפיתוח בענן, בפרט בשירותי Google.\nניסיון בעבודה עם מסדי נתונים ואינטגרציות בין מערכות.\nהיכרות עם OAuth 2.0, OIDC או JWT.\nניסיון בשירותי AI מנוהלים כגון Vertex AI, Gemini, Vector Search או Document AI.\nניסיון בהערכת פתרונות ובבדיקות רגרסיה למודלי שפה.\nמלל חופשי\nמשרה היברידית באזור רמת גן קו רכבת עם אפשרות לעבודה מהבית יומיים בשבוע. נדרשת התאמה לסיווג ביטחוני סודי.",
+    "discovered_at": "2026-12-29T15:18:18.256954+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/22404/",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Qlik",
+      "SSIS",
+      "ETL",
+      "DWH",
+      "SQL Server"
+    ],
+    "about": "",
+    "requirements": "מעל שנתיים ניסיון ב-Python\nמעל שנתיים ניסיון ב-Big Data, בדגש על Spark/PySpark\nיכולת כתיבת שאילתות SQL מורכבות\nניסיון עם עולמות DWH, Data Lake ותהליכי ETL/ELT\nניסיון בעבודה בתהליכי CI/CD\nאחריות, עצמאות, יכולת ארגון ויוזמה\nיכולת עבודה בצוות ויחסי אנוש טובים\nיתרון משמעותי\nניסיון בטכנולוגיות Data של Microsoft, כולל SSIS ו-SQL Server\nניסיון בעבודה עם בסיס נתונים Teradata\nהיכרות עם Qlik Sense ו-Quilliup\nהיכרות עם העולם הבנקאי",
+    "discovered_at": "2026-12-29T15:18:18.258494+00:00"
+  },
+  {
+    "company": "Mobileye",
+    "title": "Deep Learning Algorithm Developer - SUN",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "about": "We are seeking a Deep Learning Algorithm Developer with strong software engineering skills.",
+    "requirements": "B.Sc. in Computer Science, Electrical Engineering, or related field.\nAdvanced degree (M.Sc. or Ph.D) in Computer Vision, Deep Learning, or Machine Learning- advantage.\n2+ years of experience in developing DL algorithms.\nPython programming skills.\nExperience with training transformers in PyTorch.",
+    "discovered_at": "2026-12-29T15:18:18.326725+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43925",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Spark"
+    ],
+    "about": "התפקיד כולל תכנון, פיתוח ותחזוקה של תהליכי הנדסת נתונים בסביבת Microsoft Fabric, יישום ארכיטקטורת Medallion, תכנון מודלי נתונים בשכבות והטמעת תהליכי CI/CD.",
+    "requirements": "ניסיון של שנתיים לפחות בהנדסת נתונים בסביבת Microsoft Fabric - חובה\nניסיון בבניית Data Pipelines, ביישום תהליכי Ingestion ובעבודה עם Spark Notebooks - חובה\nהיכרות מעמיקה עם ארכיטקטורת Medallion ועם עקרונות ארגון הנתונים בשכבות - חובה\nניסיון בפיתוח תהליכים גנריים ומנועי תצורה (Configuration-Driven Pipelines) - חובה\nניסיון באינטגרציה עם מערכות ארגוניות, כגון SAP ומערכות רייז - חובה\nהיכרות עם חיבור מקורות נתונים מקומיים (On-Premises) לענן, לרבות Data Gateway ו־Landing Zone - חובה\nניסיון בעבודה עם תהליכי CI/CD וביישום בקרות איכות נתונים - חובה\nיכולת להבין נתונים ולכתוב מסמכי אפיון עסקיים וטכניים ומסמכי Source-to-Target - חובה",
+    "discovered_at": "2026-12-29T15:18:18.397510+00:00"
+  },
+  {
+    "company": "Payoneer",
+    "title": "Cyber Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "url": "https://www.payoneer.com/careers/position/8508789/?gh_jid=8508789",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "LLM",
+      "Linux"
+    ],
+    "about": "Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers,…",
+    "requirements": "5+ years of hands on experience in a combined Security Engineering and Analyst (SecOps) role.\nProven experience deploying, managing and tuning EDR/XDR, SIEM and email security gateways.\nStrong knowledge of Windows, macOS and Linux internals, networking (TCP/IP, HTTP/S, DNS) and frameworks such as MITRE ATT&CK, the Cyber Kill Chain and the OWASP Top 10.\nHands on scripting for automation and analysis, and experience with at least one major cloud platform (AWS, Azure or GCP).\nExperience with detection as code, infrastructure as code or CI/CD, and knowledge of web application security fundamentals (SQLi, XSS).\nPractical experience working with LLMs and AI assistants, and solid understanding of AI security risks (data leakage, Shadow AI, prompt injection, excessive agent permissions).\nExperience building AI agents, MCP servers or tool based workflows, and with AIDR, DLP, CASB/SSE, ITDR or SSPM…",
+    "discovered_at": "2026-12-29T15:18:18.499120+00:00"
+  },
+  {
+    "company": "Torq",
+    "title": " IT System Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://job-boards.greenhouse.io/torq/jobs/6268312004",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "AWS",
+      "GCP",
+      "Terraform"
+    ],
+    "about": "Skeletons, lasers, tattoo buses — the Torq brand grabs attention like nothing else in cybersecurity. And we're growing like crazy, backed by Series D funding, 200% employee growth, and 300% revenue growth. Fueling Torq's momentum is our game-changing AI SOC platform, backed by a team and culture…",
+    "requirements": "3+ years of experience as a systems engineer, IT engineer, or in a similar role, ideally in a fast-growing company.\nHands-on experience administering identity and access management, including SSO, MFA, and directory services.\nExperience managing endpoints with an MDM solution across macOS and Windows.\nScripting skills in Python, Bash, or PowerShell, and automating repetitive work.\nA solid grasp of networking fundamentals and security best practices.\nStrong troubleshooting skills, clear communication, and ownership from first report to final fix.\nExperience at a security or SaaS company.\nExperience with cloud infrastructure (AWS or GCP) and infrastructure as code.\nFamiliarity with no-code automation for streamlining IT and security workflows.\nWe build AI for a living,  and we encourage candidates to use it to prep, research, and sharpen their best work. But we're hiring humans, not chatbots. We…",
+    "discovered_at": "2026-12-29T15:18:18.699699+00:00"
+  },
+  {
+    "company": "Qualcomm Israel",
+    "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://careers.qualcomm.com/careers/job/446723031153",
+    "experience": "1+ שנות ניסיון",
+    "min_yoe": 1,
+    "seniority": "student",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "Computer Vision",
+      "Linux",
+      "Git"
+    ],
+    "about": "Our team focuses on cutting-edge AI research and development, exploring new algorithms, architectures, and approaches to improve the efficiency and capabilities of modern AI systems.",
+    "requirements": "* Currently enrolled full-time in an MSc program at a university or recognized academic institution, in a STEM field (e.g., Electrical Engineering, Computer Science, Mathematics, Physics, or a related field).\n* At least one year of studies remaining at the start of the position.\n* Hands-on experience with Python and PyTorch (or a similar framework).\n* Strong foundations in linear algebra, probability, and optimization.\n* Experience training neural networks.\n* Comfortable working in Linux and Git.\n* Good command of English.\n* Strong analytical, troubleshooting, and learning skills.\n* Ability to work effectively in a multidisciplinary engineering team.\nPreferred Qualifications\n* Experience with computer vision, such as CNNs, Vision Transformers, object detection, or segmentation.\n* Familiarity with modern deep learning architectures (e.g., Transformers, generative models).\n* Experience with GPUs,…",
+    "discovered_at": "2026-12-29T15:18:19.352065+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "מומחה/ית יישום סייבר ותשתיות, Linux ו AI Security – באר יעקב",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "באר יעקב",
+    "url": "https://experis.co.il/job/247002",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "LLM",
+      "Linux"
+    ],
+    "about": "הזדמנות להשתלב בתפקיד טכנולוגי המשלב אבטחת תשתיות Linux, הטמעת פתרונות סייבר והובלת תהליכי אבטחת AI בארגון טכנולוגי מוביל!",
+    "requirements": "✅ לפחות 3 שנות ניסיון באבטחת מידע או סייבר – חובה.\n✅ ניסיון מעשי משמעותי בעבודה עם Linux, כולל CLI, ניהול הרשאות ותהליכים – חובה.\n✅ היכרות טכנית עם מודלי שפה (LLMs) וסיכוני אבטחה בעולם ה-AI.\n✅ יכולת כתיבת נהלים ומדיניות אבטחת מידע.\n✅ חשיבה אנליטית, עצמאות ויכולת להוביל תהליכים טכנולוגיים.\nיתרון משמעותי:\nניסיון בהקשחת Linux, אבטחת קונטיינרים ועבודה עם תקני CIS/SCAP.\nשליחת קו\"ח",
+    "discovered_at": "2026-12-29T15:18:19.355095+00:00"
+  },
+  {
+    "company": "Experis (Manpower)",
+    "title": "דרושה מפתחת אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב",
+    "url": "https://experis.co.il/job/244600",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [],
+    "about": "– אחריות על פיתוח טכנולוגיות חדשות להרכבות ובדיקות בתחום הרכיבים המיניאטוריים לתעשייה הרפואית",
+    "requirements": "– תואר ראשון בהנדסת מכונות / מכטרוניקה\n– ניסיון של 4 שנים בפיתוח מוצרים מולטי-דיסציפלינריים\n– ניסיון בתחום האוטומציה\n– הכרת שיטות ייצור: עיבוד שבבי,\nSheet metal\n, הדפסות 3\n– ניסיון בעבודה עם\nSolidWorks\n– שליטה ביישומי\nOffice\n– אנגלית ברמה גבוהה (דיבור, קריאה וכתיבה)\n– שימוש בכלי\n– ניסיון מוכח בהובלת פרויקטים מולטי-דיסציפלינריים משלב תכנון ועד ייצור\n– היכרות עם התקן\nISO 13485\n– ניסיון בעבודה עם מערכות\nשליחת קו\"ח",
+    "discovered_at": "2026-12-29T15:18:19.357368+00:00"
   }
 ]

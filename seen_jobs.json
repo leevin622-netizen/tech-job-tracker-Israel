@@ -10266,7 +10266,8 @@
     ],
     "discovered_at": "2026-12-12T22:56:04.770790+00:00",
     "about": "לארגון גדול ומוביל דרוש/ה מהנדס/ת Windows וענן בכיר/ה לתפקיד טכנולוגי מאתגר, הכולל עבודה Hands-on בסביבות Enterprise מורכבות, ניהול תשתיות Microsoft והובלת פרויקטים בתחום הענן.",
-    "requirements": "לפחות\n5 שנות ניסיון Hands-on\nבניהול תשתיות Windows בארגוני Enterprise המונים מעל 1,000 משתמשים.\nלפחות\n5 שנות ניסיון\nבתפעול ותחזוקת סביבות הכוללות 700 שרתים ומעלה.\nלפחות\n5 שנות ניסיון מעשי ב-Microsoft Azure ו-M365\n, כולל Entra ID, Azure VMs, Backup ו-Security.\nלפחות\nשנת ניסיון בניהול Microsoft Fabric ו-Microsoft Power Platform\n.\nהסמכה בתוקף\n, אחת מהבאות:\nMicrosoft Azure Administrator Associate\nWindows Server Hybrid Administrator Associate\nידע וניסיון נוספים:\nידע מעמיק ב-Windows Server 2019/2022/2025.\nניסיון עם Active Directory, GPO, IIS ו-Windows Cluster.\nהיכרות עם SCCM, SCOM, WSUS ו-MS-SQL.\nניסיון בכתיבת סקריפטים ב-PowerShell או Python.\nידע בניהול זהויות ואבטחת ענן: MFA, Conditional Access.\nניסיון בכלי אוטומציה כגון Terraform ו-ARM Templates.\nהיכרות עם Azure Landing Zone – יתרון."
+    "requirements": "לפחות\n5 שנות ניסיון Hands-on\nבניהול תשתיות Windows בארגוני Enterprise המונים מעל 1,000 משתמשים.\nלפחות\n5 שנות ניסיון\nבתפעול ותחזוקת סביבות הכוללות 700 שרתים ומעלה.\nלפחות\n5 שנות ניסיון מעשי ב-Microsoft Azure ו-M365\n, כולל Entra ID, Azure VMs, Backup ו-Security.\nלפחות\nשנת ניסיון בניהול Microsoft Fabric ו-Microsoft Power Platform\n.\nהסמכה בתוקף\n, אחת מהבאות:\nMicrosoft Azure Administrator Associate\nWindows Server Hybrid Administrator Associate\nידע וניסיון נוספים:\nידע מעמיק ב-Windows Server 2019/2022/2025.\nניסיון עם Active Directory, GPO, IIS ו-Windows Cluster.\nהיכרות עם SCCM, SCOM, WSUS ו-MS-SQL.\nניסיון בכתיבת סקריפטים ב-PowerShell או Python.\nידע בניהול זהויות ואבטחת ענן: MFA, Conditional Access.\nניסיון בכלי אוטומציה כגון Terraform ו-ARM Templates.\nהיכרות עם Azure Landing Zone – יתרון.",
+    "closed_at": "2026-12-31T14:44:31.315396+00:00"
   },
   {
     "company": "Logica-it",
@@ -16182,7 +16183,8 @@
     ],
     "discovered_at": "2026-12-12T22:56:15.713237+00:00",
     "about": "Bluevine is the banking platform for small businesses that need to keep moving, redefining how entrepreneurs manage their money.",
-    "requirements": "6+ years of experience in IT engineering, systems administration and advanced IT support within a fast-paced technology startup or global product company.\n2+ years of hands-on experience administering or integrating enterprise AI tools, such as ChatGPT Enterprise, Claude, Gemini, GitHub Copilot, OpenAI APIs, or custom LLM bots.\nAdvanced Jira administration experience, including designing and implementing complex configurations and automations.\nExperience administering Google Workspace at enterprise scale, including Google APIs, security controls, and directory integrations.\nScripting skills in Python, Bash, or PowerShell, with practical experience using automating IT processes.\nExperience managing macOS and Windows through enterprise MDM platforms such as Jamf Pro or Microsoft Intune, and administering identity providers such as Okta or Microsoft Entra ID.\nFluent written and spoken English, with the ability to collaborate across global teams and explain technical concepts clearly to technical and non-technical audiences.\nExperience building RAG-based knowledge solutions, custom GPTs, or AI-powered triage bots within Slack, Teams, or IT service management platforms."
+    "requirements": "6+ years of experience in IT engineering, systems administration and advanced IT support within a fast-paced technology startup or global product company.\n2+ years of hands-on experience administering or integrating enterprise AI tools, such as ChatGPT Enterprise, Claude, Gemini, GitHub Copilot, OpenAI APIs, or custom LLM bots.\nAdvanced Jira administration experience, including designing and implementing complex configurations and automations.\nExperience administering Google Workspace at enterprise scale, including Google APIs, security controls, and directory integrations.\nScripting skills in Python, Bash, or PowerShell, with practical experience using automating IT processes.\nExperience managing macOS and Windows through enterprise MDM platforms such as Jamf Pro or Microsoft Intune, and administering identity providers such as Okta or Microsoft Entra ID.\nFluent written and spoken English, with the ability to collaborate across global teams and explain technical concepts clearly to technical and non-technical audiences.\nExperience building RAG-based knowledge solutions, custom GPTs, or AI-powered triage bots within Slack, Teams, or IT service management platforms.",
+    "closed_at": "2026-12-31T14:44:41.091590+00:00"
   },
   {
     "company": "Bluevine",
@@ -27299,8 +27301,7 @@
     ],
     "discovered_at": "2026-12-22T17:05:59.797306+00:00",
     "about": "התפקיד כולל ביצוע בדיקות איכות לתוצרי דאטה, טבלאות, מודלים ומאגרי מידע, אימות נכונות הנתונים וסיוע בפיתוח בדיקות ובקרות אוטומטיות לאיכות הנתונים באגם.",
-    "requirements": "ניסיון של שנתיים לפחות כבודק/ת נתונים או  Data Analyst - חובה\nשליטה גבוהה בSQL, כולל CTE, Aggregations, Joins  ו- Window Functions - חובה\nניסיון ב- Python - חובה\nניסיון בבדיקת תוצרי דאטה מול אפיונים עסקיים וטכניים – חובה\nהבנה של מבני נתונים רלציוניים ותהליכי עיבוד נתונים – חובה\nיכולת ניתוח נתונים, איתור חריגות וחקירת פערים – חובה\nניסיון עם Google BigQuery  ו- GCP – יתרון\nהיכרות עם Dataform – יתרון\nהיכרות עם Data Vault 2.0- יתרון\nניסיון עם Oracle – יתרון\nהיכרות עם כלי Data Quality ו- Data Governance - יתרון",
-    "closed_at": "2026-12-28T16:55:16.857664+00:00"
+    "requirements": "ניסיון של שנתיים לפחות כבודק/ת נתונים או  Data Analyst - חובה\nשליטה גבוהה בSQL, כולל CTE, Aggregations, Joins  ו- Window Functions - חובה\nניסיון ב- Python - חובה\nניסיון בבדיקת תוצרי דאטה מול אפיונים עסקיים וטכניים – חובה\nהבנה של מבני נתונים רלציוניים ותהליכי עיבוד נתונים – חובה\nיכולת ניתוח נתונים, איתור חריגות וחקירת פערים – חובה\nניסיון עם Google BigQuery  ו- GCP – יתרון\nהיכרות עם Dataform – יתרון\nהיכרות עם Data Vault 2.0- יתרון\nניסיון עם Oracle – יתרון\nהיכרות עם כלי Data Quality ו- Data Governance - יתרון"
   },
   {
     "company": "Ness",
@@ -29469,7 +29470,7 @@
   },
   {
     "company": "Elbit Systems Ltd",
-    "title": "senior system engineer",
+    "title": "Senior System Engineer",
     "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
     "referral_type": "הגשה ישירה",
     "location": "Holon",
@@ -32382,7 +32383,8 @@
     ],
     "about": "abra's Microsoft Solutions division is looking for an experienced Technology Architect to design and lead technology solutions and integrations in a cloud-based enterprise ERP environment, including interfaces with international manufacturers' systems. The role calls for expertise in the…",
     "requirements": "Experience in the architecture and development of complex enterprise systems.\nExperience with Azure and its integration services: Service Bus, Logic Apps, Functions and API Management.\nExpertise in REST APIs, distributed systems and asynchronous processes.\nProven experience investigating complex production issues.\nFamiliarity with Azure DevOps and CI/CD.\nTechnology leadership skills and experience working with multiple interfaces.\nFamiliarity with ERP systems and logistics processes.\nWe use cookies and similar tools on our website to improve your browsing experience, as well as for information security, statistics, profiling, and marketing. By continuing to browse this site, you agree to this. You can read more about it in our",
-    "discovered_at": "2026-12-27T12:42:22.899329+00:00"
+    "discovered_at": "2026-12-27T12:42:22.899329+00:00",
+    "closed_at": "2026-12-31T14:46:02.525002+00:00"
   },
   {
     "company": "abra",
@@ -34490,7 +34492,8 @@
     ],
     "about": "Our team focuses on cutting-edge AI research and development, exploring new algorithms, architectures, and approaches to improve the efficiency and capabilities of modern AI systems.",
     "requirements": "* Currently enrolled full-time in an MSc program at a university or recognized academic institution, in a STEM field (e.g., Electrical Engineering, Computer Science, Mathematics, Physics, or a related field).\n* At least one year of studies remaining at the start of the position.\n* Hands-on experience with Python and PyTorch (or a similar framework).\n* Strong foundations in linear algebra, probability, and optimization.\n* Experience training neural networks.\n* Comfortable working in Linux and Git.\n* Good command of English.\n* Strong analytical, troubleshooting, and learning skills.\n* Ability to work effectively in a multidisciplinary engineering team.\nPreferred Qualifications\n* Experience with computer vision, such as CNNs, Vision Transformers, object detection, or segmentation.\n* Familiarity with modern deep learning architectures (e.g., Transformers, generative models).\n* Experience with GPUs,…",
-    "discovered_at": "2026-12-29T15:18:19.352065+00:00"
+    "discovered_at": "2026-12-29T15:18:19.352065+00:00",
+    "closed_at": "2026-12-31T14:44:12.387782+00:00"
   },
   {
     "company": "Experis (Manpower)",
@@ -35257,5 +35260,354 @@
     "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
     "requirements": "",
     "discovered_at": "2026-12-30T21:06:27.361596+00:00"
+  },
+  {
+    "company": "AppsFlyer",
+    "title": "Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Herzliya",
+    "url": "https://careers.appsflyer.com/jobs/position/8964692002?gh_jid=8964692002",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "Scala",
+      "Spark",
+      "LLM",
+      "ETL",
+      "DWH",
+      "dbt"
+    ],
+    "about": "AppsFlyer is known for its massive backend production. In any given second, our servers produce valuable insights from millions of incoming events, crunching our users’ data, serving requests and communicating on a massive scale. We value",
+    "requirements": "3-5 years of development experience in backend and microservices architecture, with a passion for excellence\nStrong server-side engineering skills\nExperience building and maintaining ETL pipelines and data warehouses in production\nExperience with LLM-based systems, such as retrieval/RAG, agents, tool use or MCP integrations\nAn evaluation mindset: you measure quality, not just ship features\nB.Sc. in computer science or an equivalent\nA drive to get things done, especially as part of a team\nAbility to adapt quickly to change, and a desire to learn and grow\nAppreciation for best practices and an itch to raise and act on ideas for improvement\nBonus points\nBig Advantage - Hands-on experience with Scala and/or Python, and with Spark for large-scale data processing\nExperience with dbt, vector search or hybrid retrieval\nExperience building eval frameworks or golden datasets for AI systems\nExperience with…",
+    "discovered_at": "2026-12-31T14:48:20.785257+00:00"
+  },
+  {
+    "company": "Armis",
+    "title": "Staff Software Engineer (Armis/Veza)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://careers.servicenow.com/jobs/jbr0002097/staff-software-engineer-armisveza/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [
+      "Python"
+    ],
+    "about": "It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the…",
+    "requirements": "5+ years of experience with Python\nNetworking and Network Equipment Background: In-depth understanding of networking protocols (TCP/IP, UDP, etc.), network architectures, and experience working with various network equipment (routers, switches, firewalls, WLC, etc.)\nExperience with developing and maintaining production, enterprise-level systems\nExperience with system architecture and finding creative solutions to complex problems\nExperience in dealing with performance and high-scale systems\nThe mentality of a team player, a sense of ownership and urgency, versatility, and eagerness to learn new concepts and improve\nAdditional information\nWork Personas\nWe approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work…",
+    "discovered_at": "2026-12-31T14:48:20.791436+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "C++",
+      "C#",
+      "SQL",
+      "NoSQL",
+      "AWS"
+    ],
+    "about": "",
+    "requirements": "- Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems\n- Experience in debugging, profiling, and implementing software engineering best practices in large-scale systems\n- Experience in professional, non-internship software development\n- Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design\n- Experience building complex software systems that have been successfully delivered to customers\n- 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience\n- Bachelor's degree in computer science or equivalent\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace…",
+    "discovered_at": "2026-12-31T14:48:20.908375+00:00"
+  },
+  {
+    "company": "Earnix",
+    "title": "Senior Backend Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://www.comeet.com/jobs/earnix/93.00B/senior-backend-engineer/F9.77C",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Excel",
+      "Oracle"
+    ],
+    "about": "As a Senior Backend Engineer on the Infrastructure team, you will deliver new features and build the infrastructure that lets our product perform and scale.",
+    "requirements": "You’ll do it using:\nProven experience as a Backend Engineer, with a focus on infrastructure, for at least 6-7 years in a fast-paced environment.\nExperience with performance and scaling in Java applications, working with cloud services.\nStrong proficiency in Java.\nExperience with relational databases (advantage: JPA/hibernate/Eclipse Link)\nDeep understanding of cloud platforms (advantage for working with AWS services: EC2, S3, Fargate, Autoscaling with ECS, RDS).\nExperience with containerization and orchestration tools like Docker and Kubernetes.\nOther relevant technologies: JBoss, PostgreSQL, and Oracle DB.\nHands-on experience using AI tools and technologies to accelerate development, testing, and problem-solving, and openness to integrating AI into everyday engineering workflows.\nYou’ll excel by:\nCollaborating effectively with cross-functional teams and communicating ideas clearly.\nProblem-solving…",
+    "discovered_at": "2026-12-31T14:48:21.219923+00:00"
+  },
+  {
+    "company": "Elbit Systems Ltd",
+    "title": "Acoustic AI & Signal Processing Algorithms Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Holon",
+    "url": "https://elbitsystemscareer.com/job/?jid=21393",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "Embedded"
+    ],
+    "about": "We are looking for an AI & Algorithms Engineer with a strong background in Acoustics/Audio/Speech and Digital Signal Processing (DSP) to join our core team developing next-generation intelligent acoustic system",
+    "requirements": "B.Sc. in Electrical Engineering, Physics, Computer Science, or a related field\n2+ years of hands-on experience developing AI / ML models\nStrong foundation in DSP: time-frequency analysis, filtering, noise reduction, estimation/detection theory, and multi-channel processing fundamentals\nProficiency in Python (NumPy, SciPy, pandas) and PyTorch, with experience in experiment tracking and ML workflows (e.g., ClearML, MLflow)\nStrong analytical and systems thinking, independence, and a passion for solving complex problems with real-world data\nNice to Have\nM.Sc. / Ph.D. in a relevant field and/or broader experience\nExperience in Acoustics, Speech Enhancement, Source Separation, Audio Event Detection in harsh/noisy environments, Sonar, Radar, or Vibration/Seismic processing\nHands-on experience with Array Signal Processing / Microphone Arrays. Familiarity with localization and spatial filtering…",
+    "discovered_at": "2026-12-31T14:48:21.522732+00:00"
+  },
+  {
+    "company": "G-stat",
+    "title": "מנהל/ת מכירות למגזר הממשלתי  דאטה, אנליזה ו-AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://g-stat.com/careers/#job-JB-3278",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [],
+    "about": "מנהל/ת מכירות למגזר הממשלתי | דאטה, אנליזה ו-AIיודע/ת לפתוח דלתות במשרדי ממשלה, ולא עוצר/ת עד שהמכרז נסגר? בוא/י נדבר.",
+    "requirements": "מה חייבים להביא?• ניסיון מוכח בכניסה למכרזים ממשלתיים ובזכייה בהם\nניסיון במכירת שירותים או פתרונות טכנולוגיים לארגונים\nהיכרות טובה עם תהליכי הרכש הממשלתי\nרשת קשרים פעילה במשרדי ממשלה ובגופים ציבוריים\nיכולת להתחבר לאנשי נתונים ואנליזה ולדבר בשפה שלהם\nרעב למכור, יוזמה והתמדה גם בתהליכים ארוכים\nיכולת ניסוח והצגה ברמה גבוהה\nניידות\nמה ייתן לך יתרון?\nניסיון במכירת פרויקטים של דאטה, BI או AI",
+    "discovered_at": "2026-12-31T14:48:21.801643+00:00"
+  },
+  {
+    "company": "Kaltura",
+    "title": "AI Engineering Team Leader",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Bnei Brak, Israel",
+    "url": "https://www.comeet.com/jobs/kaltura/E2.00D/ai-engineering-team-leader/2A.778",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Redis",
+      "Elasticsearch",
+      "Machine Learning",
+      "LLM"
+    ],
+    "about": "Kaltura (NYSE: KLTR) is a global software company on a mission to transform digital experiences from one-way interactions into intelligent, personalized conversations that move people forward.",
+    "requirements": "The role\nWe're looking for a backend team lead to build and lead the team behind the core platform for Kaltura's agentic AI products. This is backend and distributed systems work at its heart: the services, APIs, data stores and async pipelines that power our real-time conversational agents and offline video generation, made reliable, observable and multi-tenant at enterprise scale.\nYou'll lead a team of senior backend engineers that owns foundational components (the orchestration engine, a skills and configuration registry, an integration gateway, a memory and retrieval service, evaluation and tracing infrastructure) that multiple product teams and, eventually, customers build on. You'll set the technical direction, stay hands-on in design and code, and be accountable for what the team ships. The AI models already work.\nThe day-to-day\n:\nLead, grow and mentor a team of backend engineers:…",
+    "discovered_at": "2026-12-31T14:48:22.003213+00:00"
+  },
+  {
+    "company": "Lemonade",
+    "title": "Senior Product Data Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "TLV",
+    "url": "https://jobs.ashbyhq.com/Lemonade/2a926cd3-bf5a-4520-b985-f7a8d9de7343",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "Looker",
+      "DWH",
+      "dbt"
+    ],
+    "about": "We're looking for a Senior Product Data Analyst to help our Product team find the opportunities hiding in our data. You'll join the Analytics team and work alongside Product on key decisions, from early research to the final recommendation. You'll also build the AI tools that let everyone else find…",
+    "requirements": "- 5+ years as a product, data, or business analyst, ideally at a fast-growing consumer company\n- A clear understanding of how product managers work and what they need to decide\n- AI tools you've built that others adopted, like agents, skills, or evals (be ready to show us)\n- Strong SQL skills, hands-on experience with BI tools like Looker, Tableau, or Mixpanel, and a solid grasp of A/B testing best practices\n- Experience with data modeling and metric definitions, such as dbt, semantic layers, or metric glossaries\n- Ready to work in an office environment most days of the week",
+    "discovered_at": "2026-12-31T14:48:22.363946+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מהנדס/ת הגנה בסייבר",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו, Israel",
+    "url": "https://logica-it.com/jobs/22433/",
+    "experience": "7+ שנות ניסיון",
+    "min_yoe": 7,
+    "seniority": "senior",
+    "skills": [],
+    "about": "ארגון גדול מגייס מהנדס/ת הגנה בסייבר להשתלבות בעשייה טכנולוגית משמעותית. התפקיד כולל תפעול, תחזוקה, תכנון והטמעה של מערכות הגנה בסייבר והובלת שיפור תהליכים.",
+    "requirements": "לפחות 7 שנות ניסיון בתפעול ותחזוקת מערכות אבטחת מידע בארגוני Enterprise.\nניסיון מעשי בהטמעה ובתחזוקה של F5 ASM/APM/LTM.\nניסיון מעשי בהטמעה ובתחזוקה של Check Point FW.\nניסיון מעשי בהטמעה ובתחזוקה של פתרון WAF ענני של יצרן מוביל.\nיתרון משמעותי\nקורסים רלוונטיים באבטחת מידע ובהגנת סייבר.\nניסיון בהובלת פרויקטים גדולים בתחום אבטחת המידע והגנת הסייבר.\nניסיון עם Radware WAF, IBM DataPower או Fortinet FW.\nהיכרות עם NAC, ובפרט Forescout, או עם CyberArk PIM.\nניסיון עם Secure Web Gateway, MFT, כספות, DSPM/DLP, OPSWAT או Mail Security.\nמלל חופשי\nהמשרה ממוקמת בתל אביב וזמינה במתכונת היברידית.",
+    "discovered_at": "2026-12-31T14:48:22.366026+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "Data Scientist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים, Israel",
+    "url": "https://logica-it.com/jobs/22431/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [],
+    "about": "יישום מודלים סטטיסטיים ומתמטיים בנושאים השונים. שימוש ב- Big Data באמצעות בניית מודלים, פיתוח ושימוש באלגוריתמים וניתוח העברה לייצור ביחידות הפיתוח וסיוע למנהל המוצר וליחידה העסקית בהטמעה",
+    "requirements": "3 שנות ניסיון ומעלה בתפקידי דאטה מתוכן שנה אחת לפחות ב- Data Sceince\nתואר ראשון בהנדסה / מדעי המחשב / סטטיסטיקה / חקר ביצועים / מתמטיקה או בוגר יחידה טכנולוגית שעסק בתחום הרלוונטי\nמיקום: ירושלים, הר חוצבים. מודל עבודה היברידי",
+    "discovered_at": "2026-12-31T14:48:22.367025+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת COBOL",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "חולון, Israel",
+    "url": "https://logica-it.com/jobs/22430/",
+    "experience": "3+ שנות ניסיון",
+    "min_yoe": 3,
+    "seniority": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Django",
+      "SQL Server"
+    ],
+    "about": "הזדמנות להצטרף כמפתח/ת COBOL, בתפקיד המשלב פיתוח ותחזוקה של מערכות תשלומים מרכזיות, אוטומציה ותפעול מערכות ליבה בסביבת Micro Focus.",
+    "requirements": "לפחות 3 שנות ניסיון בפיתוח ותחזוקת COBOL\nלפחות 3 שנות ניסיון בפיתוח בסביבות Windows\nהיכרות ברמה גבוהה עם Python\nניסיון בפיתוח אינטגרציות REST API\nניסיון מעשי ב-Windows Server ובפתרון תקלות תוכנה ותשתית\nניסיון בכתיבת סקריפטים ב-Python וב-PowerShell\nניסיון בעבודה עם GitLab או GitHub ו-CI/CD\nזמינות לעבודה בשעות בלתי שגרתיות בעת הצורך\nיתרון משמעותי\nהיכרות עם Micro Focus\nניסיון ב-FastAPI או Flask\nהיכרות עם SQL Server\nניסיון במערכות ליבה פיננסיות",
+    "discovered_at": "2026-12-31T14:48:22.368682+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מתכנת/ת MF בכיר/ה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "לוד, Israel",
+    "url": "https://logica-it.com/jobs/22415/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "SQL",
+      "Node.js"
+    ],
+    "about": "הזדמנות להצטרף לתפקיד מתכנת/ת MF מנוסה בענף התשלומים, לפיתוח ותחזוקה של מערכת עמלות מורכבת בסביבת COBOL ו-Natural.",
+    "requirements": "לפחות 5 שנות ניסיון בפיתוח בשפת Natural\nלפחות 5 שנות ניסיון בפיתוח בשפת COBOL\nלפחות 5 שנות ניסיון בעבודה מול DB2 ו-ADABAS\nניסיון בכתיבת שאילתות SQL ובהגדרת מבני נתונים\nלפחות שנתיים ניסיון ב-JCL ובעבודה עם קובצי MF בסביבת TSO\nניסיון בכתיבת קוד ובתחקור עם טוויזר וקלוד ב-OPEN וב-MF\nיתרון משמעותי\nניסיון עם תשתיות התווכה CICS\nהיכרות או ניסיון בכתיבת Microservices ב-Node.js או בשפות דומות\nהיכרות עם טבלאות מרכזיות של בנק\nניסיון בכתיבת אפיונים\nיכולת למידה עצמאית, ניתוח נתונים ועבודת צוות",
+    "discovered_at": "2026-12-31T14:48:22.370521+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "ארכיטקט/ית Fabric ו-Azure Data",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "חיפה, Israel",
+    "url": "https://logica-it.com/jobs/20011/",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": null,
+    "skills": [
+      "Azure",
+      "Spark"
+    ],
+    "about": "ארכיטקט Microsoft Fabric ו-Azure Data Lake לתכנון ולהקמת תשתיות Data בסביבת Production, תוך הובלת פתרונות Data מורכבים בסביבת Azure.",
+    "requirements": "ניסיון בתכנון ובהקמת תשתיות Data בסביבת Production באמצעות Microsoft Fabric\nניסיון משמעותי ב-Data Engineering ובפיתוח תהליכי Data מורכבים\nניסיון בתחום Data Engineering או ארכיטקטורת Data במהלך השנתיים האחרונות\nניסיון מעשי בתשתיות Azure, לרבות Azure Data Factory, Synapse ו-Data Lake\nיתרון משמעותי\nניסיון בתכנון ובהקמת תשתיות Data באמצעות Databricks או טכנולוגיית Big Data מקבילה",
+    "discovered_at": "2026-12-31T14:48:22.439188+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מנתח/ת מערכות Oracle OM",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אור יהודה, Israel",
+    "url": "https://logica-it.com/jobs/21149/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "LLM",
+      "Oracle"
+    ],
+    "about": "מגייסת מנתח/ת מערכות ומיישם/ת בכיר/ה לתחום ניהול ההזמנות, עם ניסיון מעשי ב-Oracle Fusion Cloud. התפקיד כולל ניתוח ויישום פתרונות ותהליכים עסקיים בסביבה רב-מערכתית.",
+    "requirements": "לפחות 5 שנות ניסיון כ-Business Analyst, מנתח/ת מערכות או מיישם/ת מערכות\nניסיון מעשי ב-Oracle Fusion Cloud\nיתרון משמעותי\nניסיון באיסוף דרישות ובכתיבת מסמכי אפיון\nהבנה בארכיטקטורת אינטגרציות ובתהליכים רב-מערכתיים\nניסיון בתהליכי Subscription וב-Recurring Orders\nניסיון בעבודה עם APIs וכלי אינטגרציה\nניסיון בחיבור Oracle Fusion למערכות צד שלישי\nרקע בפרויקטי טרנספורמציה דיגיטלית ובאוטומציה של תהליכים\nהיכרות מעשית עם Generative AI ו-AI Agents",
+    "discovered_at": "2026-12-31T14:48:22.440898+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מנהל/ת הדרכה והטמעת מערכות מידע",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43935",
+    "experience": "2+ שנות ניסיון",
+    "min_yoe": 2,
+    "seniority": "lead",
+    "skills": [],
+    "about": "התפקיד כולל ניהול פרויקטי הדרכה והטמעה של מערכות מידע בקהילה ובבתי החולים, ניהול מקצועי וישיר של צוותי מדריכים, ליווי והכשרת מדריכים, איתור צרכים מהשטח ובניית פתרונות הדרכה מותאמים, ניהול ספקים ומשאבים, תכנון לוחות זמנים, בקרה על ביצוע ההדרכות בשטח והובלת תהליכי הערכה, הפקת לקחים ושיפור מתמיד של…",
+    "requirements": "תואר ראשון בתחום רלוונטי, ובנוסף קורסים מתקדמים בתחום מערכות מידע או פיתוח הדרכה בהיקף של 300 שעות לפחות – חובה.\nבהיעדר תואר ראשון, נדרשת הכשרה מתקדמת בתחום מערכות מידע או פיתוח הדרכה בהיקף של 500 שעות לפחות – חובה.\nניסיון של שנתיים לפחות בתפקיד דומה - חובה.\nניסיון בניהול פרויקטי הדרכה והטמעת מערכות מידע חוצי ארגון – חובה.\nניסיון באיתור צרכים מהשטח ובבניית פתרונות הדרכה המותאמים לצורכי הלקוח – חובה.\nניסיון בניהול ישיר של מדריכים -חובה.\nניסיון בניהול לוחות זמנים ומשאבים מול לקוחות וספקים חיצוניים - חובה.\nנכונות לנסיעות ברחבי הארץ.",
+    "discovered_at": "2026-12-31T14:48:22.529552+00:00"
+  },
+  {
+    "company": "Ness",
+    "title": "מנהל/ת פרויקטים מערכות מידע",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "אזור המרכז, Israel",
+    "url": "https://www.ness-tech.co.il/careers/job/43937",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "lead",
+    "skills": [],
+    "about": "התפקיד כולל ניהול מחלקת מערכות המידע, הובלת הפעילות הטכנולוגית בארגון ואחריות על מערכות הליבה בסביבת AS400.",
+    "requirements": "השכלה רלוונטית - חובה.\nניסיון של 5 שנים ומעלה בניהול מערכות מידע – חובה.\nניסיון בניהול עובדים - חובה.\nניסיון בניהול סביבת AS400 – חובה.\nניסיון בניהול ספקים, תקציבים ופרויקטים אסטרטגיים – חובה.\nהבנה בתשתיות, תקשורת ואבטחת מידע – חובה.\nניסיון באפיון מערכות, כתיבת מסמכי דרישות וביצוע בדיקות – חובה.",
+    "discovered_at": "2026-12-31T14:48:22.530677+00:00"
+  },
+  {
+    "company": "Silverfort",
+    "title": "Senior Product Security Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv-Yafo, Israel",
+    "url": "https://www.comeet.com/jobs/silverfort/54.007/senior-product-security-engineer/43.471",
+    "experience": "6+ שנות ניסיון",
+    "min_yoe": 6,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure",
+      "Terraform",
+      "Machine Learning"
+    ],
+    "about": "Silverfort is on a mission to bring identity security everywhere – to every human, machine, and AI agent, both on-premises and in the cloud.",
+    "requirements": "6+ years of hands-on experience in application or product security at a software company or security vendor\nDeep knowledge of OWASP Top 10 and web, API, and cloud vulnerability classes, plus cryptography fundamentals (key management, TLS, hashing), with the ability to validate vulnerabilities in real code\nHands-on experience with SAST (Semgrep, Checkmarx, or similar), DAST (Burp Suite, OWASP ZAP), and SCA (Snyk, Dependabot, or Black Duck)\nPractical threat modeling experience, with a track record of making it useful for engineering teams\nStrong understanding of OAuth 2.0, OIDC, SAML, and JWT, and the security implications of each\nCloud-native security across AWS or Azure - workloads, containers, serverless, and IaC (Terraform) - and CI/CD pipeline security, including security gates and secrets management (Vault, AWS Secrets Manager, or similar)\nPython or Bash scripting for building security…",
+    "discovered_at": "2026-12-31T14:48:22.709182+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "Data Scientist - Supply Chain & Agentic AI",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/data-scientist-supply-chain-and-agentic-ai/95/105279051648",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM",
+      "Power BI",
+      "Tableau",
+      "Qlik"
+    ],
+    "about": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization…",
+    "requirements": "Skills and Experience\nM.Sc. (or B.Sc. with equivalent experience) in Operations Research, Industrial Engineering, Computer Science, Mathematics, Statistics, or Engineering\n5+ years of experience developing end-to-end AI/ML solutions in production environments, including 3+ years delivering optimization or decision-support models\nStrong optimization expertise: linear and mixed-integer programming, stochastic or robust optimization, simulation;\nHands-on experience building LLM-based agents or GenAI applications (tool use, orchestration, retrieval), including evaluation and guardrails\nStrong programming skills in Python and SQL; experience working with large-scale data systems (e.g., PySpark, Databricks) and open-source libraries (scikit-learn, pandas, NumPy)\nExperience in spare parts, inventory, logistics, supply chain or marketplace allocation problems\nExperience with reinforcement learning, causal inference, or forecasting, including tabular and time-series foundation models",
+    "discovered_at": "2026-12-31T14:48:23.005611+00:00"
   }
 ]

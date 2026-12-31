@@ -35609,5 +35609,104 @@
     "about": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization…",
     "requirements": "Skills and Experience\nM.Sc. (or B.Sc. with equivalent experience) in Operations Research, Industrial Engineering, Computer Science, Mathematics, Statistics, or Engineering\n5+ years of experience developing end-to-end AI/ML solutions in production environments, including 3+ years delivering optimization or decision-support models\nStrong optimization expertise: linear and mixed-integer programming, stochastic or robust optimization, simulation;\nHands-on experience building LLM-based agents or GenAI applications (tool use, orchestration, retrieval), including evaluation and guardrails\nStrong programming skills in Python and SQL; experience working with large-scale data systems (e.g., PySpark, Databricks) and open-source libraries (scikit-learn, pandas, NumPy)\nExperience in spare parts, inventory, logistics, supply chain or marketplace allocation problems\nExperience with reinforcement learning, causal inference, or forecasting, including tabular and time-series foundation models",
     "discovered_at": "2026-12-31T14:48:23.005611+00:00"
+  },
+  {
+    "company": "Amazon",
+    "title": "# Software Embedded Manager, K2 Apps, Annapurna Labs ",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Haifa, Israel",
+    "url": "https://www.amazon.jobs/en/jobs/10637818/software-embedded-manager-k2-apps-annapurna-labs",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "lead",
+    "skills": [
+      "AWS",
+      "Machine Learning",
+      "LLM",
+      "Embedded"
+    ],
+    "about": "",
+    "requirements": "- 3+ years of engineering team management experience\n- 10+ years of engineering experience\n- Knowledge of engineering practices and patterns for the full software/hardware/networks development life cycle, including coding standards, code reviews, source control management, build processes, testing, certification, and livesite operations\n- 8+ years of experience with C programming\n- Experience in communicating with users, other technical teams, and senior leadership to collect requirements, describe software product features, technical designs, and product strategy\n- Experience in recruiting, hiring, mentoring/coaching and managing teams of Software Engineers to improve their skills, and make them more effective, product software engineers\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or…",
+    "discovered_at": "2026-12-31T21:15:46.860791+00:00"
+  },
+  {
+    "company": "JFrog",
+    "title": "Senior Software Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "url": "https://join.jfrog.com/job/?job=8517428&gh_jid=8517428",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "TypeScript",
+      "Node.js",
+      "Docker",
+      "Kubernetes",
+      "Kafka"
+    ],
+    "about": "At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, including the majority of the Fortune 100, trust JFrog as their control plane and single source of truth for…",
+    "requirements": "5+ years as a Software Engineer, with a record of owning complex systems in production\nDeep knowledge and hands-on experience with design patterns, data structures and software design, including functional and non-functional requirements\nStrong experience with Java and/or Node.js with TypeScript\nExperience with microservices, Docker and Kubernetes (K8s), and with integrating services through APIs and events\nExperience working AI tools in a systematic manner, with concrete examples from your daily work\nExperience with billing, subscriptions, licensing, entitlements or order-to-cash systems- Advantage\nExperience splitting a large system into services without a big-bang rewrite - Advantage\nExperience with event-driven systems and message brokers such as Kafka - Advantage",
+    "discovered_at": "2026-12-31T21:15:47.456021+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Principal Backend & AI Engineer (Cortex AgentiX)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal-Engineer-Software-Cortex-XSOAR-XSIAM-_JR-014644",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "lead",
+    "skills": [
+      "Python",
+      "Go",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "LLM"
+    ],
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…",
+    "requirements": "Your Experience:\n8+ years of software engineering experience, with deep expertise designing and building scalable, distributed backend systems using Go and/or Python.\nHands-on experience building and deploying Generative AI applications and agentic workflows in production, including working with frameworks such as LangChain and LangGraph.\nStrong understanding of the LLM lifecycle: prompt engineering, building model wrappers/harnesses, tuning and optimizing different models, and designing systematic evaluation (eval) frameworks.\nProven experience operating cloud-native, multi-tenant platforms on GCP (or comparable major cloud providers like AWS/Azure).\nProficiency with diverse database technologies and managing data pipelines at scale.\nNice to Have\nExperience with containerization and orchestration technologies such as Kubernetes and Docker.\nBackground in cybersecurity, SOC operations, or…",
+    "discovered_at": "2026-12-31T21:15:48.167648+00:00"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "title": "Principal/ Senior Full-Stack Engineer (Prisma Browser)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Office - Israel - Tel Aviv, Israel",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Principal--Senior-Full-Stack-Engineer--Prisma-Browser-_JR-026123",
+    "experience": "לא צוינו שנות ניסיון",
+    "min_yoe": null,
+    "seniority": "lead",
+    "skills": [
+      "TypeScript",
+      "React"
+    ],
+    "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
+    "requirements": "",
+    "discovered_at": "2026-12-31T21:15:48.175122+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Senior User Experience Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ISR-HA Caesarea Blg C, ישראל",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-User-Experience-Engineer_R82832-1?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "senior",
+    "skills": [],
+    "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים Medtronic's Cranial & Spinal Technologies (CST) Operating Unit develops…",
+    "requirements": "",
+    "discovered_at": "2026-12-31T21:15:48.240775+00:00"
   }
 ]

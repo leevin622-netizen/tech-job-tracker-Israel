@@ -33080,7 +33080,8 @@
     ],
     "about": "",
     "requirements": "ניסיון משמעותי בפיתוח backend ב-\nניסיון בעבודה עם\nניסיון בעבודה עם בסיסי נתונים, Redis ,RabbitMQ\nהיכרות עם\nניסיון בעבודה בסביבת Agile ובשיתוף פעולה עם צוותים מרובי ממשקים\nניסיון בעבודה עם Git, תהליכי CI/CD וכלי פיתוח מודרניים\nניסיון משמעותי בפיתוח\nשליטה בלפחות אחד מהכלים האלה",
-    "discovered_at": "2026-12-27T12:42:24.414414+00:00"
+    "discovered_at": "2026-12-27T12:42:24.414414+00:00",
+    "closed_at": "2027-01-01T15:08:15.091516+00:00"
   },
   {
     "company": "One technologies",
@@ -35691,8 +35692,8 @@
       "TypeScript",
       "React"
     ],
-    "about": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re…",
-    "requirements": "",
+    "about": "At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do…",
+    "requirements": "We are seeking a Senior Full-Stack Engineer for the Prisma Browser team at the Tel Aviv R&D center. Prisma Browser is our Enterprise Browser, a product that secures business online activity by isolating web sessions, filtering threats, and preventing data leaks. You will play a pivotal role in building the web applications, browser extensions and backend services behind it, using TypeScript, React and Go. Our engineers build and maintain the robust, scalable solutions that drive our cybersecurity efforts, and tens of millions of people depend on them to work securely.\nSenior Full-Stack Engineers lead projects, mentor other engineers, and shape our technology stack. You will also work in an AI-assisted engineering environment: we expect you to use modern AI tooling in your day-to-day work and to help the team use it better.\nYour Impact\n* Own features end to end, from design and development…",
     "discovered_at": "2026-12-31T21:15:48.175122+00:00"
   },
   {
@@ -35709,5 +35710,89 @@
     "about": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים Medtronic's Cranial & Spinal Technologies (CST) Operating Unit develops…",
     "requirements": "",
     "discovered_at": "2026-12-31T21:15:48.240775+00:00"
+  },
+  {
+    "company": "Elad Software Systems",
+    "title": "Chief Architect",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים",
+    "url": "https://careers.eladsoft.com/jobs/1008894/",
+    "experience": "10+ שנות ניסיון",
+    "min_yoe": 10,
+    "seniority": "lead",
+    "skills": [
+      "SQL",
+      "React",
+      "Node.js",
+      "GCP",
+      "Snowflake",
+      "LLM",
+      "Qlik",
+      "DWH"
+    ],
+    "about": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Chief Architect #1008894",
+    "requirements": "• השכלה רלוונטית – חובה.\n• ניסיון של 10 שנים ומעלה כמפתח/ת תוכנה בכיר/ה וניסיון של 5 שנים ומעלה בניהול צוותים טכנולוגיים.\n• ניסיון בארכיטקטורת מערכות ובפיתוח Full Stack באמצעות Node.js ו-React.\n• ניסיון בפיתוח והובלת פתרונות BI ב-Qlik וסביבות Self-Service.\n• ניסיון בפיתוח ובפריסה בסביבת ענן ציבורי, לרבות CI/CD, והיכרות מעמיקה עם מודלי נתונים, SQL ומחסני נתונים (BigQuery).\n• ניסיון בשילוב יכולות AI/LLM במערכות באמצעות API.\n• ניסיון בהובלת מתודולוגיות פיתוח, בניהול צוותי פיתוח ובעבודה בסביבה ממשלתית.\n• ניסיון בעבודה בסביבת ענן GCP – יתרון.\nהגשת מועמדות\n* צרף/י קורות חיים\n* אתר זה משתמש בעוגיות. המשך הגלישה מהווה הסכמה לשימוש בעוגיות בהתאם ל\nמדיניות העוגיות\nתנאי שימוש\nשלנו.\nלמשרות נוספות באותו תחום",
+    "discovered_at": "2027-01-01T15:12:30.475747+00:00"
+  },
+  {
+    "company": "Elad Software Systems",
+    "title": "Data Scientist",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים",
+    "url": "https://careers.eladsoft.com/jobs/1008881/",
+    "experience": "4+ שנות ניסיון",
+    "min_yoe": 4,
+    "seniority": "mid",
+    "skills": [
+      "Machine Learning"
+    ],
+    "about": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - Data Scientist #1008881",
+    "requirements": "• השכלה רלוונטית – חובה.\n• ניסיון של 4 שנים ומעלה בתחום.\n• ניסיון מוכח בפיתוח מודלים אנליטיים וסטטיסטיים מורכבים, לרבות חיזוי, סיווג, Machine Learning ואיתור אנומליות.\n• ניסיון בהערכה וניטור של מודלים אנליטיים.\n• ניסיון מחקרי-אקדמי בתחומי הנתונים והבינה המלאכותית (AI).\n• ניסיון בניתוח נתוני תקציב במסגרת פרויקטים משמעותיים.\n• ניסיון בהובלת תהליכי קבלת החלטות מבוססי נתונים.\n• אנגלית ברמה גבוהה.\nהגשת מועמדות\n* צרף/י קורות חיים\n* אתר זה משתמש בעוגיות. המשך הגלישה מהווה הסכמה לשימוש בעוגיות בהתאם ל\nמדיניות העוגיות\nתנאי שימוש\nשלנו.\nלמשרות נוספות באותו תחום",
+    "discovered_at": "2027-01-01T15:12:30.477614+00:00"
+  },
+  {
+    "company": "Elad Software Systems",
+    "title": "מהנדס/ת נתונים בכיר/ה – Senior Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "ירושלים",
+    "url": "https://careers.eladsoft.com/jobs/1008892/",
+    "experience": "5+ שנות ניסיון",
+    "min_yoe": 5,
+    "seniority": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "DWH"
+    ],
+    "about": "לעבוד באלעד | קריירה והזדמנויות מקצועיות | אלעד קריירה - מהנדס/ת נתונים בכיר/ה – Senior Data Engineer #1008892",
+    "requirements": "• לפחות 5 שנות ניסיון מקצועי רלוונטי – חובה.\n• השכלה רלוונטית או ניסיון מקצועי בהתאם לתנאי הסף – חובה.\n• ניסיון בפיתוח תהליכי Data Pipelines ובתשתיות נתונים.\n• ניסיון בפיתוח Backend וממשקי API.\n• ניסיון בעבודה עם מחסני נתונים (DWH), עיבוד ומידול נתונים.\n• היכרות עם שפות הפיתוח Python ו-SQL.\n• ניסיון במימוש תהליכי בקרת איכות נתונים אוטומטיים.\n• ידע וניסיון בעבודה בסביבות ענן.\nמיקום המשרה: ירושלים ומודיעין היברידי\nהגשת מועמדות\n* צרף/י קורות חיים\n* אתר זה משתמש בעוגיות. המשך הגלישה מהווה הסכמה לשימוש בעוגיות בהתאם ל\nמדיניות העוגיות\nתנאי שימוש\nשלנו.\nלמשרות נוספות באותו תחום",
+    "discovered_at": "2027-01-01T15:12:30.479701+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "title": "Senior Backend Developer (Java)",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Rehovot, Israel",
+    "url": "https://jobs.appliedmaterials.com/job/rehovot/senior-backend-developer-java/95/102931037072",
+    "experience": "8+ שנות ניסיון",
+    "min_yoe": 8,
+    "seniority": "senior",
+    "skills": [
+      "Java",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Machine Learning",
+      "Linux"
+    ],
+    "about": "Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization…",
+    "requirements": "8+ years of backend development experience.\nExpert-level proficiency in Java.\nStrong proficiency with Linux environments.\nSolid understanding of modern development methodologies, including code reviews, automation, and risk-oriented testing.\nProven hands-on experience managing Kubernetes clusters in production environments:\nCluster provisioning, upgrades, scaling, resource management.\nTroubleshooting cluster and workload issues.\nExperience with Kubernetes operators, network policies, storage, and observability stacks.\nStrong DevOps capabilities, including experience with:\nCI/CD pipelines (e.g., GitHub Actions, GitLab CI, Azure DevOps, Jenkins)\nInfrastructure-as-Code (e.g., Helm, Kustomize, Terraform)\nMonitoring tools (e.g., Prometheus, Grafana, ELK/EFK)\nContainerization (Docker) and secure software supply chain principles\nA genuine passion for technology, innovation, and building impactful solutions…",
+    "discovered_at": "2027-01-01T15:12:31.920341+00:00"
   }
 ]

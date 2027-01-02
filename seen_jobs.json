@@ -28748,8 +28748,7 @@
     ],
     "discovered_at": "2026-12-22T17:18:01.173638+00:00",
     "about": "As a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation experiences and drives communication and data processing transformation to help create a smarter, connected future for all. As a Qualcomm ASIC Engineer, you will define, model, design…",
-    "requirements": "* 3–8 years of experience in digital Physical Design (Backend) methodologies\n* Experience with advanced process nodes (TSMC N5, N4P, N3, or equivalent FinFET)Proficiency in EDA tools: Synopsys ICC2, Cadence Innovus, Calibre, PrimeTime, RedHawk / VoltusStrong understanding of floorplanning, CTS, PnR, STA, IR drop/EM analysis, and power optimizationSolid scripting skills in Python and TCL — ability to build and maintain design automation flowsHands-on flow development experience: building reusable scripts, run environments, and regression frameworksExposure to or curiosity about Agentic AI-driven EDA methodologiesFamiliarity with DFT concepts (scan insertion, ATPG, BIST) is a plus\nMinimum Qualifications:\n• Bachelor's degree in Science, Engineering, or related field and 4+ years of ASIC design, verification, validation, integration, or related work experience.\nOR\nMaster's degree in Science,…",
-    "closed_at": "2027-01-02T08:33:29.862740+00:00"
+    "requirements": "* 3–8 years of experience in digital Physical Design (Backend) methodologies\n* Experience with advanced process nodes (TSMC N5, N4P, N3, or equivalent FinFET)Proficiency in EDA tools: Synopsys ICC2, Cadence Innovus, Calibre, PrimeTime, RedHawk / VoltusStrong understanding of floorplanning, CTS, PnR, STA, IR drop/EM analysis, and power optimizationSolid scripting skills in Python and TCL — ability to build and maintain design automation flowsHands-on flow development experience: building reusable scripts, run environments, and regression frameworksExposure to or curiosity about Agentic AI-driven EDA methodologiesFamiliarity with DFT concepts (scan insertion, ATPG, BIST) is a plus\nMinimum Qualifications:\n• Bachelor's degree in Science, Engineering, or related field and 4+ years of ASIC design, verification, validation, integration, or related work experience.\nOR\nMaster's degree in Science,…"
   },
   {
     "company": "Qualcomm Israel",
@@ -33995,7 +33994,8 @@
     ],
     "about": "אגף מערכות מידע של הארגון מחפש איש/ת פיתוח מנוסה לפיתוח והקמת מערכות אינטגרציה, מרובות ממשקים.",
     "requirements": "השכלה אקדמית בתחום מערכות מידע, תעשייה וניהול או תחום דומה – חובה.\nהכרות עם מערכת הבריאות, ניסיון עבודה עם מערכות בריאות – יתרון משמעותי.\nניסיון מעשי ומוכח בהקמת מערכות מרובות ממשקים חדשות ובמחזור חיים של פיתוח פרויקטי אינטגרציה בארגונים גדולים – חובה.\nהכרות עם תקן FHIR במערכת הבריאות – יתרון משמעותי.\nנסיון מעשי מוכח בפיתוח בכלי אינטגרציה מתקדמים כגון – INTERSYSTEM TIBCO, INFORMATICA.ניסיון בפיתוח קבצי XML , JSON\nניסיון בעבודה עם בסיסי נתונים רלציונים, יכולות מוכחות בכתיבת שאילתות SQL מורכבות כגון DB2.",
-    "discovered_at": "2026-12-28T16:59:15.667090+00:00"
+    "discovered_at": "2026-12-28T16:59:15.667090+00:00",
+    "closed_at": "2027-01-02T13:55:00.658947+00:00"
   },
   {
     "company": "One technologies",
@@ -34018,7 +34018,8 @@
     ],
     "about": "אחריות על פיתוח פתרונות תוכנה בצד השרת ובצד הלקוח תוך שימוש בטכנולוגיות C #, Angular ו.NET Core",
     "requirements": "ניסיון של לפחות 4 שנים בפיתוח Full Stack בטכנולוגיות C #, Angular ו. NET Core.\nניסיון בעבודה עם microservices.\nתואר אקדמי – הנדסת תוכנה, מדעי המחשב, מערכות מידע, הנדסאי /ת תוכנה -חובה.",
-    "discovered_at": "2026-12-28T16:59:15.668449+00:00"
+    "discovered_at": "2026-12-28T16:59:15.668449+00:00",
+    "closed_at": "2027-01-02T13:55:00.658981+00:00"
   },
   {
     "company": "Pagaya",
